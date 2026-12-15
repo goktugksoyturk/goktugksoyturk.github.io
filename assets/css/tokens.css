@@ -1,4 +1,5 @@
 :root {
+  color-scheme: only light;
   --cream: #fbf8f0;
   --cream-soft: #f1ece0;
   --ink: #22251e;
@@ -31,21 +32,4 @@
   --t-med: 240ms;
   --t-slow: 420ms;
   --ease: cubic-bezier(0.2, 0.7, 0.2, 1);
-}
-
-[data-theme="dark"] {
-  color-scheme: dark;
-  --cream: #171a15;
-  --cream-soft: #1f221b;
-  --ink: #f5f1e8;
-  --ink-soft: #d6d2c5;
-  --muted: #aaa798;
-  --line: #3e4436;
-  --accent: #f5c84b;
-  --accent-ink: #1a1200;
-  --accent-text: #f5c84b;
-  --accent-soft: #2b220c;
-  --shadow-ink: rgba(245, 241, 232, 0.12);
-
-  --shadow-soft: 0 10px 28px rgba(0, 0, 0, 0.45), 0 2px 4px rgba(0, 0, 0, 0.3);
 }
