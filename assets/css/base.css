@@ -29,7 +29,7 @@ a {
 
 a:focus-visible,
 button:focus-visible {
-  outline: 3px solid var(--accent);
+  outline: 3px solid var(--accent-text);
   outline-offset: 3px;
   border-radius: 2px;
 }
@@ -57,6 +57,14 @@ p { margin: 0 0 1em 0; }
   max-width: var(--max-w);
   margin: 0 auto;
   padding: 0 var(--gutter);
+}
+
+[id] {
+  scroll-margin-top: 100px;
+}
+
+@media (max-width: 720px) {
+  [id] { scroll-margin-top: 128px; }
 }
 
 .section {

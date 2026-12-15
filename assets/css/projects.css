@@ -11,7 +11,8 @@
   font-size: 0.82rem;
   text-transform: lowercase;
   background: var(--cream);
-  border: 2px solid var(--ink);
+  border: 1px solid var(--line);
+  color: var(--ink);
   border-radius: 999px;
   cursor: pointer;
   transition: all var(--t-fast) var(--ease);
@@ -27,7 +28,7 @@
 /* Project grid */
 .project-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 290px), 1fr));
   gap: 22px;
 }
 
@@ -37,7 +38,7 @@
   gap: 14px;
   padding: 20px;
   background: var(--cream);
-  border: var(--border-w) solid var(--ink);
+  border: 1px solid var(--line);
   border-radius: var(--radius);
   box-shadow: var(--shadow-hard-sm);
   cursor: pointer;
@@ -52,6 +53,10 @@
 .project-card:hover {
   transform: translate(-3px, -3px);
   box-shadow: 6px 6px 0 var(--ink);
+}
+.project-card:target {
+  border-color: var(--accent-text);
+  box-shadow: 0 0 0 2px var(--accent-text);
 }
 .project-card .img-slot {
   aspect-ratio: 16 / 10;

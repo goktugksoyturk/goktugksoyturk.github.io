@@ -69,17 +69,16 @@
             />
           </svg>
         </button>
-        <a class="btn btn--accent" href="/contact/">connect ↗</a>
+        <a class="btn btn--accent" href="/contact/">Contact ↗</a>
       </div>
     </header>
 
     <main class="subpage">
       <section class="subpage-head">
         <p class="crumb"><a href="/">home</a> / projects</p>
-        <h1 class="subpage-title"><span class="num">02</span>Projects</h1>
+        <h1 class="subpage-title">Projects</h1>
         <p class="subpage-blurb">
-          Things I built. Click a card to see screenshots. Hover the numbers
-          inside to preview them.
+          Software prototypes, client websites, and team projects. Open a project for screenshots and details.
         </p>
       </section>
 
@@ -89,7 +88,7 @@
             <h4>filter</h4>
             <div
               class="filter-bar"
-              role="tablist"
+              role="group"
               aria-label="Project category"
             >
               <button data-cat="all" aria-pressed="true" type="button">
@@ -122,6 +121,7 @@
             <button
               class="project-card"
               type="button"
+              id="a-paso-seguro"
               data-cats="tech,leadership"
               data-detail='{
                 "title": "A Paso Seguro",
@@ -130,7 +130,7 @@
                 "cover": "/assets/img/projects/aps/cover.jpg",
                 "link": "https://github.com/goktugksoyturk/WebsiteAPS",
                 "linkLabel": "take me to repo",
-                "body": "<p>An Android app helping people navigate nightlife safely in San Luis Potosí. Built with a team spread across 5 countries, tied to UN SDG 11.</p><p>I led the project and worked on the app in Android Studio. Most of the work was navigation, core features, and some UX calls.</p>",
+                "body": "<p>I led a team from five countries to build an Android app for safer nightlife in San Luis Potosí. We worked with the state government to investigate areas of the city with safety concerns and aligned the project with UN Sustainable Development Goal 11.</p><p>I also worked on navigation, core features, and UX in Android Studio.</p>",
                 "previews": ["/assets/img/projects/aps/01.png","/assets/img/projects/aps/02.png","/assets/img/projects/aps/03.png"]
               }'
             >
@@ -161,6 +161,7 @@
             <button
               class="project-card"
               type="button"
+              id="mr-appointment"
               data-cats="tech,ai,saas"
               data-detail='{
                 "title": "Mr Appointment",
@@ -169,7 +170,7 @@
                 "cover": "/assets/img/projects/mrappt/cover.png",
                 "link": "https://mr-appointment.vercel.app",
                 "linkLabel": "take me to website",
-                "body": "<p>Automated systems that helps with appointment booking and cuts down on no-shows for clinics. Handles scheduling and reminders in one flow.</p>",
+                "body": "<p>Patients can book and manage dental appointments through WhatsApp. Clinics use a dashboard to manage schedules and send automatic reminders.</p>",
                 "previews": ["/assets/img/projects/mrappt/01.png","/assets/img/projects/mrappt/02.png","/assets/img/projects/mrappt/03.png","/assets/img/projects/mrappt/04.png"]
               }'
             >
@@ -451,7 +452,7 @@
     </div>
 
     <footer class="site-footer">
-      <span>© Göktuğ Kaan Soytürk · San Luis Potosí, MX</span>
+      <span>© Göktuğ Kaan Soytürk</span>
       <span>
         <a
           href="https://github.com/goktugksoyturk"
