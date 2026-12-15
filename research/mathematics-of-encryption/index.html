@@ -1,0 +1,302 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Mathematics to Ensure Data Security — Göktuğ Kaan Soytürk</title>
+    <meta name="description" content="A study of the number theory behind RSA encryption and Diffie–Hellman key exchange." />
+    <link rel="shortcut icon" type="image/png" href="/favicon.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="/assets/css/tokens.css" />
+    <link rel="stylesheet" href="/assets/css/base.css" />
+    <link rel="stylesheet" href="/assets/css/components.css" />
+    <link rel="stylesheet" href="/assets/css/subpage.css" />
+    <link rel="stylesheet" href="/assets/css/research.css" />
+  </head>
+  <body>
+    <header class="site-nav">
+      <a class="monogram" href="/" aria-label="Home">G.S.</a>
+      <div class="nav-right">
+        <nav class="nav-links" aria-label="Primary">
+          <a href="/projects/">projects</a>
+          <a href="/experience/">experience</a>
+          <a href="/about/">about</a>
+          <a href="/research/">research</a>
+          <a href="/fun/">fun</a>
+        </nav>
+        <a class="btn btn--accent" href="/contact/">Contact ↗</a>
+      </div>
+    </header>
+
+    <main class="subpage">
+      <header class="subpage-head paper-head">
+        <p class="crumb"><a href="/">home</a> / <a href="/research/">research</a></p>
+        <p class="eyebrow">IB Mathematics Extended Essay</p>
+        <h1 class="subpage-title">Mathematics to Ensure Data Security</h1>
+        <p class="subpage-blurb">How do modular arithmetic and number theory support RSA and Diffie–Hellman?</p>
+        <p class="paper-byline">Göktuğ Kaan Soytürk</p>
+      </header>
+
+      <div class="subpage-body paper-layout">
+        <aside class="sidebar paper-sidebar">
+          <nav aria-label="On this page">
+            <h2>On this page</h2>
+            <ul>
+              <li><a href="#1-introduction">1. Introduction</a></li>
+              <li><a href="#2-mathematical-foundations">2. Mathematical Foundations</a></li>
+              <li><a href="#3-rsa-algorithm">3. RSA Algorithm</a></li>
+              <li><a href="#4-diffiehellman-discrete-logarithm">4. Diffie–Hellman &amp; Discrete Logarithm</a></li>
+              <li><a href="#5-conclusion">5. Conclusion</a></li>
+              <li><a href="#references">References</a></li>
+            </ul>
+          </nav>
+        </aside>
+
+        <article class="paper-body" aria-label="Mathematics to Ensure Data Security">
+          <h2 id="1-introduction">1. Introduction</h2>
+          <h3 id="1-1-context">1.1 Context</h3>
+          <p>Encryption plays a fundamental role in our daily lives, from banking procedures to texting with our friends. Encryption transforms the data into an unreadable format using mathematics to prevent unauthorized access to our passwords, bank information, texts etc.</p>
+          <h3 id="1-2-importance-and-transcendence">1.2 Importance and Transcendence</h3>
+          <p>Encryption relies on deep mathematics such as modular arithmetic, number theory, totient, algorithms, equations. Mathematics plays an important role in our daily life in every way and encryption is one of the most important I think. For me, it is important that the problem of encryption be addressed because it directly impacts the security and privacy of data in our increasingly digital world. As a student and probably future professional in fields like computer science, understanding encryption is more than crucial for developing better and secure digital systems.</p>
+          <h3 id="1-3-research-question">1.3 Research Question</h3>
+          <p>My research question is: “How do mathematical tools like modular arithmetic and number theory help to create algorithms like RSA and Diffie-Hellman that ensure data security?”. Since mathematics plays a huge role, deep researching and diving to encryption through mathematics is essential.</p>
+          <h3 id="1-4-purpose-and-goal">1.4 Purpose and Goal</h3>
+          <p>The purpose of this extended essay is to examine and explore mathematical tools and principles underlying the encryption process which overall helps us with data security and much more in nowadays technology. The goal here is to develop mathematical knowledge, show and understand clearly, mathematical tools around encryption processes. This investigation will highlight the intersection of mathematics and cybersecurity in today&#x27;s technological landscape.</p>
+          <h3 id="1-5-methodology">1.5 Methodology</h3>
+          <p>I want to research and learn more about encryption processes using mathematics. I will use a mixed-method approach, combining research and practical analysis of encryption algorithms based on derivations, proofs and numerical examples. This will involve studying their mathematical foundations and examining real-world applications to understand their effectiveness. For mathematics, I will be focusing on modular arithmetic, prime factorization, Euler’s totient function and symmetric vs. analyses of asymmetric encryption, and for real-world applications I will be doing examples, and analyzing encryption methods.</p>
+          <h3 id="1-6-interest">1.6 Interest</h3>
+          <p>I want to do my Extended Essay and research this topic specifically because I love technology. Back in the sixth grade, I discovered my interest in technology with coding classes in my school with my teacher. Since then, I read articles, search about new technologies and experience new technologies. When this opportunity came up, I knew that I would do something that combines mathematics and technology. For me this Extended Essay is a combination of two interests, technology and math. I believe when I finish it, I will say that I’m glad I did about technology and mathematics.</p>
+          <h2 id="2-mathematical-foundations">2. Mathematical Foundations</h2>
+          <h3 id="2-1-modular-arithmetic">2.1 Modular Arithmetic</h3>
+          <p>Modular arithmetic focuses only on integers and is defined by the way in which numbers ‘wrap around’ back to zero at a defined point, known as the modulus, or mod. It is closely related to number theory, which looks at the properties and relationships of numbers.</p>
+          <p>One of the most common places where modular arithmetic is used in the real world is on the face of a clock. For example, we will know that if it’s 10am now, in five hours it will be 3pm, because after 12, the next number on the clock is 1, not 13. Therefore, in this case, the modulus is 12.</p>
+          <p>Another way to look at modular arithmetic is to think of it as finding the remainder of a number when it is divided by another number. When two integers (a and b) leave the same remainder when divided by the modulus (n), this is called congruence and is illustrated by the symbol ≡.</p>
+          <p>For example, in the clock face example above, since both 15 and 3 leave the same remainder when divided by 12, they are congruent, so we can express this as: 15 ≡ 3(𝑚𝑜𝑑12)</p>
+          <figure><a href="/assets/img/research/mathematics-of-encryption/figure-6-1.webp" aria-label="Open full-size image: Clock diagram illustrating modular arithmetic"><img src="/assets/img/research/mathematics-of-encryption/figure-6-1.webp" width="605" height="302" alt="Clock diagram illustrating modular arithmetic" loading="lazy" /></a><figcaption>Figure 1. Clock example for modular arithmetic (Source: GeekforGeeks, 2025)</figcaption></figure>
+          <p>For addition, the key modular arithmetic rules and properties are as follows:</p>
+          <p>If a + b = c, then 𝑎 (𝑚𝑜𝑑 𝑛) + 𝑏 (𝑚𝑜𝑑 𝑛) ≡ 𝑐 (𝑚𝑜𝑑 𝑛)</p>
+          <p>For example, let’s say that 𝑎 equals to 8, 𝑏 = 7 and 𝑛 = 5</p>
+          <p class="paper-step">● So, 8 + 7 = 15</p>
+          <p class="paper-step">● 8 ≡ 3 (𝑚𝑜𝑑 5), 7 ≡ 2 (𝑚𝑜𝑑 5)</p>
+          <p class="paper-step">● 3 + 2 = 5 ≡ 0 (𝑚𝑜𝑑 5)</p>
+          <p class="paper-step">● Which matches; 15 ≡ 0 (𝑚𝑜𝑑 5)</p>
+          <p>If a ≡ b (mod n), then 𝑎 + 𝑘 ≡ 𝑏 + 𝑘 (𝑚𝑜𝑑 𝑛) 𝑓𝑜𝑟 𝑎𝑛𝑦 𝑖𝑛𝑡𝑒𝑔𝑒𝑟 𝑘</p>
+          <p>As an example, since 14 ≡ 4 (𝑚𝑜𝑑 10) and adding 3 as 𝑘 gives us;</p>
+          <p class="paper-step">● 17 ≡ 7 (𝑚𝑜𝑑 10)</p>
+          <p>If a ≡ b (mod n) and c ≡ d (mod n), then 𝑎 + 𝑐 ≡ 𝑏 + 𝑑 (𝑚𝑜𝑑 𝑛)</p>
+          <p>For example;</p>
+          <p class="paper-step">● 9 ≡ 2 (𝑚𝑜𝑑 7) and 11 ≡ 4 (𝑚𝑜𝑑 7)</p>
+          <p class="paper-step">● 9 + 11 = 20 ≡ 6 ( 𝑚𝑜𝑑 7), 2 + 4 = 6</p>
+          <p>If a ≡ b (mod n), then − 𝑎 ≡ − 𝑏 (𝑚𝑜𝑑 𝑛)</p>
+          <p>For example;</p>
+          <p class="paper-step">● 5 ≡ 12 (𝑚𝑜𝑑 7) → − 5 ≡ − 12 ≡ 2 (𝑚𝑜𝑑 7)</p>
+          <p>So, in modular arithmetic, numbers are reduced within a certain range, defined by the modulus. For two integers a and b, and a positive integer n, we say that a is congruent to b modulo n if their difference is an integer multiple of n.</p>
+          <p>Modular arithmetic is specifically used for explaining patterns in reminders, solving equations, understanding how numbers behave when they are divided by a certain number, prime number theory such as Euler&#x27;s theorem. When it comes to cryptography, modular arithmetic is heavily used and centered for RSA, Diffie-Hellman, ElGaamal and more encryption methods.</p>
+          <h3 id="2-2-euclidean-algorithm">2.2 Euclidean Algorithm</h3>
+          <p>“The Euclidean Algorithm is a set of instructions for finding the greatest common divisor</p>
+          <p>of any two positive integers. Its original importance was probably as a tool in construction</p>
+          <p>and measurement; the algebraic problem of finding gcd(a,b) is equivalent to the following</p>
+          <p>geometric measuring problem: Given two different rulers, say of lengths a and b, find a</p>
+          <p>third ruler which is as long as possible, but so that you can still use it as a scale on both</p>
+          <p>of the longer rulers.” (University of Utah, 2011) The Euclidean Algorithm for finding GCD(A,B) is as follows:</p>
+          <p>1. If A = 0 then GCD(A,B)=B, since the GCD(0,B)=B, and we can stop.</p>
+          <p>2. If B = 0 then GCD(A,B)=A, since the GCD(A,0)=A, and we can stop.</p>
+          <p>3. Write A in quotient remainder form (A = B⋅Q + R)</p>
+          <p>4. Find GCD(B,R) using the Euclidean Algorithm since GCD(A,B) = GCD(B,R)</p>
+          <p>For example:</p>
+          <p>𝐴 = 270, 𝐵 = 192 𝐴 ≠ 0 𝐵 ≠ 0</p>
+          <p>Use long division to find 270/192 = 1 with a remainder of 78 270 = 192 * 1 + 78</p>
+          <p class="paper-step">● Find GCD(192,78), since GCD(270,192)=GCD(192,78) 𝐴 = 192, 𝐵 = 78 𝐴 ≠ 0 𝐵 ≠ 0</p>
+          <p>Use long division to find 192/78 = 2 with a remainder of 36 192 = 78 * 2 + 36</p>
+          <p class="paper-step">● Find GCD(78,36), since GCD(192,78)=GCD(78,36) 𝐴 = 78, 𝐵 = 36 𝐴 ≠ 0 𝐵 ≠ 0</p>
+          <p>Use long division to find 78/36 = 2 with a remainder of 6 78 = 36 * 2 + 6</p>
+          <p class="paper-step">● Find GCD(36,6), since GCD(78,36)=GCD(36,6) 𝐴 = 36, 𝐵 = 6 𝐴 ≠ 0 𝐵 ≠ 0</p>
+          <p>Use long division to find 36/6 = 6 with a remainder of 0 36 = 6 * 6 + 0</p>
+          <p class="paper-step">● Find GCD(6,0), since GCD(36,6)=GCD(6,0) 𝐴 = 6, 𝐵 = 0 𝐴 ≠ 0 𝐵 = 0, GCD(6,0)=6 So using The Euclidean Algorithm we showed that:</p>
+          <p>𝐺𝐶𝐷(270,192) = 𝐺𝐶𝐷(192,78) = 𝐺𝐶𝐷(78,36) = 𝐺𝐶𝐷(36,6) = 𝐺𝐶𝐷(6,0) = 6 ∴ 𝐺𝐶𝐷(270,192) = 6</p>
+          <h3 id="2-3-eulers-totient-function">2.3 Euler’s Totient Function</h3>
+          <p>In number theory, Euler&#x27;s totient function counts the positive integers up to a given integer 𝑛 that are relatively prime to 𝑛 . It is written using the Greek letter phi φ(n) as or ϕ(n), and may also be called Euler&#x27;s phi function. In other words, it is the number of integers 𝑘 in the range 1⪬ 𝑘 ⪬ 𝑛for which the greatest common divisor 𝑔𝑐𝑑(𝑛,𝑘) is equal to 1. The integers 𝑘 of this form are sometimes referred to as totatives of 𝑛.</p>
+          <p>φ(𝑛) = ℎ𝑜𝑤 𝑚𝑎𝑛𝑦 𝑖𝑛𝑡𝑒𝑔𝑒𝑟𝑠 𝑓𝑟𝑜𝑚 1 𝑡𝑜 𝑛 𝑎𝑟𝑒 𝑐𝑜𝑝𝑟𝑖𝑚𝑒 𝑡𝑜 𝑛</p>
+          <p>For example 12:</p>
+          <p>Integers: 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12 12 has the prime factors of 2 and 3, so we can eliminate any multiple of 2 or 3:</p>
+          <p>1 2 3 4 5 6 7 8 9 10 11 12</p>
+          <p>We are left with 4 integers left that are coprime to 12; 1, 5, 7, 11</p>
+          <p>How to do this actually fast? The answer is Euler’s Totient Function, and while we choose our values which are p and q we have to select them as prime numbers.</p>
+          <p>φ(𝑝𝑞) = (𝑝 − 1)(𝑞 − 1)</p>
+          <p>For example 60. The prime factors of 60 are 2, 2, 3, 5.</p>
+          <p>60 = 2 * 2 * 3 * 5</p>
+          <p>We set aside the extra 2 we have</p>
+          <p>φ(30) = (𝑝 − 1)(𝑞 − 1)(𝑟 − 1)</p>
+          <p>φ(30) = (2 − 1)(3 − 1)(5 − 1)</p>
+          <p>φ(30) = 1 * 2 * 4</p>
+          <p>φ(30) = 8</p>
+          <p>Now we have to use the 2 we set aside</p>
+          <p>φ(60) = 8 * 2</p>
+          <p>φ(60) = 16</p>
+          <h3 id="2-4-fast-modular-exponentiation">2.4 Fast Modular Exponentiation</h3>
+          <p>Modular exponentiation is exponentiation performed over a modulus. It is useful in computer science, especially in the field of public-key cryptography, where it is used in both Diffie–Hellman key exchange and RSA public/private keys.</p>
+          <p>Modular exponentiation is the remainder when an integer b (the base) is raised to the power f (the exponent), and divided by a positive integer m (the modulus); that is, c = bf mod m. From the definition of division, it follows that 0 ≤ c &lt; m.</p>
+          <p>For example, given b = 5, f = 3 and m = 13, dividing 53 = 125 by 13 leaves a remainder of c = 8.</p>
+          <div class="paper-equation" tabindex="0" role="region" aria-label="Equation: 13 To compute: 3 𝑚𝑜𝑑 7 fast modular exponentiation is used."><img src="/assets/img/research/mathematics-of-encryption/equation-11-329.webp" width="476" height="42" alt="13 To compute: 3 𝑚𝑜𝑑 7 fast modular exponentiation is used." loading="lazy" /></div>
+          <p>This method relies on expressing exponent in binary form, which allows power to break into smaller portions. So, we have to write 13 in binary numbers:</p>
+          <div class="paper-equation" tabindex="0" role="region" aria-label="Equation: 13 13 = 1101 = 8 + 4 + 1 This allows 3 to be written as:"><img src="/assets/img/research/mathematics-of-encryption/equation-11-445.webp" width="477" height="42" alt="13 13 = 1101 = 8 + 4 + 1 This allows 3 to be written as:" loading="lazy" /></div>
+          <div class="paper-equation"><img src="/assets/img/research/mathematics-of-encryption/equation-11-506.webp" width="178" height="42" alt="13 8 4 1 3 = 3 + 3 + 3" loading="lazy" /></div>
+          <p>This method shows us how large exponents can be evaluated efficiently using a mathematical method which is fast modular exponentiation.</p>
+          <h2 id="3-rsa-algorithm">3. RSA Algorithm</h2>
+          <h3 id="3-1-rsa-key-generation">3.1 RSA Key Generation</h3>
+          <p>RSA also known as (Rivest-Shamir-Adleman) is an asymmetric algorithm or public-key cryptography algorithm which means that this algorithm works on two different keys, one public key and one private key. The public key is used for decryption and must be kept secret by the receiver. For example, when a math teacher wants to send a message securely to his student; the teacher encrypts the message using the student&#x27;s public keys. Then the student decrypts the message using their private key.</p>
+          <p>How to generate the key?</p>
+          <p>1. First of all we choose two large prime numbers, let&#x27;s say p and q. These prime numbers should be kept secret all the time.</p>
+          <p>2. Secondly, we calculate the product of primes, 𝑛 = 𝑝 * 𝑞. This product is part of the public and the private key.</p>
+          <p>3. Calculate Euler Totient Function φ(𝑝𝑞) = (𝑝 − 1)(𝑞 − 1)</p>
+          <p>4. Choose the encryption exponent e, such that</p>
+          <p class="paper-step">● 1 &lt; 𝑓 &lt; φ(𝑛)</p>
+          <p class="paper-step">● 𝑔𝑐𝑑(𝑓, φ(𝑛)) = 1. F should be co-prime with φ(n).</p>
+          <p>5. Calculate decryption exponent d, such that</p>
+          <p class="paper-step">● (𝑑 * 𝑓) = 1 𝑚𝑜𝑑 φ(𝑛). d is modular multiplicative inverse of 𝑒 𝑚𝑜𝑑 φ(𝑛)</p>
+          <p class="paper-step">● We probably will have multiple values of d satisfying the equation but it doesn&#x27;t matter which value we choose because at the end all of them are valid keys and the result of the message will be the same.</p>
+          <p>6. Finally, the public key we have is (n, f) and the private key (n, d)</p>
+          <h3 id="3-2-rsa-encryption-example">3.2 RSA Encryption Example</h3>
+          <p>To encrypt a message lets say S, it is converted to numerical representation using ASCII. ASCII is known as American Standard Code for Information Interchange, an encoding standard that assigns unique numbers from 0 to 127 to represent numbers, texts, punctuation etc. Now we use the public key which is 𝑛 and 𝑓 to encrypt the message and get the cipher text using this formula:</p>
+          <div class="paper-equation"><img src="/assets/img/research/mathematics-of-encryption/equation-13-259.webp" width="139" height="42" alt="𝑓 𝐶 = 𝑆 𝑚𝑜𝑑 𝑛" loading="lazy" /></div>
+          <p>For Example:</p>
+          <p>1. Convert the message to ASCII. Let’s say our message is “Goktug” which is my name.</p>
+          <p class="paper-step">● G is 71 in ASCII</p>
+          <p class="paper-step">● o is 111 in ASCII</p>
+          <p class="paper-step">● k is 107 in ASCII</p>
+          <p class="paper-step">● t is 116 in ASCII</p>
+          <p class="paper-step">● g is 103 in ASCII</p>
+          <p>2. Choose two prime numbers (I choose small here for demonstration but in real life these prime numbers are way too large. 𝑝 = 61 and 𝑞 = 53</p>
+          <p class="paper-step">● 𝑛 = 𝑝 * 𝑞 = 61 * 53 = 3233</p>
+          <p>3. Euler’s totient: φ(𝑛) = (61 − 1) * (53 − 1) = 3120</p>
+          <p>4. Choose a standard public exponent: 𝑓 = 17</p>
+          <p>5. Our public key is (𝑛,𝑓) = (3233,17)</p>
+          <p>6. Finally encrypt using the RSA Formula:</p>
+          <div class="paper-table"><table><caption>RSA encryption example</caption>
+          <thead><tr><th scope="col">Character</th><th scope="col">S</th><th scope="col"><var>S</var><sup>17</sup> mod 3233</th></tr></thead>
+          <tbody>
+          <tr><th scope="row">G</th><td>71</td><td>1825</td></tr>
+          <tr><th scope="row">o</th><td>111</td><td>2185</td></tr>
+          <tr><th scope="row">k</th><td>107</td><td>690</td></tr>
+          <tr><th scope="row">t</th><td>116</td><td>884</td></tr>
+          <tr><th scope="row">u</th><td>117</td><td>2502</td></tr>
+          <tr><th scope="row">g</th><td>103</td><td>3071</td></tr>
+          </tbody></table></div>
+          <p>7. Our final ciphertext is: 1825,2185,690,884,2502,3071</p>
+          <h3 id="3-3-proof-of-rsa-correctness">3.3 Proof of RSA Correctness</h3>
+          <p>Now we can decrypt our ciphertext to see the correctness of RSA in a real life context. RSA is considered correct if, after encryopting a message using the public key which in our context it is (𝑛,𝑓) and decrypting it with the private key (𝑛,𝑑), returns the original message.</p>
+          <div class="paper-equation" tabindex="0" role="region" aria-label="Equation: 𝑓 𝑑 This will mathematically mean that (𝑆 ) = 𝑆 (𝑚𝑜𝑑 𝑛)"><img src="/assets/img/research/mathematics-of-encryption/equation-14-459.webp" width="451" height="42" alt="𝑓 𝑑 This will mathematically mean that (𝑆 ) = 𝑆 (𝑚𝑜𝑑 𝑛)" loading="lazy" /></div>
+          <p>1. From section 3.2, the public key used was (3233, 17). The private key d is chosen such that: 𝑓 * 𝑑 = 1 (𝑚𝑜𝑑 φ(𝑛)).</p>
+          <p>2. Now let’s actually compute d: 17 * 𝑑 = 1 (𝑚𝑜𝑑 3120)</p>
+          <p class="paper-step">● 3120 = 17 * 183 + 9</p>
+          <p class="paper-step">● 17 = 9 * 1 + 8</p>
+          <p class="paper-step">● 9 = 8 * 1 + 1</p>
+          <p class="paper-step">● 8 = 1 * 8 + 0</p>
+          <p class="paper-step">● 𝑔𝑐𝑑(3120,17) = 1 This confirms that 17 and 3120 are coprime and a modular inverse does exist.</p>
+          <p>3. Now we express 1 as a linear combination of 17 and 3120.</p>
+          <p>From:</p>
+          <p>9 = 8⋅1 + 19 = 8⋅1 + 1</p>
+          <p>we get:</p>
+          <p>1 = 9 − 81 = 9 − 8</p>
+          <p>From:</p>
+          <p>8 = 17 − 98 = 17 − 9</p>
+          <p>substitute:</p>
+          <p>1 = 9 − (17 − 9) = 2⋅9 − 171 = 9 − (17 − 9) = 2⋅9 − 17</p>
+          <p>From:</p>
+          <p>9 = 3120 − 17⋅1839 = 3120 − 17⋅183</p>
+          <p>substitute again:</p>
+          <p>1 = 2(3120 − 17⋅183) − 171 = 2(3120 − 17⋅183) − 17</p>
+          <p>Simplify:</p>
+          <p>1 = 2⋅3120 − 17⋅366 − 171 = 2⋅3120 − 17⋅366 − 17</p>
+          <p>1 = 2⋅3120 − 17⋅3671 = 2⋅3120 − 17⋅367</p>
+          <p>4. Finally we identify the modular inverse</p>
+          <p class="paper-step">● Rewriting the equation: 1 = 2 * 3120 + (− 367) * 17</p>
+          <p class="paper-step">● This shows that: − 367 * 17 = 1 (𝑚𝑜𝑑 3120)</p>
+          <p class="paper-step">● Therefore: 𝑑 = − 367 (𝑚𝑜𝑑 3120)</p>
+          <p class="paper-step">● To obtain a positive value: 3120 − 367 = 2753</p>
+          <p>5. So our public key is (3233, 17) and our private key is (3233,2753)</p>
+          <p>6. Now let’s decrypt character “G” as an example</p>
+          <p class="paper-step">● The encrypted value of the character G was: 𝐶 = 1825</p>
+          <div class="paper-equation" tabindex="0" role="region" aria-label="Equation: 𝑑 7. Lets use the decryption formula which is: 𝑆 = 𝐶 𝑚𝑜𝑑 𝑛"><img src="/assets/img/research/mathematics-of-encryption/equation-16-270.webp" width="484" height="42" alt="𝑑 7. Lets use the decryption formula which is: 𝑆 = 𝐶 𝑚𝑜𝑑 𝑛" loading="lazy" /></div>
+          <div class="paper-equation"><img src="/assets/img/research/mathematics-of-encryption/equation-16-306.webp" width="280" height="42" alt="2753 ● So: 𝑆 = 1825 𝑚𝑜𝑑 3233" loading="lazy" /></div>
+          <p class="paper-step">● Using fast modular exponentiation, the result is:</p>
+          <div class="paper-equation" tabindex="0" role="region" aria-label="Equation: 2753 1825 = 71 (𝑚𝑜𝑑 3233) and ASCII 71 is character “G”"><img src="/assets/img/research/mathematics-of-encryption/equation-16-370.webp" width="486" height="42" alt="2753 1825 = 71 (𝑚𝑜𝑑 3233) and ASCII 71 is character “G”" loading="lazy" /></div>
+          <figure><a href="/assets/img/research/mathematics-of-encryption/figure-16-1.webp" aria-label="Open full-size image: ASCII character table"><img src="/assets/img/research/mathematics-of-encryption/figure-16-1.webp" width="720" height="536" alt="ASCII character table" loading="lazy" /></a><figcaption>Figure 2. ASCII Table (ASCII UK, 2025)</figcaption></figure>
+          <h2 id="4-diffiehellman-discrete-logarithm">4. Diffie–Hellman &amp; Discrete Logarithm</h2>
+          <h3 id="4-1-diffie-hellman-key-exchange-process">4.1 Diffie-Hellman Key Exchange Process</h3>
+          <p>The Diffie-Hellman (DH) protocol is a really important idea in public-key security based on properties of modular arithmetic and exponentiation. It is a smart method for two people to safely agree on one secret, symmetric key, even when they are talking over a public, unsecure network. Diffie-Hellman key exchange raises numbers to a selected power to produce decryption keys. The components of the keys are never directly transmitted, making the task of a would-be code breaker mathematically overwhelming. The method doesn&#x27;t share information during the key exchange. The two parties have no prior knowledge of each other, but the two parties create a key together.</p>
+          <p>To implement Diffie-Hellman two users, let&#x27;s say Soyturk and Goktug, both agree on positive numbers p and g, where p is a prime number and g is a generator of p. G is a number whose powers modulo p produce many different remainders. The value of p may be large, but the value of g is usually small.</p>
+          <p>Once Soyturk and Goktug have agreed on p and g in public, they choose personal keys a and b. Both has to be less than the p. Next, Soyturk and Goktug compute public keys a and b based on their personal keys according to the formulas:</p>
+          <p>For Soyturk:</p>
+          <div class="paper-equation"><img src="/assets/img/research/mathematics-of-encryption/equation-17-642.webp" width="139" height="42" alt="𝑎 𝑆 = 𝑔 𝑚𝑜𝑑 𝑝" loading="lazy" /></div>
+          <p>For Goktug:</p>
+          <div class="paper-equation"><img src="/assets/img/research/mathematics-of-encryption/equation-17-726.webp" width="141" height="42" alt="𝑏 𝐺 = 𝑔 𝑚𝑜𝑑 𝑝" loading="lazy" /></div>
+          <p>Soyturk and Goktug later shared the S and G publicly. Each person uses the public number they received from the other hand and their own private key to calculate the same final secret key K.</p>
+          <p>For Soyturk:</p>
+          <div class="paper-equation"><img src="/assets/img/research/mathematics-of-encryption/equation-18-203.webp" width="152" height="42" alt="𝑎 𝐾𝑠 = 𝐺 𝑚𝑜𝑑 𝑝" loading="lazy" /></div>
+          <p>For Goktug:</p>
+          <div class="paper-equation"><img src="/assets/img/research/mathematics-of-encryption/equation-18-287.webp" width="152" height="42" alt="𝑏 𝐾𝑔 = 𝑆 𝑚𝑜𝑑 𝑝" loading="lazy" /></div>
+          <p>Now let’s do a real example;</p>
+          <p>1. Both parts agree on two public values 𝑝 = 23 and 𝑔 = 5</p>
+          <p>2. Each part now chooses a private key on their own.</p>
+          <p class="paper-step">● Soyturk chooses: 𝑎 = 6</p>
+          <p class="paper-step">● Goktug chooses: 𝑏 = 15</p>
+          <p>3. Each part computes a public values using modular exponentiation.</p>
+          <p class="paper-step">● For Soyturk:</p>
+          <div class="paper-equation" tabindex="0" role="region" aria-label="Equation: 𝑎 6 ● 𝑆 = 𝑔 𝑚𝑜𝑑 𝑝 = 5 𝑚𝑜𝑑 23"><img src="/assets/img/research/mathematics-of-encryption/equation-18-543.webp" width="288" height="42" alt="𝑎 6 ● 𝑆 = 𝑔 𝑚𝑜𝑑 𝑝 = 5 𝑚𝑜𝑑 23" loading="lazy" /></div>
+          <div class="paper-equation"><img src="/assets/img/research/mathematics-of-encryption/equation-18-579.webp" width="153" height="42" alt="6 ● 5 = 15625" loading="lazy" /></div>
+          <p class="paper-step">● 15625 𝑚𝑜𝑑 23 = 8</p>
+          <p class="paper-step">● So S equals to 8</p>
+          <p class="paper-step">● For Goktug</p>
+          <div class="paper-equation" tabindex="0" role="region" aria-label="Equation: 𝑏 15 ● 𝐺 = 𝑔 𝑚𝑜𝑑 𝑝 = 5 𝑚𝑜𝑑 23"><img src="/assets/img/research/mathematics-of-encryption/equation-18-699.webp" width="297" height="42" alt="𝑏 15 ● 𝐺 = 𝑔 𝑚𝑜𝑑 𝑝 = 5 𝑚𝑜𝑑 23" loading="lazy" /></div>
+          <div class="paper-equation"><img src="/assets/img/research/mathematics-of-encryption/equation-18-736.webp" width="203" height="42" alt="15 ● 5 𝑚𝑜𝑑 23 = 19" loading="lazy" /></div>
+          <p class="paper-step">● So G equals to 19</p>
+          <p>4. These public values which are S = 8 and G = 19 are exchanged openly.</p>
+          <p>5. Now each part uses their private key and the other part’s public key</p>
+          <p class="paper-step">● For Soyturk:</p>
+          <div class="paper-equation" tabindex="0" role="region" aria-label="Equation: 𝑎 6 ● 𝐾𝑠 = 𝐺 𝑚𝑜𝑑 𝑝 = 19 𝑚𝑜𝑑 23"><img src="/assets/img/research/mathematics-of-encryption/equation-19-183.webp" width="310" height="42" alt="𝑎 6 ● 𝐾𝑠 = 𝐺 𝑚𝑜𝑑 𝑝 = 19 𝑚𝑜𝑑 23" loading="lazy" /></div>
+          <div class="paper-equation"><img src="/assets/img/research/mathematics-of-encryption/equation-19-220.webp" width="188" height="42" alt="6 ● 19 𝑚𝑜𝑑 23 = 2" loading="lazy" /></div>
+          <p class="paper-step">● For Goktug:</p>
+          <div class="paper-equation" tabindex="0" role="region" aria-label="Equation: 𝑏 15 ● 𝐾𝑔 = 𝑆 𝑚𝑜𝑑 𝑝 = 8 𝑚𝑜𝑑 23"><img src="/assets/img/research/mathematics-of-encryption/equation-19-288.webp" width="308" height="42" alt="𝑏 15 ● 𝐾𝑔 = 𝑆 𝑚𝑜𝑑 𝑝 = 8 𝑚𝑜𝑑 23" loading="lazy" /></div>
+          <div class="paper-equation"><img src="/assets/img/research/mathematics-of-encryption/equation-19-325.webp" width="180" height="42" alt="15 ● 8 𝑚𝑜𝑑 23 = 2" loading="lazy" /></div>
+          <p>6. Final shared key is 2 since 𝐾𝑠 = 𝐾𝑔 = 2 . With this both parts have successfully computed the same shared secret key even though no private information was transmitted.</p>
+          <h3 id="4-2-discrete-logarithm">4.2 Discrete Logarithm</h3>
+          <p>In modular arithmetic, exponentiation is easy but when it comes to reversing the process it is much more difficult. This inverse problem is also known as discrete logarithm. Given a prime number p, a generator g and value h, the formula we will be facing that asks for x is;</p>
+          <div class="paper-equation"><img src="/assets/img/research/mathematics-of-encryption/equation-19-587.webp" width="140" height="42" alt="𝑥 𝑔 ≡ ℎ (𝑚𝑜𝑑 𝑝)" loading="lazy" /></div>
+          <p>Unlike others, actually for this one there isn’t a general algebraic formula to solve this equation in modular arithmetic. This makes determining the value of x much harder. This approach loses its value and practicality by increase of p.</p>
+          <h2 id="5-conclusion">5. Conclusion</h2>
+          <p>So in conclusion, I have investigated how mathematical methods helps us to create encryption algorithms. By exploring modular arithmetic, fast modular exponentiation, the discrete logarithm problem, I found out that encryption algorithms are secured using mathematics. I showed that mathematics is used in modern encryption methods and that these are the basics of these algorithms.</p>
+          <p>Throughout the investigation I think it became more clear that encryption relies on math and how hard it is to reverse these operations once done by following the mathematical algorithms. Modular exponentiation can be calculated efficiently even when numbers are high, while problems such as discrete logarithms become very hard as number increases. This is what makes encryption safe and beauty of mathematical algorithms.</p>
+          <p>Using values with small numbers for demonstration and examples helped me gain practical experience while doing and learn it better. Although in real world algorithms uses much higher numbers for the security.</p>
+          <p>Overall, I believe that this extended essay does show and prove how mathematics are used in encryption to be specific, in algorithms such as RSA and Diffie-Hellman. Also it does helps to explore the mathematical concepts and theories behind our daily lives and algorithms. Encryption shows that the power of these systems aren’t hiding themselves or methods but the mathematics itself, because even though the method is known it is still super hard to reverse and find the message.</p>
+          <h2 id="references">References</h2>
+          <ul class="paper-references">
+          <li>Kananda, V. (2024, November 13). Why you should use AES 256 encryption to secure your data. Progress Blogs. <a href="https://www.progress.com/blogs/use-aes-256-encryption-secure-data?utm_source=chatgpt.com">https://www.progress.com/blogs/use-aes-256-encryption-secure-data?utm_source=chatgpt.com</a></li>
+          <li>What is encryption and how does it work? | Google Cloud. (n.d.). Google Cloud. <a href="https://cloud.google.com/learn/what-is-encryption">https://cloud.google.com/learn/what-is-encryption</a></li>
+          <li>Gupta, N. (2025, January 22). Symmetric vs. Asymmetric Encryption – What are differences? SSL2BUY. <a href="https://www.ssl2buy.com/wiki/symmetric-vs-asymmetric-encryption-what-are-differences">https://www.ssl2buy.com/wiki/symmetric-vs-asymmetric-encryption-what-are-differences</a></li>
+          <li>Coprime Numbers - Definition, Meaning, Examples | What are Coprime Numbers? (n.d.). Cuemath. <a href="https://www.cuemath.com/numbers/coprime-numbers/">https://www.cuemath.com/numbers/coprime-numbers/</a></li>
+          <li>Berggren, J.L. (2026, January 30). modular arithmetic. Encyclopedia Britannica. <a href="https://www.britannica.com/science/modular-arithmetic">https://www.britannica.com/science/modular-arithmetic</a></li>
+          <li>Article - Modular arithmetic explained: basics, applications and examples - Casio Calculators. (2025, June 5). Casio Calculators.</li>
+          <li>Euclidean Algorithm | Brilliant Math &amp; Science Wiki. (n.d.). <a href="https://brilliant.org/wiki/euclidean-algorithm/">https://brilliant.org/wiki/euclidean-algorithm/</a></li>
+          <li>Britannica Editors (2025, December 13). ASCII. Encyclopedia Britannica. <a href="https://www.britannica.com/topic/ASCII">https://www.britannica.com/topic/ASCII</a></li>
+          <li>University of Utah. (2011). The euclidean algorithm and multiplicative inverses. In University of Utah. <a href="https://www.math.utah.edu/~fguevara/ACCESS2013/Euclid.pdf">https://www.math.utah.edu/~fguevara/ACCESS2013/Euclid.pdf</a></li>
+          </ul>
+          <footer class="paper-end"><a href="/research/">← All research</a></footer>
+        </article>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <span>© Göktuğ Kaan Soytürk</span>
+      <span>
+        <a href="https://github.com/goktugksoyturk" target="_blank" rel="noopener">github</a> ·
+        <a href="https://www.linkedin.com/in/göktuğ-kaan-soytürk/" target="_blank" rel="noopener">linkedin</a>
+      </span>
+    </footer>
+
+    <script src="/assets/js/utils.js" defer></script>
+    <script src="/assets/js/nav.js" defer></script>
+  </body>
+</html>

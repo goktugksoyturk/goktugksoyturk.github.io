@@ -1,0 +1,311 @@
+body {
+  display: flex;
+  flex-direction: column;
+}
+
+main {
+  flex: 1;
+  display: grid;
+  align-items: center;
+}
+
+.contact-hero {
+  display: grid;
+  grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.15fr);
+  align-items: center;
+  gap: clamp(32px, 6vw, 90px);
+  padding-block: clamp(45px, 7vw, 110px);
+}
+
+.contact-crumb {
+  color: var(--muted);
+  font: 0.8rem var(--font-mono);
+  margin: 0 0 20px;
+}
+
+.contact-crumb a:hover {
+  text-decoration: underline;
+}
+
+.contact-intro h1 {
+  font-size: clamp(3.2rem, 6.7vw, 6.5rem);
+  letter-spacing: -0.075em;
+  line-height: 0.96;
+}
+
+.contact-intro h1 span {
+  display: block;
+  color: var(--accent-text);
+}
+
+.contact-intro > p:last-child {
+  max-width: 36ch;
+  margin: 20px 0 0;
+  color: var(--ink-soft);
+  font: clamp(1rem, 1.55vw, 1.22rem)/1.55 var(--font-serif);
+}
+
+.contact-desk {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+  padding: clamp(14px, 2.5vw, 28px);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-lg);
+  background: radial-gradient(circle, #cfc7b5 1px, transparent 1px) center / 15px 15px var(--cream-soft);
+  box-shadow: var(--shadow-soft);
+}
+
+.mail-card {
+  grid-column: 1 / -1;
+  border: 1px solid #d1a449;
+  border-radius: var(--radius);
+  background: #f9e6ad;
+  color: #352606;
+  box-shadow: 2px 3px 0 #ddd2b8;
+}
+
+.mail-link {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  align-items: center;
+  gap: clamp(14px, 2.6vw, 30px);
+  min-height: 152px;
+  padding: 27px clamp(14px, 3vw, 32px) 20px;
+  border-radius: var(--radius) var(--radius) 0 0;
+  transition: background-color var(--t-med) var(--ease);
+}
+
+.mail-link:is(:hover, :focus-visible) {
+  background-color: #ffedb9;
+}
+
+.envelope {
+  position: relative;
+  isolation: isolate;
+  width: clamp(70px, 9vw, 118px);
+  aspect-ratio: 1.55;
+  margin-top: 12px;
+  background: #c48429;
+  border-radius: 7px;
+  box-shadow: 3px 6px 0 #96662644;
+  transform: rotate(-8deg);
+  transition: transform var(--t-med) var(--ease);
+}
+
+.envelope::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border: 1px solid #bd8a36;
+  border-radius: inherit;
+  background: linear-gradient(145deg, #e9b544 50%, #e5a93c 50%);
+  clip-path: polygon(0 0, 50% 58%, 100% 0, 100% 100%, 0 100%);
+}
+
+.envelope-letter {
+  position: absolute;
+  inset: 0 12% 14%;
+  display: grid;
+  place-items: center;
+  padding-bottom: 12%;
+  border: 1px solid #e5ce8f;
+  border-radius: 4px;
+  background: #fff8e5;
+  color: #795500;
+  font-size: clamp(1rem, 2.2vw, 1.65rem);
+  font-weight: 700;
+  line-height: 1;
+  transform: translateY(-29%);
+  transition: transform var(--t-med) var(--ease);
+}
+
+.mail-link:is(:hover, :focus-visible) .envelope {
+  transform: rotate(-3deg);
+}
+
+.mail-link:is(:hover, :focus-visible) .envelope-letter {
+  transform: translateY(-48%);
+}
+
+.contact-label {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.contact-label strong {
+  font-size: clamp(1.1rem, 2vw, 1.42rem);
+  line-height: 1.12;
+}
+
+.mail-link strong {
+  font-size: clamp(1.25rem, 2.5vw, 2rem);
+  letter-spacing: -0.035em;
+}
+
+.contact-label small {
+  color: inherit;
+  font-size: 0.85rem;
+  line-height: 1.35;
+}
+
+.contact-arrow {
+  display: grid;
+  place-items: center;
+  width: 30px;
+  height: 30px;
+  border: 1px solid currentColor;
+  border-radius: 50%;
+  font-size: 0.95rem;
+  transition: transform var(--t-med) var(--ease);
+}
+
+:is(.mail-link, .contact-ticket):is(:hover, :focus-visible) .contact-arrow {
+  transform: translate(2px, -2px);
+}
+
+.mail-tools {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px 14px;
+  padding: 9px clamp(12px, 2vw, 20px);
+  border-top: 1px dashed #b99a56;
+  font: 0.77rem/1.5 var(--font-mono);
+  overflow-wrap: anywhere;
+}
+
+.mail-tools button {
+  padding: 6px 10px;
+  border: 1px solid #ac8a43;
+  border-radius: var(--radius-sm);
+  background: #fff5d8;
+  color: inherit;
+  font: inherit;
+  cursor: pointer;
+}
+
+.mail-tools button:hover {
+  background: var(--accent);
+}
+
+.contact-ticket {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  grid-template-rows: auto 1fr;
+  align-items: start;
+  gap: 12px;
+  padding: 15px;
+  border: 1px solid var(--ticket-line);
+  border-radius: var(--radius);
+  background-color: var(--ticket);
+  color: var(--ticket-ink);
+  box-shadow: 2px 3px 0 #ddd2b8;
+  transition: transform var(--t-med) var(--ease), box-shadow var(--t-med) var(--ease);
+}
+
+.contact-ticket--linkedin {
+  --ticket: #e2ecef;
+  --ticket-line: #a1bbc5;
+  --ticket-ink: #173e52;
+}
+
+.contact-ticket--github {
+  --ticket: #e2eade;
+  --ticket-line: #a7b6a1;
+  --ticket-ink: #243e2e;
+}
+
+.contact-ticket:is(:hover, :focus-visible) {
+  transform: translateY(-4px);
+  box-shadow: 2px 6px 0 #ddd2b8;
+}
+
+.contact-ticket:active {
+  transform: translateY(1px);
+}
+
+.contact-ticket .contact-label {
+  grid-column: 1 / -1;
+  padding-top: 10px;
+  border-top: 1px dashed var(--ticket-line);
+}
+
+.contact-ticket .contact-arrow {
+  grid-row: 1;
+  grid-column: 2;
+}
+
+.contact-stamp {
+  display: grid;
+  place-items: center;
+  width: 40px;
+  height: 35px;
+  border-radius: var(--radius-sm);
+  background-color: var(--ticket-ink);
+  color: #fff;
+  font: 600 0.95rem/1 var(--font-mono);
+}
+
+.contact-ticket--linkedin .contact-stamp {
+  transform: rotate(-7deg);
+}
+
+.contact-ticket--github .contact-stamp {
+  transform: rotate(6deg);
+}
+
+@media (max-width: 860px) {
+  .contact-hero {
+    grid-template-columns: minmax(0, 1fr);
+    max-width: 660px;
+  }
+
+  .contact-intro h1 span {
+    display: inline;
+  }
+}
+
+@media (max-width: 400px) {
+  .contact-hero {
+    padding-top: 34px;
+  }
+
+  .contact-desk {
+    gap: 10px;
+    padding: 10px;
+  }
+
+  .mail-link {
+    min-height: 120px;
+    gap: 10px;
+    padding-inline: 10px;
+  }
+
+  .contact-ticket {
+    gap: 8px;
+    padding: 10px;
+  }
+
+  .contact-arrow {
+    width: 24px;
+    height: 24px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .mail-link:is(:hover, :focus-visible) .envelope {
+    transform: rotate(-8deg);
+  }
+
+  .mail-link:is(:hover, :focus-visible) .envelope-letter {
+    transform: translateY(-29%);
+  }
+
+  :is(.contact-ticket, .contact-arrow) {
+    transform: none !important;
+  }
+}

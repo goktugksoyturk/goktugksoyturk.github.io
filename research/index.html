@@ -4,7 +4,7 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Research — Göktuğ Kaan Soytürk</title>
-    <meta name="description" content="Things I've researched. Encryption, economics, big tech, history, biology." />
+    <meta name="description" content="Read research papers by Göktuğ Kaan Soytürk on mathematics, media, and history." />
     <link rel="shortcut icon" type="image/png" href="/favicon.png" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -13,6 +13,7 @@
     <link rel="stylesheet" href="/assets/css/base.css" />
     <link rel="stylesheet" href="/assets/css/components.css" />
     <link rel="stylesheet" href="/assets/css/subpage.css" />
+    <link rel="stylesheet" href="/assets/css/research.css" />
   </head>
   <body>
     <header class="site-nav">
@@ -30,94 +31,44 @@
     </header>
 
     <main class="subpage">
-      <section class="subpage-head">
+      <header class="subpage-head">
         <p class="crumb"><a href="/">home</a> / research</p>
         <h1 class="subpage-title">Research</h1>
-        <p class="subpage-blurb">Topics I've actually gone deep on. Mostly for IB, sometimes just because.</p>
-      </section>
+        <p class="subpage-blurb">Papers on mathematics, media, and history.</p>
+      </header>
 
-      <div class="subpage-body">
-        <aside class="sidebar">
-          <div>
-            <h4>fields</h4>
-            <ul class="facts">
-              <li>cryptography</li>
-              <li>economics</li>
-              <li>tech strategy</li>
-              <li>turkish history</li>
-              <li>biology</li>
-            </ul>
-          </div>
-          <div>
-            <h4>note</h4>
-            <p class="quote">I read a lot. Some of it sticks. The rest at least teaches me what I don't know.</p>
-          </div>
-        </aside>
-
-        <div class="content">
-          <div class="grid-3">
-
-            <article class="mini-card">
-              <div class="mono" style="font-size: 1.6rem;">🔐</div>
-              <div class="title">Encryption & Mathematics</div>
-              <div class="sub">IB Extended Essay · completed</div>
-              <div class="body">The math behind modern encryption. Number theory, modular arithmetic, and how public-key systems actually work under the hood. Started because I wanted to know how WhatsApp keeps messages private.</div>
-              <div style="margin-top: 12px;">
-                <span class="tag">Cryptography</span>
-                <span class="tag">Number Theory</span>
-                <span class="tag">IB EE</span>
-              </div>
-            </article>
-
-            <article class="mini-card">
-              <div class="mono" style="font-size: 1.6rem;">📈</div>
-              <div class="title">Exchange Rates & Interest Rates in Turkey (2014–2024)</div>
-              <div class="sub">Quantitative · Economics</div>
-              <div class="body">Tried to figure out whether Turkey's exchange rate and interest rate movements were actually correlated over the past decade. The monetary policy was pretty chaotic, so it wasn't easy to read.</div>
-              <div style="margin-top: 12px;">
-                <span class="tag">Econometrics</span>
-                <span class="tag">Turkey</span>
-                <span class="tag">Monetary Policy</span>
-              </div>
-            </article>
-
-            <article class="mini-card">
-              <div class="mono" style="font-size: 1.6rem;">🚀</div>
-              <div class="title">Google's Exponential Growth</div>
-              <div class="sub">Technology & Strategy</div>
-              <div class="body">Looked at what actually drove Google's growth from a search engine into the infrastructure it is today. Mapped the math of exponential growth onto it.</div>
-              <div style="margin-top: 12px;">
-                <span class="tag">Exponential Growth</span>
-                <span class="tag">Big Tech</span>
-                <span class="tag">Strategy</span>
-              </div>
-            </article>
-
-            <article class="mini-card">
-              <div class="mono" style="font-size: 1.6rem;">🇹🇷</div>
-              <div class="title">Atatürk and Turkey's Independence War</div>
-              <div class="sub">History · IB</div>
-              <div class="body">Researched Atatürk's role in the Turkish War of Independence. Military decisions, political maneuvering, and why the outcome probably looked very different without him.</div>
-              <div style="margin-top: 12px;">
-                <span class="tag">Turkish History</span>
-                <span class="tag">WWI Era</span>
-                <span class="tag">IB History</span>
-              </div>
-            </article>
-
-            <article class="mini-card">
-              <div class="mono" style="font-size: 1.6rem;">🌿</div>
-              <div class="title">How Pollution Affects Plant Growth</div>
-              <div class="sub">Biology · IB</div>
-              <div class="body">Tested how different pollutants — oil, detergent, salt — affect plant growth. Ran experiments measuring germination rate and leaf development under different contamination.</div>
-              <div style="margin-top: 12px;">
-                <span class="tag">Biology</span>
-                <span class="tag">Pollution</span>
-                <span class="tag">IB Science</span>
-              </div>
-            </article>
-
-          </div>
+      <div class="container">
+        <div class="research-grid">
+          <a class="mini-card research-card" href="/research/mathematics-of-encryption/">
+            <p class="eyebrow">IB Mathematics Extended Essay</p>
+            <h2>Mathematics to Ensure Data Security</h2>
+            <p>A study of the number theory behind RSA encryption and Diffie–Hellman key exchange.</p>
+            <span class="research-card-link" aria-hidden="true">Read paper →</span>
+          </a>
+          <a class="mini-card research-card" href="/research/turkey-exchange-and-interest-rates/">
+            <p class="eyebrow">IB Mathematics Internal Assessment</p>
+            <h2>Exchange Rates and Interest Rates in Turkey</h2>
+            <p>A statistical analysis of quarterly policy rates and USD/TRY exchange rates from 2014 to 2024.</p>
+            <span class="research-card-link" aria-hidden="true">Read paper →</span>
+          </a>
+          <a class="mini-card research-card" href="/research/bmw-brand-identity/">
+            <p class="eyebrow">IB English Higher Level Essay</p>
+            <h2>How BMW Commercials Reinforce Brand Identity</h2>
+            <p>A close reading of BMW commercials through their use of color, music, setting, and editing.</p>
+            <span class="research-card-link" aria-hidden="true">Read paper →</span>
+          </a>
+          <a class="mini-card research-card" href="/research/ataturk-and-turkish-independence/">
+            <p class="eyebrow">IB History Internal Assessment</p>
+            <h2>Atatürk and the Turkish War of Independence</h2>
+            <p>An inquiry into Atatürk’s leadership and its role in the Turkish War of Independence.</p>
+            <span class="research-card-link" aria-hidden="true">Read paper →</span>
+          </a>
+          <a class="mini-card research-card" href="/research/google-search-growth/">
+            <p class="eyebrow">Mathematics Research</p>
+            <h2>Research Analyses of Google’s Exponential Growth</h2>
+            <p>An analysis of annual Google searches from 2000 to 2012 using scatterplots and exponential models.</p>
+            <span class="research-card-link" aria-hidden="true">Read paper →</span>
+          </a>
         </div>
       </div>
     </main>
