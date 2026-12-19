@@ -3,21 +3,151 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Research Analyses of Google’s Exponential Growth — Göktuğ Kaan Soytürk</title>
-    <meta name="description" content="An analysis of annual Google searches from 2000 to 2012 using scatterplots and exponential models." />
+    <title>Google Searches per Year, 2000 to 2012: Growth Data</title>
+    <meta name="description" content="Google grew from about 14 billion searches in 2000 to 1.2 trillion in 2012. See the yearly table, the exponential model, and download the data as a CSV." />
+    <link rel="canonical" href="https://goktugsoyturk.dev/research/google-search-growth/" />
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
+    <meta name="author" content="Göktuğ Kaan Soytürk" />
     <meta property="og:type" content="article" />
-    <meta property="og:title" content="From 14 billion searches to 1.2 trillion in 12 years." />
-    <meta property="og:description" content="An analysis of annual Google searches from 2000 to 2012 using scatterplots and exponential models." />
+    <meta property="og:site_name" content="Göktuğ Kaan Soytürk" />
+    <meta property="og:locale" content="en_US" />
+    <meta property="og:title" content="Google Searches per Year, 2000 to 2012: Growth Data" />
+    <meta property="og:description" content="Google grew from about 14 billion searches in 2000 to 1.2 trillion in 2012. See the yearly table, the exponential model, and download the data as a CSV." />
     <meta property="og:url" content="https://goktugsoyturk.dev/research/google-search-growth/" />
+    <meta property="og:image" content="https://goktugsoyturk.dev/assets/img/research/og/google-search-growth.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Research Analyses of Google’s Exponential Growth by Göktuğ Kaan Soytürk" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta property="article:published_time" content="2026-12-15" />
+    <meta property="article:modified_time" content="2026-12-19" />
+    <meta name="citation_title" content="Research Analyses of Google’s Exponential Growth" />
+    <meta name="citation_author" content="Soytürk, Göktuğ Kaan" />
+    <meta name="citation_publication_date" content="2026/12/15" />
+    <meta name="citation_language" content="en" />
     <link rel="shortcut icon" type="image/png" href="/favicon.png" />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="preload" href="/assets/fonts/space-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="/assets/css/fonts.css" />
     <link rel="stylesheet" href="/assets/css/tokens.css" />
     <link rel="stylesheet" href="/assets/css/base.css" />
     <link rel="stylesheet" href="/assets/css/components.css" />
     <link rel="stylesheet" href="/assets/css/subpage.css" />
     <link rel="stylesheet" href="/assets/css/research.css" />
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://goktugsoyturk.dev/research/google-search-growth/#article",
+      "headline": "Google Searches per Year, 2000 to 2012: Growth Data",
+      "alternativeHeadline": "Research Analyses of Google’s Exponential Growth",
+      "description": "Google grew from about 14 billion searches in 2000 to 1.2 trillion in 2012. See the yearly table, the exponential model, and download the data as a CSV.",
+      "abstract": "Google went from about 14 billion searches in 2000 to about 1.2 trillion in 2012, which is 87 times more. That is an average growth of about 45% per year. The growth was close to exponential, but it slowed to about 10% by 2012.",
+      "genre": "Technology Research",
+      "image": "https://goktugsoyturk.dev/assets/img/research/og/google-search-growth.png",
+      "datePublished": "2026-12-15",
+      "dateModified": "2026-12-19",
+      "inLanguage": "en",
+      "isAccessibleForFree": true,
+      "author": {
+        "@id": "https://goktugsoyturk.dev/#person"
+      },
+      "publisher": {
+        "@id": "https://goktugsoyturk.dev/#person"
+      },
+      "mainEntityOfPage": "https://goktugsoyturk.dev/research/google-search-growth/",
+      "about": [
+        {
+          "@type": "Thing",
+          "name": "Google Search"
+        },
+        {
+          "@type": "Thing",
+          "name": "Exponential growth"
+        },
+        {
+          "@type": "Thing",
+          "name": "Regression analysis"
+        }
+      ],
+      "isPartOf": {
+        "@id": "https://goktugsoyturk.dev/research/#collection"
+      },
+      "citation": [
+        "https://archive.google/zeitgeist/2012",
+        "https://www.spotdev.co.uk/blog/seo/growth-of-searches-on-google"
+      ],
+      "hasPart": {
+        "@id": "https://goktugsoyturk.dev/research/google-search-growth/#dataset"
+      }
+    },
+    {
+      "@type": "Dataset",
+      "@id": "https://goktugsoyturk.dev/research/google-search-growth/#dataset",
+      "name": "Google searches per year, 2000 to 2012",
+      "description": "Annual Google search counts from 2000 to 2012 in billions, with natural logarithms, as used in this research. The 2012 value is close to the 1.2 trillion that Google reported. Values for earlier years should be treated as estimates.",
+      "url": "https://goktugsoyturk.dev/research/google-search-growth/",
+      "creator": {
+        "@id": "https://goktugsoyturk.dev/#person"
+      },
+      "datePublished": "2026-12-15",
+      "dateModified": "2026-12-19",
+      "temporalCoverage": "2000/2012",
+      "variableMeasured": [
+        "Google searches per year (billions)",
+        "Natural logarithm of searches"
+      ],
+      "isAccessibleForFree": true,
+      "inLanguage": "en",
+      "distribution": [
+        {
+          "@type": "DataDownload",
+          "encodingFormat": "text/csv",
+          "contentUrl": "https://goktugsoyturk.dev/assets/data/google-searches-2000-2012.csv"
+        }
+      ]
+    },
+    {
+      "@type": "Person",
+      "@id": "https://goktugsoyturk.dev/#person",
+      "name": "Göktuğ Kaan Soytürk",
+      "alternateName": [
+        "Goktug Kaan Soyturk",
+        "Göktuğ Soytürk"
+      ],
+      "url": "https://goktugsoyturk.dev/",
+      "sameAs": [
+        "https://github.com/goktugksoyturk",
+        "https://www.linkedin.com/in/g%C3%B6ktu%C4%9F-kaan-soyt%C3%BCrk/"
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://goktugsoyturk.dev/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Research",
+          "item": "https://goktugsoyturk.dev/research/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Research Analyses of Google’s Exponential Growth",
+          "item": "https://goktugsoyturk.dev/research/google-search-growth/"
+        }
+      ]
+    }
+  ]
+}
+    </script>
   </head>
   <body>
     <header class="site-nav">
@@ -40,19 +170,23 @@
         <h1>From 14 billion searches to 1.2 trillion in 12 years.</h1>
         <div class="paper-intro">
           <p class="paper-dek">I took the yearly search counts from 2000 to 2012 and looked for the curve behind them. It is close to exponential, with a strong fit.</p>
-          <p class="paper-meta"><strong>Research Analyses of Google’s Exponential Growth</strong>Mathematics Research<br />Göktuğ Kaan Soytürk, 4 min read</p>
+          <p class="paper-meta"><strong>Research Analyses of Google’s Exponential Growth</strong>Technology Research<br />Göktuğ Kaan Soytürk, 4 min read</p>
         </div>
-        <div class="art paper-hero" role="img" aria-label="Google searches grew from 14 billion in 2000 to 1,216 billion in 2012"><svg viewBox="0 0 1200 480" preserveAspectRatio="none" aria-hidden="true"><rect x="5.0" y="475.6" width="82.3" height="4.4" fill="#c9a24a"/><rect x="97.3" y="474.3" width="82.3" height="5.7" fill="#c9a24a"/><rect x="189.6" y="467.1" width="82.3" height="12.9" fill="#c9a24a"/><rect x="281.9" y="460.7" width="82.3" height="19.3" fill="#c9a24a"/><rect x="374.2" y="452.8" width="82.3" height="27.2" fill="#c9a24a"/><rect x="466.5" y="435.5" width="82.3" height="44.5" fill="#c9a24a"/><rect x="558.8" y="407.1" width="82.3" height="72.9" fill="#c9a24a"/><rect x="651.2" y="362.5" width="82.3" height="117.5" fill="#c9a24a"/><rect x="743.5" y="295.5" width="82.3" height="184.5" fill="#c9a24a"/><rect x="835.8" y="229.9" width="82.3" height="250.1" fill="#c9a24a"/><rect x="928.1" y="164.2" width="82.3" height="315.8" fill="#c9a24a"/><rect x="1020.4" y="129.8" width="82.3" height="350.2" fill="#c9a24a"/><rect x="1112.7" y="96.0" width="82.3" height="384.0" fill="#f5c84b"/></svg><span class="art-label art-label--start"><b>14 billion to 1.2 trillion</b>searches per year, 2000 to 2012</span></div>
+        <div class="art plot-art paper-hero" role="img" aria-label="Google searches grew from 14 billion in 2000 to 1,216 billion in 2012"><p class="plot-head"><b>14 billion to 1.2 trillion</b>Google searches per year</p><div class="plot"><div class="plot-bars"><i style="--h:1.2%"></i><i style="--h:1.5%"></i><i style="--h:3.4%"></i><i style="--h:5.0%"></i><i style="--h:7.1%"></i><i style="--h:11.6%"></i><i style="--h:19.0%"></i><i style="--h:30.6%"></i><i style="--h:48.1%"></i><i style="--h:65.1%"></i><i style="--h:82.2%"></i><i style="--h:91.2%"></i><i style="--h:100.0%"></i></div></div><p class="plot-axis"><span>2000</span><span>2012</span></p></div>
         <ul class="findings" aria-label="Key findings">
           <li><b>87 times</b>Searches in 2012 compared with 2000. That is growth of 8,586%.</li><li><b>128%</b>The biggest jump in one year, from 2001 to 2002.</li><li><b>R² = 0.973</b>How well a straight line fits the data after taking natural logarithms.</li>
         </ul>
+        <section class="answer" aria-labelledby="short-answer">
+          <h2 id="short-answer">Short answer</h2>
+          <p>Google went from about 14 billion searches in 2000 to about 1.2 trillion in 2012, which is 87 times more. That is an average growth of about 45% per year. The growth was close to exponential, but it slowed to about 10% by 2012.</p>
+        </section>
       </header>
 
       <div class="container paper-layout">
         <details class="paper-toc" open>
           <summary>On this page</summary>
           <nav aria-label="On this page"><ol>
-            <li><a href="#introduction">Introduction</a></li><li><a href="#data-and-graphs">Data and Graphs</a></li><li><a href="#analysis">Analysis</a></li><li><a href="#conclusion">Conclusion</a></li>
+            <li><a href="#introduction">Introduction</a></li><li><a href="#data-and-graphs">Data and Graphs</a></li><li><a href="#analysis">Analysis</a></li><li><a href="#conclusion">Conclusion</a></li><li><a href="#common-questions">Common questions</a></li><li><a href="#references">Sources</a></li>
           </ol></nav>
         </details>
 
@@ -67,8 +201,9 @@
 
 <h2 id="data-and-graphs">Data and Graphs</h2>
 <p>Switch the chart to the log scale to see why I used natural logarithms. Exponential growth looks like a straight line there.</p>
-<figure class="wide"><div class="chart-head"><p class="chart-title">Google searches per year, in billions</p><div class="switch" role="group" aria-label="Chart scale" data-scale-switch hidden><button type="button" data-scale="normal" aria-pressed="true">Normal scale</button><button type="button" data-scale="log" aria-pressed="false">Log scale</button></div></div><div class="chart" data-chart="google"><noscript>The chart needs JavaScript. All the numbers are in the table below.</noscript></div><figcaption>Figure 1. The dashed line is the trend fitted to the natural logarithms, ln(y) = 0.399x − 796, with R² = 0.973. On the normal scale it rises above the last points and leaves the chart.</figcaption></figure>
-<details class="fold"><summary>See the data table</summary><div class="paper-table"><table data-source><caption>Annual Google search counts and their natural logarithms</caption><thead><tr><th scope="col">Year</th><th scope="col">Searches (billions)</th><th scope="col">ln(billions)</th></tr></thead><tbody><tr><th scope="row">2000</th><td>14</td><td>2.639</td></tr><tr><th scope="row">2001</th><td>18</td><td>2.890</td></tr><tr><th scope="row">2002</th><td>41</td><td>3.714</td></tr><tr><th scope="row">2003</th><td>61</td><td>4.111</td></tr><tr><th scope="row">2004</th><td>86</td><td>4.454</td></tr><tr><th scope="row">2005</th><td>141</td><td>4.949</td></tr><tr><th scope="row">2006</th><td>231</td><td>5.442</td></tr><tr><th scope="row">2007</th><td>372</td><td>5.919</td></tr><tr><th scope="row">2008</th><td>584.4</td><td>6.371</td></tr><tr><th scope="row">2009</th><td>792</td><td>6.675</td></tr><tr><th scope="row">2010</th><td>1,000</td><td>6.908</td></tr><tr><th scope="row">2011</th><td>1,109</td><td>7.011</td></tr><tr><th scope="row">2012</th><td>1,216</td><td>7.103</td></tr></tbody></table></div></details>
+<figure class="wide chart-card"><div class="chart-head"><p class="chart-title">Google searches per year, in billions</p><div class="switch" role="group" aria-label="Chart scale" data-scale-switch hidden><button type="button" data-scale="normal" aria-pressed="true">Normal scale</button><button type="button" data-scale="log" aria-pressed="false">Log scale</button></div></div><div class="chart" data-chart="google"><noscript>The chart needs JavaScript. All the numbers are in the table below.</noscript></div><figcaption>Figure 1. The dashed line is the trend fitted to the natural logarithms, ln(y) = 0.399x − 796, with R² = 0.973. On the normal scale it rises above the last points and leaves the chart.</figcaption></figure>
+<details class="fold wide"><summary>See the data table</summary><div class="paper-table"><table data-source><caption>Annual Google search counts and their natural logarithms</caption><thead><tr><th scope="col">Year</th><th scope="col">Searches (billions)</th><th scope="col">ln(billions)</th></tr></thead><tbody><tr><th scope="row">2000</th><td>14</td><td>2.639</td></tr><tr><th scope="row">2001</th><td>18</td><td>2.890</td></tr><tr><th scope="row">2002</th><td>41</td><td>3.714</td></tr><tr><th scope="row">2003</th><td>61</td><td>4.111</td></tr><tr><th scope="row">2004</th><td>86</td><td>4.454</td></tr><tr><th scope="row">2005</th><td>141</td><td>4.949</td></tr><tr><th scope="row">2006</th><td>231</td><td>5.442</td></tr><tr><th scope="row">2007</th><td>372</td><td>5.919</td></tr><tr><th scope="row">2008</th><td>584.4</td><td>6.371</td></tr><tr><th scope="row">2009</th><td>792</td><td>6.675</td></tr><tr><th scope="row">2010</th><td>1,000</td><td>6.908</td></tr><tr><th scope="row">2011</th><td>1,109</td><td>7.011</td></tr><tr><th scope="row">2012</th><td>1,216</td><td>7.103</td></tr></tbody></table></div></details>
+<p class="data-link"><a href="/assets/data/google-searches-2000-2012.csv" download>Download the data (CSV)</a> The values before 2012 are estimates.</p>
 <p>Zeitgeist is a yearly meeting where Google shares its data, company information, and process with a few people, such as customers and C-level executives. WWW stands for World Wide Web, an information system on the internet. SEO stands for Search Engine Optimization.</p>
 
 <h2 id="analysis">Analysis</h2>
@@ -79,7 +214,7 @@
 <p>It gives <math><msup><mi>R</mi><mn>2</mn></msup><mo>=</mo><mn>0.973</mn></math> and <span class="nb"><math><mi>R</mi><mo>=</mo><mn>0.986</mn></math>,</span> almost perfect.</p>
 <h3>The biggest jump</h3>
 <p>The table and the graph show that Google searches increased every year. The biggest jump in percentages was between 2001 and 2002, when searches went from 18 billion to 41 billion. That is an increase of 128%.</p>
-<figure><p class="chart-title">Growth compared with the year before</p><div style="height:14px"></div><ul class="rate-bars"><li>2001<span style="--v:28.6">29%</span></li><li>2002<span style="--v:127.8">128%</span></li><li>2003<span style="--v:48.8">49%</span></li><li>2004<span style="--v:41.0">41%</span></li><li>2005<span style="--v:64.0">64%</span></li><li>2006<span style="--v:63.8">64%</span></li><li>2007<span style="--v:61.0">61%</span></li><li>2008<span style="--v:57.1">57%</span></li><li>2009<span style="--v:35.5">36%</span></li><li>2010<span style="--v:26.3">26%</span></li><li>2011<span style="--v:10.9">11%</span></li><li>2012<span style="--v:9.6">10%</span></li></ul><figcaption>Figure 2. From 2002 to 2009 searches grew by more than 35% every year. By 2012 the growth was about 10%.</figcaption></figure>
+<figure class="wide chart-card"><p class="chart-title">Growth compared with the year before</p><ul class="rate-columns"><li><span class="rate-value">29%</span><i style="--h:22.4%"></i><span class="rate-year">2001</span></li><li class="peak"><span class="rate-value">128%</span><i style="--h:100.0%"></i><span class="rate-year">2002</span></li><li><span class="rate-value">49%</span><i style="--h:38.2%"></i><span class="rate-year">2003</span></li><li><span class="rate-value">41%</span><i style="--h:32.1%"></i><span class="rate-year">2004</span></li><li><span class="rate-value">64%</span><i style="--h:50.1%"></i><span class="rate-year">2005</span></li><li><span class="rate-value">64%</span><i style="--h:49.9%"></i><span class="rate-year">2006</span></li><li><span class="rate-value">61%</span><i style="--h:47.7%"></i><span class="rate-year">2007</span></li><li><span class="rate-value">57%</span><i style="--h:44.7%"></i><span class="rate-year">2008</span></li><li><span class="rate-value">36%</span><i style="--h:27.8%"></i><span class="rate-year">2009</span></li><li><span class="rate-value">26%</span><i style="--h:20.6%"></i><span class="rate-year">2010</span></li><li><span class="rate-value">11%</span><i style="--h:8.5%"></i><span class="rate-year">2011</span></li><li><span class="rate-value">10%</span><i style="--h:7.5%"></i><span class="rate-year">2012</span></li></ul><figcaption>Figure 2. From 2002 to 2009 searches grew by more than 35% every year. By 2012 the growth was about 10%.</figcaption></figure>
 <p>Google increased its popularity and users day by day. I see two major reasons. The first one is marketing. The second one is the search engine optimizers and software developers who work day and night to make Google better.</p>
 <p>In total, Google went from 14 billion searches per year to 1.216 trillion. That is an 8,586% increase from 2000 to 2012, and a great success for the company. The <math><mi>R</mi></math> value also shows a strong relationship between years and searches, so a prediction from this model could be more precise.</p>
 
@@ -88,7 +223,31 @@
 <p>I think Google achieved this with its marketing strategies, talented software developers, and growth specialists. The data also shows exponential growth and a really strong correlation between the variables.</p>
 <p>Google is a really big company that improves day by day. It keeps getting more popular and gaining new users.</p>
 <p>This analysis can help internet users realize how Google is growing and where this is going. I also think it could be useful for Google’s investors, because they can see the company’s growth and try to predict it.</p>
-          <aside class="correction"><h2>Corrected after submission</h2><ul><li>Total growth from 2000 to 2012 is 8,586%, not 8,471%.</li><li>Growth from 2001 to 2002 is 128%, not 121%.</li><li>The paper said searches grew by at least 30% every year. This was not true for 2001, 2010, 2011, and 2012. The yearly rates are now shown.</li><li>The charts were redrawn from the table, and the language was edited for clarity.</li></ul></aside>
+<section class="questions" aria-labelledby="common-questions">
+<h2 id="common-questions">Common questions</h2>
+<h3>How many Google searches were there per year from 2000 to 2012?</h3>
+<p>The data in this paper starts at 14 billion in 2000. It reaches 141 billion in 2005, 1 trillion in 2010, and 1.216 trillion in 2012. The full table is above.</p>
+<h3>How fast did Google searches grow?</h3>
+<p>The average was about 45% per year from 2000 to 2012. In the fitted model, searches doubled about every 1.7 years.</p>
+<h3>Was Google’s growth really exponential?</h3>
+<p>Close to it. A straight line fits the natural logarithms of the data with R² = 0.973. But the growth slowed at the end, from 57% in 2008 to 10% in 2012, so the model should not be used to predict later years.</p>
+<h3>Why was Google so successful?</h3>
+<p>Search counts show how much Google grew, not why. In this paper I give my opinion: marketing, and the developers who kept making the search engine better.</p>
+<h3>Are these official Google numbers?</h3>
+<p>Not all of them. Google reported <a href="https://archive.google/zeitgeist/2012">1.2 trillion searches for 2012</a>. The 2000 value matches <a href="https://www.spotdev.co.uk/blog/seo/growth-of-searches-on-google">an estimate based on daily averages</a> from John Battelle. I could not confirm every year in between with a public source, so use those values as estimates.</p>
+</section>
+          <aside class="correction"><h2>Corrections</h2><ul><li>Total growth from 2000 to 2012 is 8,586%, not 8,471%.</li><li>Growth from 2001 to 2002 is 128%, not 121%.</li><li>The paper said searches grew by at least 30% every year. This was not true for 2001, 2010, 2011, and 2012. The yearly rates are now shown.</li><li>The charts were redrawn from the table, and the language was edited for clarity.</li></ul></aside>
+          <details class="fold" id="references"><summary>Sources (2)</summary>
+          <ul class="paper-references">
+          <li>Google. (2012). Zeitgeist 2012. <a href="https://archive.google/zeitgeist/2012">https://archive.google/zeitgeist/2012</a></li>
+          <li>Rooney, J. (2017, January 10). Growth of searches on Google. SpotDev. <a href="https://www.spotdev.co.uk/blog/seo/growth-of-searches-on-google">https://www.spotdev.co.uk/blog/seo/growth-of-searches-on-google</a> Added in December 2026 to check the 2000 value.</li>
+          </ul>
+          </details>
+          <section class="cite" aria-labelledby="cite">
+          <h2 id="cite">Cite this paper</h2>
+          <p>Soytürk, G. K. (2026). <cite>Research Analyses of Google’s Exponential Growth</cite>. https://goktugsoyturk.dev/research/google-search-growth/</p>
+          <p class="cite-dates">Technology Research. Published <time datetime="2026-12-15">15 December 2026</time>. Updated <time datetime="2026-12-19">19 December 2026</time>.</p>
+          </section>
         </article>
       </div>
 
@@ -101,9 +260,10 @@
               <h2>BMW turned a rival’s retirement into its own ad.</h2>
               <p class="story-dek">How does BMW use transitions, color grading, music, and setting to reinforce its brand identity?</p>
               <p class="story-title">How BMW Commercials Reinforce Brand Identity</p>
-              <p class="story-meta">IB English Higher Level Essay, 6 min read</p>
+              <p class="story-meta">Media Research, 6 min read</p>
             </div>
           </a>
+          <ul class="related" aria-label="More research"><li><a href="/research/mathematics-of-encryption/">The math behind RSA and Diffie-Hellman, with worked examples</a></li><li><a href="/research/turkey-exchange-and-interest-rates/">Turkey’s interest rate and the USD/TRY exchange rate, 2014 to 2024</a></li><li><a href="/research/ataturk-and-turkish-independence/">Why Atatürk was important in the Turkish War of Independence</a></li></ul>
           <a class="all" href="/research/">All research</a>
         </div>
       </section>

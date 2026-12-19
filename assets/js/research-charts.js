@@ -22,6 +22,7 @@
   const gridY = (ticks, y, x0, x1, fmt) => ticks.map((t) =>
     `<line class="grid" x1="${x0}" x2="${x1}" y1="${y(t)}" y2="${y(t)}"/>` +
     text(x0 - 8, y(t) + 4, fmt(t), "end")).join("");
+  const baseline = (x0, x1, y) => `<line class="axis" x1="${x0}" x2="${x1}" y1="${y}" y2="${y}"/>`;
 
   // draw(width) returns { height, svg, points: [{ x, y: [..], html }], cross, label }
   function mount(el, draw) {
@@ -91,17 +92,18 @@
     const years = rows.map((r) => +r.label);
     const fit = regression(rows.map((r, i) => [years[i], Math.log(r.v[0])]));
     const render = mount(google, (w) => {
-      const h = w < 500 ? 320 : 400, L = 50, R = w - 16, T = 24, B = h - 34;
-      const x = scale(2000, 2012, L + 8, R - 8);
-      const raw = log ? scale(Math.log(10), Math.log(2500), B, T) : scale(0, 1400, B, T);
+      const h = w < 500 ? 320 : 400, L = 48, R = w - 48, T = 24, B = h - 34;
+      const x = scale(2000, 2012, L + 8, R);
+      const raw = log ? scale(Math.log(10), Math.log(2500), B, T) : scale(0, 1500, B, T);
       const y = (v) => raw(log ? Math.log(v) : v);
-      const ticks = log ? [10, 100, 1000] : [0, 350, 700, 1050, 1400];
+      const ticks = log ? [10, 100, 1000] : [0, 500, 1000, 1500];
       const curve = [];
       for (let t = 2000; t <= 2012.001; t += 0.1) {
         const v = Math.exp(fit(t));
-        if (log || v <= 1400) curve.push([x(t), y(v)]);
+        if (log || v <= 1500) curve.push([x(t), y(v)]);
       }
-      const end = curve[curve.length - 1];
+      const tag = log ? [x(2004) + 12, y(Math.exp(fit(2004))) + 22, "start"] : [x(2010.2), y(1300), "end"];
+      const last = rows[rows.length - 1];
       return {
         height: h,
         label: `Google searches per year, 2000 to 2012, ${log ? "log" : "normal"} scale.`,
@@ -110,11 +112,12 @@
           x: x(years[i]), y: [y(r.v[0])],
           html: `<b>${r.label}</b><br>${r.v[0].toLocaleString("en")} billion searches`,
         })),
-        svg: gridY(ticks, y, L, R, (t) => t.toLocaleString("en")) +
+        svg: gridY(ticks, y, L, R, (t) => t.toLocaleString("en")) + baseline(L, R, B) +
           years.filter((t) => t % (w < 500 ? 4 : 2) === 0).map((t) => text(x(t), h - 10, t, "middle")).join("") +
           `<path class="fit" d="${path(curve)}"/>` +
-          text(end[0] - 10, end[1] + (log ? -8 : 14), "Fitted trend", "end", "label") +
-          rows.map((r, i) => `<circle class="dot" cx="${x(years[i])}" cy="${y(r.v[0])}" r="6"/>`).join(""),
+          text(tag[0], tag[1], "Fitted trend", tag[2], "label") +
+          rows.map((r, i) => `<circle class="dot" cx="${x(years[i])}" cy="${y(r.v[0])}" r="5"/>`).join("") +
+          text(x(2012) + 10, y(last.v[0]) + 4, last.v[0].toLocaleString("en"), "start", "label"),
       };
     });
     const sw = document.querySelector("[data-scale-switch]");
@@ -134,17 +137,25 @@
     // 2023 Q4 is missing, so place quarters by date and break the line there.
     const when = rows.map((r) => +r.label.slice(0, 4) + (+r.label.slice(6) - 1) / 4);
     mount(time, (w) => {
-      const L = 46, R = w - 14, a = [34, 180], b = [236, 400], h = 432;
-      const x = scale(2014, 2024.75, L + 4, R - 4);
+      const L = 46, R = w - 52, a = [40, 190], b = [268, 438], h = 472;
+      const x = scale(2014, 2024.75, L + 6, R);
       const y1 = scale(0, 50, a[1], a[0]), y2 = scale(0, 40, b[1], b[0]);
-      const line = (k, y) => {
-        let d = "";
-        rows.forEach((r, i) => {
-          const gap = i === 0 || when[i] - when[i - 1] > 0.3;
-          d += `${gap ? "M" : "L"}${x(when[i]).toFixed(1)},${y(r.v[k]).toFixed(1)}`;
-        });
-        return `<path class="line" d="${d}"/>`;
+      const runs = [];
+      rows.forEach((r, i) => {
+        if (i === 0 || when[i] - when[i - 1] > 0.3) runs.push([]);
+        runs[runs.length - 1].push(i);
+      });
+      const series = (k, y, cls, value) => {
+        const last = rows.length - 1, end = [x(when[last]), y(rows[last].v[k])];
+        return runs.map((run) => {
+          const d = path(run.map((i) => [x(when[i]), y(rows[i].v[k])]));
+          return `<path class="area ${cls}" d="${d}L${x(when[run[run.length - 1]])},${y(0)}L${x(when[run[0]])},${y(0)}Z"/>` +
+            `<path class="line ${cls}" d="${d}"/>`;
+        }).join("") + `<circle class="dot ${cls}" cx="${end[0]}" cy="${end[1]}" r="5"/>` +
+          text(end[0] + 10, end[1] + 4, value, "start", "label");
       };
+      const gap = ([top, bottom]) =>
+        `<rect class="gap" x="${x(2023.5)}" y="${top}" width="${x(2024) - x(2023.5)}" height="${bottom - top}"/>`;
       const years = [2014, 2016, 2018, 2020, 2022, 2024].filter((t) => w > 500 || t % 4 === 0);
       return {
         height: h,
@@ -154,8 +165,10 @@
           x: x(when[i]), y: [y1(r.v[0]), y2(r.v[1])],
           html: `<b>${r.label}</b><br>Policy rate ${r.v[0]}%<br>1 USD = ${r.v[1].toFixed(2)} TRY`,
         })),
-        svg: text(0, 14, "Policy rate", "start", "label") + gridY([0, 25, 50], y1, L, R, (t) => t + "%") + line(0, y1) +
-          text(0, 216, "Turkish lira for 1 US dollar", "start", "label") + gridY([0, 20, 40], y2, L, R, String) + line(1, y2) +
+        svg: text(0, 14, "Policy rate", "start", "label") + gap(a) + gridY([0, 25, 50], y1, L, R, (t) => t + "%") +
+          baseline(L, R, a[1]) + series(0, y1, "alt", "50%") +
+          text(0, 242, "Turkish lira for 1 US dollar", "start", "label") + gap(b) + gridY([0, 20, 40], y2, L, R, String) +
+          baseline(L, R, b[1]) + series(1, y2, "", "35.14") +
           years.map((t) => text(x(t), h - 8, t, "middle")).join(""),
       };
     });
@@ -165,7 +178,7 @@
   if (scatter) {
     const fit = regression(rows.map((r) => r.v));
     mount(scatter, (w) => {
-      const h = w < 500 ? 340 : 420, L = 34, R = w - 14, T = 32, B = h - 52;
+      const h = w < 500 ? 350 : 430, L = 34, R = w - 14, T = 40, B = h - 56;
       const x = scale(0, 52, L, R), y = scale(0, 40, B, T);
       return {
         height: h,
@@ -175,11 +188,12 @@
           html: `<b>${r.label}</b><br>Policy rate ${r.v[0]}%<br>1 USD = ${r.v[1].toFixed(2)} TRY`,
         })),
         svg: text(0, 14, "Turkish lira for 1 US dollar", "start", "label") +
-          gridY([0, 10, 20, 30, 40], y, L, R, String) +
+          gridY([0, 10, 20, 30, 40], y, L, R, String) + baseline(L, R, B) +
           [0, 10, 20, 30, 40, 50].map((t) => text(x(t), B + 20, t + "%", "middle")).join("") +
           text(R, h - 8, "Policy rate", "end", "label") +
           `<path class="fit" d="${path([[x(5), y(fit(5))], [x(52), y(fit(52))]])}"/>` +
-          rows.map((r) => `<circle class="dot" cx="${x(r.v[0])}" cy="${y(r.v[1])}" r="6"/>`).join(""),
+          rows.map((r) => `<circle class="dot many" cx="${x(r.v[0])}" cy="${y(r.v[1])}" r="6"/>`).join("") +
+          text(x(50) - 14, y(35), "All of 2024", "end", "label"),
       };
     });
   }

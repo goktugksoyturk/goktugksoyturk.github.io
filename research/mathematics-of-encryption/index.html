@@ -3,21 +3,132 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Mathematics to Ensure Data Security — Göktuğ Kaan Soytürk</title>
-    <meta name="description" content="A study of the number theory behind RSA encryption and Diffie–Hellman key exchange." />
+    <title>The Math Behind RSA and Diffie-Hellman, With Examples</title>
+    <meta name="description" content="Learn the math behind RSA and Diffie-Hellman with small numbers. Follow p = 61, q = 53 step by step, and encrypt your own word in the live demo." />
+    <link rel="canonical" href="https://goktugsoyturk.dev/research/mathematics-of-encryption/" />
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
+    <meta name="author" content="Göktuğ Kaan Soytürk" />
     <meta property="og:type" content="article" />
-    <meta property="og:title" content="The method is public. The message is still safe." />
-    <meta property="og:description" content="A study of the number theory behind RSA encryption and Diffie–Hellman key exchange." />
+    <meta property="og:site_name" content="Göktuğ Kaan Soytürk" />
+    <meta property="og:locale" content="en_US" />
+    <meta property="og:title" content="The Math Behind RSA and Diffie-Hellman, With Examples" />
+    <meta property="og:description" content="Learn the math behind RSA and Diffie-Hellman with small numbers. Follow p = 61, q = 53 step by step, and encrypt your own word in the live demo." />
     <meta property="og:url" content="https://goktugsoyturk.dev/research/mathematics-of-encryption/" />
+    <meta property="og:image" content="https://goktugsoyturk.dev/assets/img/research/og/mathematics-of-encryption.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Mathematics to Ensure Data Security by Göktuğ Kaan Soytürk" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta property="article:published_time" content="2026-12-15" />
+    <meta property="article:modified_time" content="2026-12-19" />
+    <meta name="citation_title" content="Mathematics to Ensure Data Security" />
+    <meta name="citation_author" content="Soytürk, Göktuğ Kaan" />
+    <meta name="citation_publication_date" content="2026/12/15" />
+    <meta name="citation_language" content="en" />
     <link rel="shortcut icon" type="image/png" href="/favicon.png" />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="preload" href="/assets/fonts/space-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="/assets/css/fonts.css" />
     <link rel="stylesheet" href="/assets/css/tokens.css" />
     <link rel="stylesheet" href="/assets/css/base.css" />
     <link rel="stylesheet" href="/assets/css/components.css" />
     <link rel="stylesheet" href="/assets/css/subpage.css" />
     <link rel="stylesheet" href="/assets/css/research.css" />
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://goktugsoyturk.dev/research/mathematics-of-encryption/#article",
+      "headline": "The Math Behind RSA and Diffie-Hellman, With Examples",
+      "alternativeHeadline": "Mathematics to Ensure Data Security",
+      "description": "Learn the math behind RSA and Diffie-Hellman with small numbers. Follow p = 61, q = 53 step by step, and encrypt your own word in the live demo.",
+      "abstract": "RSA and Diffie-Hellman are safe because some math is easy in one direction and very hard in the other. RSA depends on how hard it is to split a huge number into its two primes. Diffie-Hellman depends on the discrete logarithm. Modular arithmetic makes both of them work.",
+      "genre": "Cryptography Research",
+      "image": "https://goktugsoyturk.dev/assets/img/research/og/mathematics-of-encryption.png",
+      "datePublished": "2026-12-15",
+      "dateModified": "2026-12-19",
+      "inLanguage": "en",
+      "isAccessibleForFree": true,
+      "author": {
+        "@id": "https://goktugsoyturk.dev/#person"
+      },
+      "publisher": {
+        "@id": "https://goktugsoyturk.dev/#person"
+      },
+      "mainEntityOfPage": "https://goktugsoyturk.dev/research/mathematics-of-encryption/",
+      "about": [
+        {
+          "@type": "Thing",
+          "name": "RSA cryptosystem"
+        },
+        {
+          "@type": "Thing",
+          "name": "Diffie-Hellman key exchange"
+        },
+        {
+          "@type": "Thing",
+          "name": "Modular arithmetic"
+        },
+        {
+          "@type": "Thing",
+          "name": "Number theory"
+        }
+      ],
+      "isPartOf": {
+        "@id": "https://goktugsoyturk.dev/research/#collection"
+      },
+      "citation": [
+        "https://www.progress.com/blogs/use-aes-256-encryption-secure-data",
+        "https://cloud.google.com/learn/what-is-encryption",
+        "https://www.ssl2buy.com/wiki/symmetric-vs-asymmetric-encryption-what-are-differences",
+        "https://www.cuemath.com/numbers/coprime-numbers/",
+        "https://www.britannica.com/science/modular-arithmetic",
+        "https://brilliant.org/wiki/euclidean-algorithm/",
+        "https://www.britannica.com/topic/ASCII",
+        "https://www.math.utah.edu/~fguevara/ACCESS2013/Euclid.pdf"
+      ]
+    },
+    {
+      "@type": "Person",
+      "@id": "https://goktugsoyturk.dev/#person",
+      "name": "Göktuğ Kaan Soytürk",
+      "alternateName": [
+        "Goktug Kaan Soyturk",
+        "Göktuğ Soytürk"
+      ],
+      "url": "https://goktugsoyturk.dev/",
+      "sameAs": [
+        "https://github.com/goktugksoyturk",
+        "https://www.linkedin.com/in/g%C3%B6ktu%C4%9F-kaan-soyt%C3%BCrk/"
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://goktugsoyturk.dev/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Research",
+          "item": "https://goktugsoyturk.dev/research/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Mathematics to Ensure Data Security",
+          "item": "https://goktugsoyturk.dev/research/mathematics-of-encryption/"
+        }
+      ]
+    }
+  ]
+}
+    </script>
   </head>
   <body>
     <header class="site-nav">
@@ -40,7 +151,7 @@
         <h1>The method is public.<br />The message is still safe.</h1>
         <div class="paper-intro">
           <p class="paper-dek">RSA and Diffie-Hellman protect messages without hiding how they work. I follow the number theory behind them, then use it to encrypt my own name.</p>
-          <p class="paper-meta"><strong>Mathematics to Ensure Data Security</strong>IB Mathematics Extended Essay<br />Göktuğ Kaan Soytürk, 11 min read</p>
+          <p class="paper-meta"><strong>Mathematics to Ensure Data Security</strong>Cryptography Research<br />Göktuğ Kaan Soytürk, 11 min read</p>
         </div>
         <section class="rsa" data-rsa aria-label="Try RSA encryption">
           <form class="rsa-form" hidden>
@@ -59,13 +170,17 @@
         <ul class="findings" aria-label="Key findings">
           <li><b>2 keys</b>RSA uses one key that everyone can see and one that stays secret.</li><li><b>2753</b>The private key in my example, found step by step with the Euclidean Algorithm.</li><li><b>Easy, then hard</b>Raising a number to a power is fast. Going backwards gets very hard as the numbers grow.</li>
         </ul>
+        <section class="answer" aria-labelledby="short-answer">
+          <h2 id="short-answer">Short answer</h2>
+          <p>RSA and Diffie-Hellman are safe because some math is easy in one direction and very hard in the other. RSA depends on how hard it is to split a huge number into its two primes. Diffie-Hellman depends on the discrete logarithm. Modular arithmetic makes both of them work.</p>
+        </section>
       </header>
 
       <div class="container paper-layout">
         <details class="paper-toc" open>
           <summary>On this page</summary>
           <nav aria-label="On this page"><ol>
-            <li><a href="#1-introduction">1. Introduction</a></li><li><a href="#2-mathematical-foundations">2. Mathematical Foundations</a></li><li><a href="#3-rsa-algorithm">3. RSA Algorithm</a></li><li><a href="#4-diffiehellman-discrete-logarithm">4. Diffie-Hellman and the Discrete Logarithm</a></li><li><a href="#5-conclusion">5. Conclusion</a></li><li><a href="#references">References</a></li>
+            <li><a href="#1-introduction">1. Introduction</a></li><li><a href="#2-mathematical-foundations">2. Mathematical Foundations</a></li><li><a href="#3-rsa-algorithm">3. RSA Algorithm</a></li><li><a href="#4-diffiehellman-discrete-logarithm">4. Diffie-Hellman and the Discrete Logarithm</a></li><li><a href="#5-conclusion">5. Conclusion</a></li><li><a href="#common-questions">Common questions</a></li><li><a href="#references">References</a></li>
           </ol></nav>
         </details>
 
@@ -75,17 +190,17 @@
 <p>Encryption plays a fundamental role in our daily lives, from banking to texting our friends. It uses mathematics to turn data into an unreadable format. This prevents unauthorized access to our passwords, bank information, texts, and more.</p>
 <h3 id="1-2-importance-and-transcendence">1.2 Importance and Transcendence</h3>
 <p>Encryption relies on deep mathematics such as modular arithmetic, number theory, the totient function, algorithms, and equations. Mathematics plays an important role in our daily life in every way, and I think encryption is one of the most important examples.</p>
-<p>For me, it is important to study encryption because it directly affects the security and privacy of data in our increasingly digital world. As a student, and probably a future professional in a field like computer science, I need to understand encryption to develop better and more secure digital systems.</p>
+<p>For me, it is important to study encryption because it directly affects the security and privacy of data in our increasingly digital world. As someone who builds software, I need to understand encryption to develop better and more secure digital systems.</p>
 <h3 id="1-3-research-question">1.3 Research Question</h3>
 <p>My research question is: “How do mathematical tools like modular arithmetic and number theory help to create algorithms like RSA and Diffie-Hellman that ensure data security?” Since mathematics plays such a huge role, it is essential to look deeply into encryption through mathematics.</p>
 <h3 id="1-4-purpose-and-goal">1.4 Purpose and Goal</h3>
-<p>The purpose of this extended essay is to explore the mathematical tools and principles behind the encryption process, which helps us with data security and much more in today’s technology. The goal is to develop mathematical knowledge and to show these tools clearly. This investigation will highlight where mathematics and cybersecurity meet.</p>
+<p>The purpose of this paper is to explore the mathematical tools and principles behind the encryption process, which helps us with data security and much more in today’s technology. The goal is to develop mathematical knowledge and to show these tools clearly. This investigation will highlight where mathematics and cybersecurity meet.</p>
 <h3 id="1-5-methodology">1.5 Methodology</h3>
 <p>I will use a mixed-method approach. It combines research with practical analysis of encryption algorithms, based on derivations, proofs, and numerical examples. I will study their mathematical foundations and look at real-world applications to understand how effective they are.</p>
 <p>For the mathematics, I will focus on modular arithmetic, prime factorization, Euler’s totient function, and symmetric and asymmetric encryption. For the real-world applications, I will work through examples and analyze encryption methods.</p>
 <h3 id="1-6-interest">1.6 Interest</h3>
-<p>I chose this topic for my Extended Essay because I love technology. Back in the sixth grade, I discovered this interest in coding classes at my school with my teacher. Since then, I read articles, search for new technologies, and try them.</p>
-<p>When this opportunity came up, I knew that I would do something that combines mathematics and technology. For me, this Extended Essay is a combination of those two interests. I believe that when I finish it, I will be glad I chose it.</p>
+<p>I chose this topic because I love technology. Back in the sixth grade, I discovered this interest in coding classes at my school with my teacher. Since then, I read articles, search for new technologies, and try them.</p>
+<p>When this opportunity came up, I knew that I would do something that combines mathematics and technology. For me, this research is a combination of those two interests. I believe that when I finish it, I will be glad I chose it.</p>
 
 <h2 id="2-mathematical-foundations">2. Mathematical Foundations</h2>
 <h3 id="2-1-modular-arithmetic">2.1 Modular Arithmetic</h3>
@@ -228,10 +343,23 @@
 <p>In conclusion, I have investigated how mathematical methods help us create encryption algorithms. By exploring modular arithmetic, fast modular exponentiation, and the discrete logarithm problem, I found that encryption algorithms are secured using mathematics. I showed that these ideas are the basics of modern encryption methods.</p>
 <p>During the investigation it became clearer to me how much encryption relies on math, and how hard it is to reverse these operations once they are done. Modular exponentiation can be calculated efficiently even when the numbers are large, while problems such as discrete logarithms become very hard as the numbers increase. This is what makes encryption safe, and it is the beauty of these algorithms.</p>
 <p>Using small numbers in the examples helped me gain practical experience and learn it better. Real-world algorithms use much larger numbers for security.</p>
-<p>Overall, I believe this extended essay shows how mathematics is used in encryption, specifically in algorithms such as RSA and Diffie-Hellman. It also helps to explore the mathematical concepts behind our daily lives.</p>
+<p>Overall, I believe this paper shows how mathematics is used in encryption, specifically in algorithms such as RSA and Diffie-Hellman. It also helps to explore the mathematical concepts behind our daily lives.</p>
 <blockquote class="pull">Even when the method is known, it is still super hard to reverse it and find the message.</blockquote>
 <p>The power of these systems does not come from hiding the system or the method. It comes from the mathematics itself.</p>
-          <aside class="correction"><h2>Corrected after submission</h2><ul><li>Three ciphertext values in the “Goktug” example were wrong. G is now 669, u is 2160, and g is 2923. The decryption example now matches.</li><li>The roles of the public and private keys were swapped in one sentence.</li><li>The powers in section 2.4 are now multiplied, not added.</li><li>Missing exponents were restored, repeated lines were removed, and the language was edited for clarity.</li></ul></aside>
+<section class="questions" aria-labelledby="common-questions">
+<h2 id="common-questions">Common questions</h2>
+<h3>How does RSA work with small numbers?</h3>
+<p>Take p = 61 and q = 53. Then n = 3233 and φ(n) = 3120. With the public exponent 17, the private exponent is 2753. The letter G is 71 in ASCII. It becomes 71<sup>17</sup> mod 3233 = 669, and 669<sup>2753</sup> mod 3233 gives 71 again.</p>
+<h3>How do you find the RSA private key?</h3>
+<p>You find a number d where 17 · d leaves the remainder 1 when you divide it by 3120. The Euclidean Algorithm gives d = 2753. You can check it: 17 · 2753 = 46,801, and 46,801 = 15 · 3120 + 1.</p>
+<h3>What is a simple Diffie-Hellman example?</h3>
+<p>Use p = 23 and g = 5. One person keeps 6 secret and sends 5<sup>6</sup> mod 23 = 8. The other keeps 15 secret and sends 5<sup>15</sup> mod 23 = 19. Both of them calculate the same shared key, 2.</p>
+<h3>What is the difference between RSA and Diffie-Hellman?</h3>
+<p>RSA can encrypt a message with a public key and decrypt it with a private key. Diffie-Hellman does not encrypt the message. It lets two people create the same secret key over a public network.</p>
+<h3>Are the numbers in this example secure?</h3>
+<p>No. They are small so you can follow the steps. Real RSA keys use numbers with hundreds of digits.</p>
+</section>
+          <aside class="correction"><h2>Corrections</h2><ul><li>Three ciphertext values in the “Goktug” example were wrong. G is now 669, u is 2160, and g is 2923. The decryption example now matches.</li><li>The roles of the public and private keys were swapped in one sentence.</li><li>The powers in section 2.4 are now multiplied, not added.</li><li>Missing exponents were restored, repeated lines were removed, and the language was edited for clarity.</li></ul></aside>
           <details class="fold" id="references"><summary>References (9)</summary>
           <ul class="paper-references">
           <li>Kananda, V. (2024, November 13). Why you should use AES 256 encryption to secure your data. Progress Blogs. <a href="https://www.progress.com/blogs/use-aes-256-encryption-secure-data">https://www.progress.com/blogs/use-aes-256-encryption-secure-data</a></li>
@@ -245,6 +373,11 @@
           <li>University of Utah. (2011). The euclidean algorithm and multiplicative inverses. In University of Utah. <a href="https://www.math.utah.edu/~fguevara/ACCESS2013/Euclid.pdf">https://www.math.utah.edu/~fguevara/ACCESS2013/Euclid.pdf</a></li>
           </ul>
           </details>
+          <section class="cite" aria-labelledby="cite">
+          <h2 id="cite">Cite this paper</h2>
+          <p>Soytürk, G. K. (2026). <cite>Mathematics to Ensure Data Security</cite>. https://goktugsoyturk.dev/research/mathematics-of-encryption/</p>
+          <p class="cite-dates">Cryptography Research. Published <time datetime="2026-12-15">15 December 2026</time>. Updated <time datetime="2026-12-19">19 December 2026</time>.</p>
+          </section>
         </article>
       </div>
 
@@ -252,14 +385,15 @@
         <div class="container">
           <p>Read next</p>
           <a class="story story--lead" href="/research/turkey-exchange-and-interest-rates/">
-            <div class="art art--gold " role="img" aria-label="The dollar rose from 2.19 lira in 2014 to 35.14 lira at the end of 2024"><svg viewBox="0 0 1200 480" preserveAspectRatio="none" aria-hidden="true"><path d="M0.0,452.6L28.6,453.3L57.1,451.6L85.7,451.0L114.3,447.4L142.9,446.3L171.4,441.8L200.0,443.6L228.6,444.9L257.1,443.7L285.7,440.1L314.3,436.1L342.9,434.3L371.4,435.8L400.0,434.8L428.6,432.7L457.1,430.4L485.7,421.5L514.3,404.4L542.9,414.0L571.4,410.3L600.0,408.0L628.6,408.9L657.1,405.5L685.7,397.7L714.3,394.4L742.9,382.6L771.4,387.2L800.0,375.4L828.6,371.1L857.1,368.8L885.7,317.2L914.3,295.9L942.9,267.1L971.4,249.1L1000.0,245.9L1028.6,239.6L1057.1,154.4L1085.7,135.7L1114.3,75.6L1142.9,68.0L1171.4,53.0L1200.0,40.0L1200,480L0,480Z" fill="#22251e22"/><path d="M0.0,452.6L28.6,453.3L57.1,451.6L85.7,451.0L114.3,447.4L142.9,446.3L171.4,441.8L200.0,443.6L228.6,444.9L257.1,443.7L285.7,440.1L314.3,436.1L342.9,434.3L371.4,435.8L400.0,434.8L428.6,432.7L457.1,430.4L485.7,421.5L514.3,404.4L542.9,414.0L571.4,410.3L600.0,408.0L628.6,408.9L657.1,405.5L685.7,397.7L714.3,394.4L742.9,382.6L771.4,387.2L800.0,375.4L828.6,371.1L857.1,368.8L885.7,317.2L914.3,295.9L942.9,267.1L971.4,249.1L1000.0,245.9L1028.6,239.6L1057.1,154.4L1085.7,135.7L1114.3,75.6L1142.9,68.0L1171.4,53.0L1200.0,40.0" fill="none" stroke="#22251e" stroke-width="4" vector-effect="non-scaling-stroke" stroke-linejoin="round"/></svg><span class="art-label art-label--start"><b>2.19 lira</b>for 1 dollar, start of 2014</span><span class="art-label art-label--end" style="color:var(--cream);background:var(--ink);padding:8px 12px;border-radius:6px"><b>35.14 lira</b>end of 2024</span></div>
+            <div class="art art--ink plot-art" role="img" aria-label="The dollar rose from 2.19 lira in 2014 to 35.14 lira at the end of 2024"><p class="plot-head"><b>2.19 to 35.14 lira</b>The price of 1 US dollar</p><div class="plot"><svg viewBox="0 0 1000 400" preserveAspectRatio="none" aria-hidden="true"><path class="plot-area" d="M0.0,375.7L23.3,376.3L46.5,374.8L69.8,374.2L93.0,371.1L116.3,370.1L139.5,366.1L162.8,367.7L186.0,368.9L209.3,367.8L232.6,364.6L255.8,361.0L279.1,359.4L302.3,360.8L325.6,359.9L348.8,358.0L372.1,356.0L395.3,348.1L418.6,332.9L441.9,341.4L465.1,338.1L488.4,336.1L511.6,336.9L534.9,333.9L558.1,327.0L581.4,324.0L604.7,313.6L627.9,317.7L651.2,307.2L674.4,303.3L697.7,301.3L720.9,255.6L744.2,236.7L767.4,211.1L790.7,195.1L814.0,192.2L837.2,186.7L860.5,111.1L883.7,94.4L883.7,400L0.0,400ZM930.2,41.1L953.5,34.4L976.7,21.1L1000.0,9.6L1000.0,400L930.2,400Z"/><path class="plot-line" d="M0.0,375.7L23.3,376.3L46.5,374.8L69.8,374.2L93.0,371.1L116.3,370.1L139.5,366.1L162.8,367.7L186.0,368.9L209.3,367.8L232.6,364.6L255.8,361.0L279.1,359.4L302.3,360.8L325.6,359.9L348.8,358.0L372.1,356.0L395.3,348.1L418.6,332.9L441.9,341.4L465.1,338.1L488.4,336.1L511.6,336.9L534.9,333.9L558.1,327.0L581.4,324.0L604.7,313.6L627.9,317.7L651.2,307.2L674.4,303.3L697.7,301.3L720.9,255.6L744.2,236.7L767.4,211.1L790.7,195.1L814.0,192.2L837.2,186.7L860.5,111.1L883.7,94.4M930.2,41.1L953.5,34.4L976.7,21.1L1000.0,9.6"/></svg><i class="plot-dot" style="top:2.4%"></i></div><p class="plot-axis"><span>2014</span><span>2024</span></p></div>
             <div class="story-copy">
               <h2>Turkey’s interest rate hit 50%. The lira kept falling.</h2>
               <p class="story-dek">How did Turkey’s policy rate and the USD/TRY exchange rate relate from 2014 to 2024?</p>
               <p class="story-title">Exchange Rates and Interest Rates in Turkey</p>
-              <p class="story-meta">IB Mathematics Internal Assessment, 5 min read</p>
+              <p class="story-meta">Economics Research, 5 min read</p>
             </div>
           </a>
+          <ul class="related" aria-label="More research"><li><a href="/research/google-search-growth/">Google searches per year, 2000 to 2012, and the exponential model</a></li><li><a href="/research/ataturk-and-turkish-independence/">Why Atatürk was important in the Turkish War of Independence</a></li><li><a href="/research/bmw-brand-identity/">How BMW’s Mercedes CEO retirement ad builds its brand identity</a></li></ul>
           <a class="all" href="/research/">All research</a>
         </div>
       </section>

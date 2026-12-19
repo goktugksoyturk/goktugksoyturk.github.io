@@ -19,12 +19,11 @@
     const box = body.getBoundingClientRect();
     const start = box.top + scrollY - nav.offsetHeight;
     const length = Math.max(1, box.height - innerHeight + nav.offsetHeight);
-    bar.style.transform = `scaleX(${GKS.clamp((scrollY - start) / length, 0, 1)})`;
-
     let current = 0;
     heads.forEach((h, i) => {
       if (h && h.getBoundingClientRect().top < 170) current = i;
     });
+    bar.style.transform = `scaleX(${GKS.clamp((scrollY - start) / length, 0, 1)})`;
     links.forEach((a, i) => {
       if (i === current) a.setAttribute("aria-current", "location");
       else a.removeAttribute("aria-current");

@@ -1,0 +1,16 @@
+# Research by Göktuğ Kaan Soytürk
+
+> Five papers by Göktuğ Kaan Soytürk: RSA encryption, Turkey’s interest rate and the lira, Google’s search growth, Atatürk, and BMW’s brand identity. The papers are self-published and not peer reviewed.
+
+## Papers
+
+- [Mathematics to Ensure Data Security](https://goktugsoyturk.dev/research/mathematics-of-encryption/): RSA and Diffie-Hellman are safe because some math is easy in one direction and very hard in the other. RSA depends on how hard it is to split a huge number into its two primes. Diffie-Hellman depends on the discrete logarithm. Modular arithmetic makes both of them work.
+- [Exchange Rates and Interest Rates in Turkey](https://goktugsoyturk.dev/research/turkey-exchange-and-interest-rates/): From 2014 to 2024, Turkey’s policy rate and the USD/TRY exchange rate rose together. The correlation is r = 0.785 over 43 quarters, and the rate explains 61.6% of the variation in a linear model. This does not prove that higher rates made the lira weaker.
+- [Research Analyses of Google’s Exponential Growth](https://goktugsoyturk.dev/research/google-search-growth/): Google went from about 14 billion searches in 2000 to about 1.2 trillion in 2012, which is 87 times more. That is an average growth of about 45% per year. The growth was close to exponential, but it slowed to about 10% by 2012.
+- [Atatürk and the Turkish War of Independence](https://goktugsoyturk.dev/research/ataturk-and-turkish-independence/): Atatürk was important because he turned local resistance into one national movement and then led its army. He helped unite the leaders at the Erzurum Congress in 1919, stopped the Greek advance at Sakarya in 1921, and won the Great Offensive in 1922. The Treaty of Lausanne followed in 1923.
+- [How BMW Commercials Reinforce Brand Identity](https://goktugsoyturk.dev/research/bmw-brand-identity/): BMW builds its brand identity by showing the driver as free, fast, and energetic. In its 2019 ad about the retirement of Mercedes CEO Dieter Zetsche, the Mercedes scenes are gray and slow. When the BMW i8 appears, the colors get vivid and the music gets fast.
+
+## Data
+
+- [Google searches per year, 2000 to 2012](https://goktugsoyturk.dev/assets/data/google-searches-2000-2012.csv): Annual Google search counts from 2000 to 2012 in billions, with natural logarithms, as used in this research. The 2012 value is close to the 1.2 trillion that Google reported. Values for earlier years should be treated as estimates.
+- [Turkey policy rate and USD/TRY exchange rate by quarter, 2014 to 2024](https://goktugsoyturk.dev/assets/data/turkey-policy-rate-usd-try-2014-2024.csv): Quarterly policy interest rate of the Central Bank of Turkey, rounded to whole percent, and the USD/TRY exchange rate from 2014 to 2024, as used in this research. It has 43 quarters. 2023 Q4 is missing.

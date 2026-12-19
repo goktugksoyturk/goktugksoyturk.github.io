@@ -3,21 +3,159 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Exchange Rates and Interest Rates in Turkey — Göktuğ Kaan Soytürk</title>
-    <meta name="description" content="A statistical analysis of quarterly policy rates and USD/TRY exchange rates from 2014 to 2024." />
+    <title>Turkey Interest Rate vs USD/TRY, 2014 to 2024: Data</title>
+    <meta name="description" content="Turkey’s policy rate and the dollar rose together from 2014 to 2024 (r = 0.785). See the charts, the regression, and the data for 43 quarters as a CSV." />
+    <link rel="canonical" href="https://goktugsoyturk.dev/research/turkey-exchange-and-interest-rates/" />
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
+    <meta name="author" content="Göktuğ Kaan Soytürk" />
     <meta property="og:type" content="article" />
-    <meta property="og:title" content="Turkey’s interest rate hit 50%. The lira kept falling." />
-    <meta property="og:description" content="A statistical analysis of quarterly policy rates and USD/TRY exchange rates from 2014 to 2024." />
+    <meta property="og:site_name" content="Göktuğ Kaan Soytürk" />
+    <meta property="og:locale" content="en_US" />
+    <meta property="og:title" content="Turkey Interest Rate vs USD/TRY, 2014 to 2024: Data" />
+    <meta property="og:description" content="Turkey’s policy rate and the dollar rose together from 2014 to 2024 (r = 0.785). See the charts, the regression, and the data for 43 quarters as a CSV." />
     <meta property="og:url" content="https://goktugsoyturk.dev/research/turkey-exchange-and-interest-rates/" />
+    <meta property="og:image" content="https://goktugsoyturk.dev/assets/img/research/og/turkey-exchange-and-interest-rates.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Exchange Rates and Interest Rates in Turkey by Göktuğ Kaan Soytürk" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta property="article:published_time" content="2026-12-15" />
+    <meta property="article:modified_time" content="2026-12-19" />
+    <meta name="citation_title" content="Exchange Rates and Interest Rates in Turkey" />
+    <meta name="citation_author" content="Soytürk, Göktuğ Kaan" />
+    <meta name="citation_publication_date" content="2026/12/15" />
+    <meta name="citation_language" content="en" />
     <link rel="shortcut icon" type="image/png" href="/favicon.png" />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="preload" href="/assets/fonts/space-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="/assets/css/fonts.css" />
     <link rel="stylesheet" href="/assets/css/tokens.css" />
     <link rel="stylesheet" href="/assets/css/base.css" />
     <link rel="stylesheet" href="/assets/css/components.css" />
     <link rel="stylesheet" href="/assets/css/subpage.css" />
     <link rel="stylesheet" href="/assets/css/research.css" />
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://goktugsoyturk.dev/research/turkey-exchange-and-interest-rates/#article",
+      "headline": "Turkey Interest Rate vs USD/TRY, 2014 to 2024: Data",
+      "alternativeHeadline": "Exchange Rates and Interest Rates in Turkey",
+      "description": "Turkey’s policy rate and the dollar rose together from 2014 to 2024 (r = 0.785). See the charts, the regression, and the data for 43 quarters as a CSV.",
+      "abstract": "From 2014 to 2024, Turkey’s policy rate and the USD/TRY exchange rate rose together. The correlation is r = 0.785 over 43 quarters, and the rate explains 61.6% of the variation in a linear model. This does not prove that higher rates made the lira weaker.",
+      "genre": "Economics Research",
+      "image": "https://goktugsoyturk.dev/assets/img/research/og/turkey-exchange-and-interest-rates.png",
+      "datePublished": "2026-12-15",
+      "dateModified": "2026-12-19",
+      "inLanguage": "en",
+      "isAccessibleForFree": true,
+      "author": {
+        "@id": "https://goktugsoyturk.dev/#person"
+      },
+      "publisher": {
+        "@id": "https://goktugsoyturk.dev/#person"
+      },
+      "mainEntityOfPage": "https://goktugsoyturk.dev/research/turkey-exchange-and-interest-rates/",
+      "about": [
+        {
+          "@type": "Thing",
+          "name": "Economy of Turkey"
+        },
+        {
+          "@type": "Thing",
+          "name": "Turkish lira"
+        },
+        {
+          "@type": "Thing",
+          "name": "Policy interest rate"
+        },
+        {
+          "@type": "Thing",
+          "name": "Linear regression"
+        }
+      ],
+      "isPartOf": {
+        "@id": "https://goktugsoyturk.dev/research/#collection"
+      },
+      "citation": [
+        "https://www.geeksforgeeks.org/maths/least-square-method/",
+        "https://www.hangikredi.com/bilgi-merkezi/merkez-bankasi-faiz-artirinca-ne-olur/",
+        "https://www.bbc.com/turkce/haberler-turkiye-56743887",
+        "https://www.gcmyatirim.com.tr/egitim/temel-analiz/faiz-oranlari",
+        "https://tradingeconomics.com/turkey/currency"
+      ],
+      "hasPart": {
+        "@id": "https://goktugsoyturk.dev/research/turkey-exchange-and-interest-rates/#dataset"
+      }
+    },
+    {
+      "@type": "Dataset",
+      "@id": "https://goktugsoyturk.dev/research/turkey-exchange-and-interest-rates/#dataset",
+      "name": "Turkey policy rate and USD/TRY exchange rate by quarter, 2014 to 2024",
+      "description": "Quarterly policy interest rate of the Central Bank of Turkey, rounded to whole percent, and the USD/TRY exchange rate from 2014 to 2024, as used in this research. It has 43 quarters. 2023 Q4 is missing.",
+      "url": "https://goktugsoyturk.dev/research/turkey-exchange-and-interest-rates/",
+      "creator": {
+        "@id": "https://goktugsoyturk.dev/#person"
+      },
+      "datePublished": "2026-12-15",
+      "dateModified": "2026-12-19",
+      "temporalCoverage": "2014-01/2024-12",
+      "variableMeasured": [
+        "Policy interest rate (percent)",
+        "USD/TRY exchange rate"
+      ],
+      "isAccessibleForFree": true,
+      "inLanguage": "en",
+      "distribution": [
+        {
+          "@type": "DataDownload",
+          "encodingFormat": "text/csv",
+          "contentUrl": "https://goktugsoyturk.dev/assets/data/turkey-policy-rate-usd-try-2014-2024.csv"
+        }
+      ],
+      "spatialCoverage": "Turkey"
+    },
+    {
+      "@type": "Person",
+      "@id": "https://goktugsoyturk.dev/#person",
+      "name": "Göktuğ Kaan Soytürk",
+      "alternateName": [
+        "Goktug Kaan Soyturk",
+        "Göktuğ Soytürk"
+      ],
+      "url": "https://goktugsoyturk.dev/",
+      "sameAs": [
+        "https://github.com/goktugksoyturk",
+        "https://www.linkedin.com/in/g%C3%B6ktu%C4%9F-kaan-soyt%C3%BCrk/"
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://goktugsoyturk.dev/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Research",
+          "item": "https://goktugsoyturk.dev/research/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Exchange Rates and Interest Rates in Turkey",
+          "item": "https://goktugsoyturk.dev/research/turkey-exchange-and-interest-rates/"
+        }
+      ]
+    }
+  ]
+}
+    </script>
   </head>
   <body>
     <header class="site-nav">
@@ -40,19 +178,23 @@
         <h1>Turkey’s interest rate hit 50%. The lira kept falling.</h1>
         <div class="paper-intro">
           <p class="paper-dek">My family lives in Turkey, so this is not only a math question for me. I compared ten years of central bank rates with the price of one US dollar.</p>
-          <p class="paper-meta"><strong>Exchange Rates and Interest Rates in Turkey</strong>IB Mathematics Internal Assessment<br />Göktuğ Kaan Soytürk, 5 min read</p>
+          <p class="paper-meta"><strong>Exchange Rates and Interest Rates in Turkey</strong>Economics Research<br />Göktuğ Kaan Soytürk, 5 min read</p>
         </div>
-        <div class="art art--gold paper-hero" role="img" aria-label="The dollar rose from 2.19 lira in 2014 to 35.14 lira at the end of 2024"><svg viewBox="0 0 1200 480" preserveAspectRatio="none" aria-hidden="true"><path d="M0.0,452.6L28.6,453.3L57.1,451.6L85.7,451.0L114.3,447.4L142.9,446.3L171.4,441.8L200.0,443.6L228.6,444.9L257.1,443.7L285.7,440.1L314.3,436.1L342.9,434.3L371.4,435.8L400.0,434.8L428.6,432.7L457.1,430.4L485.7,421.5L514.3,404.4L542.9,414.0L571.4,410.3L600.0,408.0L628.6,408.9L657.1,405.5L685.7,397.7L714.3,394.4L742.9,382.6L771.4,387.2L800.0,375.4L828.6,371.1L857.1,368.8L885.7,317.2L914.3,295.9L942.9,267.1L971.4,249.1L1000.0,245.9L1028.6,239.6L1057.1,154.4L1085.7,135.7L1114.3,75.6L1142.9,68.0L1171.4,53.0L1200.0,40.0L1200,480L0,480Z" fill="#22251e22"/><path d="M0.0,452.6L28.6,453.3L57.1,451.6L85.7,451.0L114.3,447.4L142.9,446.3L171.4,441.8L200.0,443.6L228.6,444.9L257.1,443.7L285.7,440.1L314.3,436.1L342.9,434.3L371.4,435.8L400.0,434.8L428.6,432.7L457.1,430.4L485.7,421.5L514.3,404.4L542.9,414.0L571.4,410.3L600.0,408.0L628.6,408.9L657.1,405.5L685.7,397.7L714.3,394.4L742.9,382.6L771.4,387.2L800.0,375.4L828.6,371.1L857.1,368.8L885.7,317.2L914.3,295.9L942.9,267.1L971.4,249.1L1000.0,245.9L1028.6,239.6L1057.1,154.4L1085.7,135.7L1114.3,75.6L1142.9,68.0L1171.4,53.0L1200.0,40.0" fill="none" stroke="#22251e" stroke-width="4" vector-effect="non-scaling-stroke" stroke-linejoin="round"/></svg><span class="art-label art-label--start"><b>2.19 lira</b>for 1 dollar, start of 2014</span><span class="art-label art-label--end" style="color:var(--cream);background:var(--ink);padding:8px 12px;border-radius:6px"><b>35.14 lira</b>end of 2024</span></div>
+        <div class="art art--ink plot-art paper-hero" role="img" aria-label="The dollar rose from 2.19 lira in 2014 to 35.14 lira at the end of 2024"><p class="plot-head"><b>2.19 to 35.14 lira</b>The price of 1 US dollar</p><div class="plot"><svg viewBox="0 0 1000 400" preserveAspectRatio="none" aria-hidden="true"><path class="plot-area" d="M0.0,375.7L23.3,376.3L46.5,374.8L69.8,374.2L93.0,371.1L116.3,370.1L139.5,366.1L162.8,367.7L186.0,368.9L209.3,367.8L232.6,364.6L255.8,361.0L279.1,359.4L302.3,360.8L325.6,359.9L348.8,358.0L372.1,356.0L395.3,348.1L418.6,332.9L441.9,341.4L465.1,338.1L488.4,336.1L511.6,336.9L534.9,333.9L558.1,327.0L581.4,324.0L604.7,313.6L627.9,317.7L651.2,307.2L674.4,303.3L697.7,301.3L720.9,255.6L744.2,236.7L767.4,211.1L790.7,195.1L814.0,192.2L837.2,186.7L860.5,111.1L883.7,94.4L883.7,400L0.0,400ZM930.2,41.1L953.5,34.4L976.7,21.1L1000.0,9.6L1000.0,400L930.2,400Z"/><path class="plot-line" d="M0.0,375.7L23.3,376.3L46.5,374.8L69.8,374.2L93.0,371.1L116.3,370.1L139.5,366.1L162.8,367.7L186.0,368.9L209.3,367.8L232.6,364.6L255.8,361.0L279.1,359.4L302.3,360.8L325.6,359.9L348.8,358.0L372.1,356.0L395.3,348.1L418.6,332.9L441.9,341.4L465.1,338.1L488.4,336.1L511.6,336.9L534.9,333.9L558.1,327.0L581.4,324.0L604.7,313.6L627.9,317.7L651.2,307.2L674.4,303.3L697.7,301.3L720.9,255.6L744.2,236.7L767.4,211.1L790.7,195.1L814.0,192.2L837.2,186.7L860.5,111.1L883.7,94.4M930.2,41.1L953.5,34.4L976.7,21.1L1000.0,9.6"/></svg><i class="plot-dot" style="top:2.4%"></i></div><p class="plot-axis"><span>2014</span><span>2024</span></p></div>
         <ul class="findings" aria-label="Key findings">
           <li><b>16 times</b>One dollar cost 2.19 lira in early 2014 and 35.14 lira at the end of 2024.</li><li><b>r = 0.785</b>A moderately strong positive correlation between the two rates.</li><li><b>Not proof</b>The model explains 61.6% of the variation. It does not show that one rate causes the other.</li>
         </ul>
+        <section class="answer" aria-labelledby="short-answer">
+          <h2 id="short-answer">Short answer</h2>
+          <p>From 2014 to 2024, Turkey’s policy rate and the USD/TRY exchange rate rose together. The correlation is r = 0.785 over 43 quarters, and the rate explains 61.6% of the variation in a linear model. This does not prove that higher rates made the lira weaker.</p>
+        </section>
       </header>
 
       <div class="container paper-layout">
         <details class="paper-toc" open>
           <summary>On this page</summary>
           <nav aria-label="On this page"><ol>
-            <li><a href="#introduction">Introduction</a></li><li><a href="#mathematical-background">Mathematical Background</a></li><li><a href="#raw-data">Raw Data</a></li><li><a href="#scatterplot-and-regression">Scatterplot and Regression</a></li><li><a href="#conclusion">Conclusion</a></li><li><a href="#references">References</a></li>
+            <li><a href="#introduction">Introduction</a></li><li><a href="#mathematical-background">Mathematical Background</a></li><li><a href="#raw-data">Raw Data</a></li><li><a href="#scatterplot-and-regression">Scatterplot and Regression</a></li><li><a href="#conclusion">Conclusion</a></li><li><a href="#common-questions">Common questions</a></li><li><a href="#references">References</a></li>
           </ol></nav>
         </details>
 
@@ -60,8 +202,8 @@
 <h2 id="introduction">Introduction</h2>
 <p>My research question is: What is the correlation between exchange rates and the interest rates of the Central Bank of Turkey?</p>
 <p>I will explore this using data from the official website of the Central Bank of Turkey (CBRT), for the quarters from 2014 to 2024. My objective is to find if there is a relationship between interest rates and exchange rates. I expect to find a long-term correlation between them.</p>
-<p>I chose this topic because it matters to me as a Turkish IB Diploma student, and it matters to all Turkish citizens. I like to read news about the economy of Turkey and to think about where it will be in 5 to 10 years from now.</p>
-<p>I am studying abroad, my family is in Turkey, and I am planning to go back after I finish the diploma. So answering this question will help me understand my country’s financial situation.</p>
+<p>I chose this topic because it matters to me and to all Turkish citizens. I like to read news about the economy of Turkey and to think about where it will be in 5 to 10 years from now.</p>
+<p>I am studying abroad, my family is in Turkey, and I am planning to go back after I finish my studies. So answering this question will help me understand my country’s financial situation.</p>
 <p>Interest rates are set by the central bank of a country. They show how expensive or cheap money is in the whole economy. Exchange rates show how much money you need to buy another currency.</p>
 <p>I will make a scatter graph with the two. The interest rate goes on the x-axis. It is independent, because the central bank sets it and uses it to influence the economy. The exchange rate goes on the y-axis. It is dependent, because it responds to changes in the interest rate. Each quarter is one data point. To measure the relationship I will use Least Squares Regression (LSR).</p>
 
@@ -80,11 +222,12 @@
 
 <h2 id="raw-data">Raw Data</h2>
 <p>The two panels below show the same quarters. The top one is the policy rate. The bottom one is the price of one US dollar in Turkish lira.</p>
-<figure class="wide"><p class="chart-title">Policy rate and exchange rate, 2014 to 2024</p><div class="chart" data-chart="turkey-time"><noscript>The chart needs JavaScript. All the numbers are in the table below.</noscript></div><figcaption>Figure 1. Raw data by quarter. The gap is 2023 Q4, which is missing.</figcaption></figure>
+<figure class="wide chart-card"><p class="chart-title">Policy rate and exchange rate, 2014 to 2024</p><div class="chart" data-chart="turkey-time"><noscript>The chart needs JavaScript. All the numbers are in the table below.</noscript></div><figcaption>Figure 1. Raw data by quarter. The gap is 2023 Q4, which is missing.</figcaption></figure>
 <details class="fold wide"><summary>See all 43 quarters</summary><div class="paper-table"><table data-source><caption>Quarterly policy rates and USD/TRY exchange rates. 2023 Q4 is missing.</caption><thead><tr><th scope="col">Quarter</th><th scope="col">Policy rate (X)</th><th scope="col">USD/TRY (Y)</th></tr></thead><tbody><tr><th scope="row">2014 Q1</th><td>10%</td><td>2.19</td></tr><tr><th scope="row">2014 Q2</th><td>8%</td><td>2.13</td></tr><tr><th scope="row">2014 Q3</th><td>8%</td><td>2.27</td></tr><tr><th scope="row">2014 Q4</th><td>8%</td><td>2.32</td></tr><tr><th scope="row">2015 Q1</th><td>8%</td><td>2.60</td></tr><tr><th scope="row">2015 Q2</th><td>8%</td><td>2.69</td></tr><tr><th scope="row">2015 Q3</th><td>8%</td><td>3.05</td></tr><tr><th scope="row">2015 Q4</th><td>8%</td><td>2.91</td></tr><tr><th scope="row">2016 Q1</th><td>11%</td><td>2.80</td></tr><tr><th scope="row">2016 Q2</th><td>9%</td><td>2.90</td></tr><tr><th scope="row">2016 Q3</th><td>8%</td><td>3.19</td></tr><tr><th scope="row">2016 Q4</th><td>8%</td><td>3.51</td></tr><tr><th scope="row">2017 Q1</th><td>12%</td><td>3.65</td></tr><tr><th scope="row">2017 Q2</th><td>12%</td><td>3.53</td></tr><tr><th scope="row">2017 Q3</th><td>12%</td><td>3.61</td></tr><tr><th scope="row">2017 Q4</th><td>13%</td><td>3.78</td></tr><tr><th scope="row">2018 Q1</th><td>8%</td><td>3.96</td></tr><tr><th scope="row">2018 Q2</th><td>18%</td><td>4.67</td></tr><tr><th scope="row">2018 Q3</th><td>24%</td><td>6.04</td></tr><tr><th scope="row">2018 Q4</th><td>24%</td><td>5.27</td></tr><tr><th scope="row">2019 Q1</th><td>24%</td><td>5.57</td></tr><tr><th scope="row">2019 Q2</th><td>24%</td><td>5.75</td></tr><tr><th scope="row">2019 Q3</th><td>17%</td><td>5.68</td></tr><tr><th scope="row">2019 Q4</th><td>11%</td><td>5.95</td></tr><tr><th scope="row">2020 Q1</th><td>10%</td><td>6.57</td></tr><tr><th scope="row">2020 Q2</th><td>8%</td><td>6.84</td></tr><tr><th scope="row">2020 Q3</th><td>10%</td><td>7.78</td></tr><tr><th scope="row">2020 Q4</th><td>17%</td><td>7.41</td></tr><tr><th scope="row">2021 Q1</th><td>19%</td><td>8.35</td></tr><tr><th scope="row">2021 Q2</th><td>19%</td><td>8.70</td></tr><tr><th scope="row">2021 Q3</th><td>18%</td><td>8.88</td></tr><tr><th scope="row">2021 Q4</th><td>14%</td><td>13.00</td></tr><tr><th scope="row">2022 Q1</th><td>14%</td><td>14.70</td></tr><tr><th scope="row">2022 Q2</th><td>14%</td><td>17.00</td></tr><tr><th scope="row">2022 Q3</th><td>12%</td><td>18.44</td></tr><tr><th scope="row">2022 Q4</th><td>9%</td><td>18.70</td></tr><tr><th scope="row">2023 Q1</th><td>9%</td><td>19.20</td></tr><tr><th scope="row">2023 Q2</th><td>15%</td><td>26.00</td></tr><tr><th scope="row">2023 Q3</th><td>30%</td><td>27.50</td></tr><tr><th scope="row">2024 Q1</th><td>50%</td><td>32.30</td></tr><tr><th scope="row">2024 Q2</th><td>50%</td><td>32.90</td></tr><tr><th scope="row">2024 Q3</th><td>50%</td><td>34.10</td></tr><tr><th scope="row">2024 Q4</th><td>50%</td><td>35.14</td></tr></tbody></table></div></details>
+<p class="data-link"><a href="/assets/data/turkey-policy-rate-usd-try-2014-2024.csv" download>Download the data (CSV)</a> 2023 Q4 is missing.</p>
 
 <h2 id="scatterplot-and-regression">Scatterplot and Regression</h2>
-<figure class="wide"><p class="chart-title">Higher rates go together with a weaker lira</p><div class="chart" data-chart="turkey-scatter"><noscript>The chart needs JavaScript. All the numbers are in the table above.</noscript></div><figcaption>Figure 2. Each dot is one quarter. The dashed line is the regression line, y = 64.11x − 0.638, with x as a decimal.</figcaption></figure>
+<figure class="wide chart-card"><p class="chart-title">Higher rates go together with a weaker lira</p><div class="chart" data-chart="turkey-scatter"><noscript>The chart needs JavaScript. All the numbers are in the table above.</noscript></div><figcaption>Figure 2. Each dot is one quarter. The dashed line is the regression line, y = 64.11x − 0.638, with x as a decimal.</figcaption></figure>
 <p>To calculate the line and <span class="nb"><math><mi>r</mi></math>,</span> we need these sums. Here <math><mi>n</mi></math> is the number of data points, and the interest rate <math><mi>x</mi></math> is in decimal form, so 50% is 0.50.</p>
 <div class="example">
 <p class="example-title">Sums from the raw data</p>
@@ -110,7 +253,20 @@
 <p>In conclusion, my investigation shows a moderately strong positive linear correlation between the interest rate and the USD/TRY exchange rate from 2014 to 2024. The correlation coefficient is <span class="nb"><math><mi>r</mi><mo>=</mo><mn>0.785</mn></math>.</span> The regression line <math><mi>y</mi><mo>=</mo><mn>64.11</mn><mi>x</mi><mo>−</mo><mn>0.638</mn></math> shows that as the interest rate increases, the exchange rate also increases on average.</p>
 <p>In the data I analyzed, higher interest rates are associated with a higher USD/TRY exchange rate, which means a weaker Turkish lira. Since <span class="nb"><math><msup><mi>R</mi><mn>2</mn></msup><mo>=</mo><mn>0.616</mn></math>,</span> the model explains 61.6% of the variation in the exchange rate. Other factors such as inflation, global economic conditions, political uncertainty, or external shocks like Covid-19 may also have influenced it.</p>
 <p>Although there is a clear statistical relationship in the data, this model does not prove that changes in interest rates directly cause changes in the exchange rate. Further analysis with more variables would be needed to make stronger conclusions.</p>
-          <aside class="correction"><h2>Corrected after submission</h2><ul><li>The paper said there were 44 data points, but its table has 43. The value for 2023 Q4 is missing. All results are now calculated from the 43 quarters shown.</li><li>The slope changed from 65.42 to 64.11, r from 0.758 to 0.785, and R² from 0.575 to 0.616. The paper also gave r as 0.78 in one place. The conclusion is the same.</li><li>Policy rates are now shown as percentages, the charts were redrawn from the table, and the language was edited for clarity.</li></ul></aside>
+<section class="questions" aria-labelledby="common-questions">
+<h2 id="common-questions">Common questions</h2>
+<h3>What is the correlation between Turkey’s interest rate and USD/TRY?</h3>
+<p>It is r = 0.785 for the 43 quarters in this paper, with R² = 0.616. The regression line is y = 64.11x − 0.638, where x is the policy rate as a decimal.</p>
+<h3>How much did the lira lose against the dollar from 2014 to 2024?</h3>
+<p>One dollar cost 2.19 lira in the first quarter of 2014 and 35.14 lira in the last quarter of 2024. The dollar became about 16 times more expensive.</p>
+<h3>Did the lira get stronger when Turkey raised interest rates?</h3>
+<p>Not in this data. The policy rate went from 9% in 2023 Q1 to 50% in 2024 Q1. In the same time the dollar went from 19.20 to 32.30 lira. We cannot know from this data what would happen without the increase.</p>
+<h3>Do higher interest rates cause a weaker lira?</h3>
+<p>This paper does not show that. It only compares two variables. Inflation, politics, global conditions, and Covid-19 may also have affected the exchange rate.</p>
+<h3>Which quarter is missing from the data?</h3>
+<p>2023 Q4 is missing, so there are 43 quarters and not 44. The charts leave a gap there.</p>
+</section>
+          <aside class="correction"><h2>Corrections</h2><ul><li>The paper said there were 44 data points, but its table has 43. The value for 2023 Q4 is missing. All results are now calculated from the 43 quarters shown.</li><li>The slope changed from 65.42 to 64.11, r from 0.758 to 0.785, and R² from 0.575 to 0.616. The paper also gave r as 0.78 in one place. The conclusion is the same.</li><li>Policy rates are now shown as percentages, the charts were redrawn from the table, and the language was edited for clarity.</li></ul></aside>
           <details class="fold" id="references"><summary>References (5)</summary>
           <ul class="paper-references">
           <li>GeeksforGeeks. (2025, December 26). Least square method. GeeksforGeeks. <a href="https://www.geeksforgeeks.org/maths/least-square-method/">https://www.geeksforgeeks.org/maths/least-square-method/</a></li>
@@ -120,6 +276,11 @@
           <li>Images: <a href="https://tradingeconomics.com/turkey/currency">https://tradingeconomics.com/turkey/currency</a></li>
           </ul>
           </details>
+          <section class="cite" aria-labelledby="cite">
+          <h2 id="cite">Cite this paper</h2>
+          <p>Soytürk, G. K. (2026). <cite>Exchange Rates and Interest Rates in Turkey</cite>. https://goktugsoyturk.dev/research/turkey-exchange-and-interest-rates/</p>
+          <p class="cite-dates">Economics Research. Published <time datetime="2026-12-15">15 December 2026</time>. Updated <time datetime="2026-12-19">19 December 2026</time>.</p>
+          </section>
         </article>
       </div>
 
@@ -127,14 +288,15 @@
         <div class="container">
           <p>Read next</p>
           <a class="story story--lead" href="/research/google-search-growth/">
-            <div class="art " role="img" aria-label="Google searches grew from 14 billion in 2000 to 1,216 billion in 2012"><svg viewBox="0 0 1200 480" preserveAspectRatio="none" aria-hidden="true"><rect x="5.0" y="475.6" width="82.3" height="4.4" fill="#c9a24a"/><rect x="97.3" y="474.3" width="82.3" height="5.7" fill="#c9a24a"/><rect x="189.6" y="467.1" width="82.3" height="12.9" fill="#c9a24a"/><rect x="281.9" y="460.7" width="82.3" height="19.3" fill="#c9a24a"/><rect x="374.2" y="452.8" width="82.3" height="27.2" fill="#c9a24a"/><rect x="466.5" y="435.5" width="82.3" height="44.5" fill="#c9a24a"/><rect x="558.8" y="407.1" width="82.3" height="72.9" fill="#c9a24a"/><rect x="651.2" y="362.5" width="82.3" height="117.5" fill="#c9a24a"/><rect x="743.5" y="295.5" width="82.3" height="184.5" fill="#c9a24a"/><rect x="835.8" y="229.9" width="82.3" height="250.1" fill="#c9a24a"/><rect x="928.1" y="164.2" width="82.3" height="315.8" fill="#c9a24a"/><rect x="1020.4" y="129.8" width="82.3" height="350.2" fill="#c9a24a"/><rect x="1112.7" y="96.0" width="82.3" height="384.0" fill="#f5c84b"/></svg><span class="art-label art-label--start"><b>14 billion to 1.2 trillion</b>searches per year, 2000 to 2012</span></div>
+            <div class="art plot-art" role="img" aria-label="Google searches grew from 14 billion in 2000 to 1,216 billion in 2012"><p class="plot-head"><b>14 billion to 1.2 trillion</b>Google searches per year</p><div class="plot"><div class="plot-bars"><i style="--h:1.2%"></i><i style="--h:1.5%"></i><i style="--h:3.4%"></i><i style="--h:5.0%"></i><i style="--h:7.1%"></i><i style="--h:11.6%"></i><i style="--h:19.0%"></i><i style="--h:30.6%"></i><i style="--h:48.1%"></i><i style="--h:65.1%"></i><i style="--h:82.2%"></i><i style="--h:91.2%"></i><i style="--h:100.0%"></i></div></div><p class="plot-axis"><span>2000</span><span>2012</span></p></div>
             <div class="story-copy">
               <h2>From 14 billion searches to 1.2 trillion in 12 years.</h2>
               <p class="story-dek">How did the number of annual Google searches grow between 2000 and 2012?</p>
               <p class="story-title">Research Analyses of Google’s Exponential Growth</p>
-              <p class="story-meta">Mathematics Research, 4 min read</p>
+              <p class="story-meta">Technology Research, 4 min read</p>
             </div>
           </a>
+          <ul class="related" aria-label="More research"><li><a href="/research/mathematics-of-encryption/">The math behind RSA and Diffie-Hellman, with worked examples</a></li><li><a href="/research/ataturk-and-turkish-independence/">Why Atatürk was important in the Turkish War of Independence</a></li><li><a href="/research/bmw-brand-identity/">How BMW’s Mercedes CEO retirement ad builds its brand identity</a></li></ul>
           <a class="all" href="/research/">All research</a>
         </div>
       </section>

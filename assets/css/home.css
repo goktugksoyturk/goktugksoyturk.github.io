@@ -8,7 +8,7 @@ html.intro-active .intro-overlay {
   inset: 0;
   z-index: 9999;
   background: var(--cream);
-  animation: introExit 300ms 760ms var(--ease) forwards;
+  animation: introExit 180ms 380ms var(--ease) forwards;
   pointer-events: none;
 }
 
@@ -23,7 +23,7 @@ html.intro-active .intro-overlay {
   stroke-width: 1.6;
   stroke-dasharray: 900;
   stroke-dashoffset: 900;
-  animation: introDraw 580ms var(--ease) forwards, introFill 220ms 520ms forwards;
+  animation: introDraw 340ms var(--ease) forwards, introFill 140ms 260ms forwards;
 }
 
 @keyframes introDraw { to { stroke-dashoffset: 0; } }

@@ -105,7 +105,6 @@
   opacity: 0;
   pointer-events: none;
   transition: opacity var(--t-med) var(--ease);
-  backdrop-filter: blur(2px);
 }
 .overlay.show {
   opacity: 1;

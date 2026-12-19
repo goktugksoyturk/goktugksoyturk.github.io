@@ -3,12 +3,11 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Fun — Göktuğ Kaan Soytürk</title>
+    <title>Fun | Göktuğ Kaan Soytürk</title>
     <meta name="description" content="Outside of code. Two homes, hobbies, random facts." />
     <link rel="shortcut icon" type="image/png" href="/favicon.png" />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="preload" href="/assets/fonts/space-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="/assets/css/fonts.css" />
     <link rel="stylesheet" href="/assets/css/tokens.css" />
     <link rel="stylesheet" href="/assets/css/base.css" />
     <link rel="stylesheet" href="/assets/css/components.css" />
@@ -64,8 +63,8 @@
                 Born in Turkey. Studied in Mexico. Eventually i had two homes, never just one of either. I miss simit and ezogelin soup. When I visit Turkey, I miss tacos al pastor. It's like that.
               </p>
               <div class="grid-2" style="margin-top: 18px;">
-                <div class="img-slot fun-image" data-slot="fun-turkey"><img src="/assets/img/fun/turkey.jpg" alt="Family in Turkey"></div>
-                <div class="img-slot fun-image" data-slot="fun-mexico"><img src="/assets/img/fun/mexico.jpg" alt="Friends in Mexico"></div>
+                <div class="img-slot fun-image" data-slot="fun-turkey"><img src="/assets/img/fun/turkey.webp" alt="Family in Turkey"></div>
+                <div class="img-slot fun-image" data-slot="fun-mexico"><img src="/assets/img/fun/mexico.webp" alt="Friends in Mexico"></div>
               </div>
             </div>
 
@@ -120,50 +119,50 @@
                 <button type="button" class="hobby-card" data-detail='{
                     "title": "Driving cars",
                     "blurb": "I&#39;m in a car community. Trackdays every month and legal races with friends and at events.",
-                    "cover": "/assets/img/fun/driving.jpg",
-                    "previews": ["/assets/img/fun/driving/01.jpg","/assets/img/fun/driving/02.jpg","/assets/img/fun/driving/03.jpg","/assets/img/fun/driving/04.jpg"]
+                    "cover": "/assets/img/fun/driving.webp",
+                    "previews": ["/assets/img/fun/driving/01.webp","/assets/img/fun/driving/02.jpg","/assets/img/fun/driving/03.webp","/assets/img/fun/driving/04.webp"]
                   }'>
-                  <div class="img-slot fun-image" data-slot="fun-hobby-driving"><img src="/assets/img/fun/driving.jpg" alt="At the track"></div>
+                  <div class="img-slot fun-image" data-slot="fun-hobby-driving"><img loading="lazy" decoding="async" src="/assets/img/fun/driving.webp" alt="At the track"></div>
                   <p class="hobby-label">driving cars</p>
                 </button>
 
                 <button type="button" class="hobby-card" data-detail='{
                     "title": "Padel",
                     "blurb": "Padel is the one sport I actually play well.",
-                    "cover": "/assets/img/fun/padel.png",
-                    "previews": ["/assets/img/fun/padel/01.jpg"]
+                    "cover": "/assets/img/fun/padel.webp",
+                    "previews": ["/assets/img/fun/padel/01.webp"]
                   }'>
-                  <div class="img-slot fun-image" data-slot="fun-hobby-padel"><img src="/assets/img/fun/padel.png" alt="Padel court"></div>
+                  <div class="img-slot fun-image" data-slot="fun-hobby-padel"><img loading="lazy" decoding="async" src="/assets/img/fun/padel.webp" alt="Padel court"></div>
                   <p class="hobby-label">padel</p>
                 </button>
 
                 <button type="button" class="hobby-card" data-detail='{
                     "title": "Football",
                     "blurb": "Varsity team at school. Mostly midfield.",
-                    "cover": "/assets/img/fun/football.jpg",
-                    "previews": ["/assets/img/fun/football/01.jpg","/assets/img/fun/football/02.jpg","/assets/img/fun/football/03.jpg"]
+                    "cover": "/assets/img/fun/football.webp",
+                    "previews": ["/assets/img/fun/football/01.jpg","/assets/img/fun/football/02.jpg","/assets/img/fun/football/03.webp"]
                   }'>
-                  <div class="img-slot fun-image" data-slot="fun-hobby-football"><img src="/assets/img/fun/football.jpg" alt="Football boots"></div>
+                  <div class="img-slot fun-image" data-slot="fun-hobby-football"><img loading="lazy" decoding="async" src="/assets/img/fun/football.webp" alt="Football boots"></div>
                   <p class="hobby-label">football</p>
                 </button>
 
                 <button type="button" class="hobby-card" data-detail='{
                     "title": "Shooting range",
                     "blurb": "Started in Istanbul. Pistol mostly, paper targets, no live game.",
-                    "cover": "/assets/img/fun/shooting.jpg",
-                    "previews": ["/assets/img/fun/shooting/01.jpg","/assets/img/fun/shooting/02.jpg"]
+                    "cover": "/assets/img/fun/shooting.webp",
+                    "previews": ["/assets/img/fun/shooting/01.webp","/assets/img/fun/shooting/02.webp"]
                   }'>
-                  <div class="img-slot fun-image" data-slot="fun-hobby-shooting"><img src="/assets/img/fun/shooting.jpg" alt="Shooting target"></div>
+                  <div class="img-slot fun-image" data-slot="fun-hobby-shooting"><img loading="lazy" decoding="async" src="/assets/img/fun/shooting.webp" alt="Shooting target"></div>
                   <p class="hobby-label">shooting range</p>
                 </button>
 
                 <button type="button" class="hobby-card" data-detail='{
                     "title": "Phone photography",
                     "blurb": "Shooting whatever&#39;s in front of me. Just an iPhone.",
-                    "cover": "/assets/img/fun/photo.jpg",
-                    "previews": ["/assets/img/fun/photo/01.jpg","/assets/img/fun/photo/02.jpg","/assets/img/fun/photo/03.jpg"]
+                    "cover": "/assets/img/fun/photo.webp",
+                    "previews": ["/assets/img/fun/photo/01.webp","/assets/img/fun/photo/02.webp","/assets/img/fun/photo/03.jpg"]
                   }'>
-                  <div class="img-slot fun-image" data-slot="fun-hobby-photo"><img src="/assets/img/fun/photo.jpg" alt="Phone photo"></div>
+                  <div class="img-slot fun-image" data-slot="fun-hobby-photo"><img loading="lazy" decoding="async" src="/assets/img/fun/photo.webp" alt="Phone photo"></div>
                   <p class="hobby-label">phone photography</p>
                 </button>
 
