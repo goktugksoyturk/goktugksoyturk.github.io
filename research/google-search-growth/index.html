@@ -5,6 +5,10 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Research Analyses of Google’s Exponential Growth — Göktuğ Kaan Soytürk</title>
     <meta name="description" content="An analysis of annual Google searches from 2000 to 2012 using scatterplots and exponential models." />
+    <meta property="og:type" content="article" />
+    <meta property="og:title" content="From 14 billion searches to 1.2 trillion in 12 years." />
+    <meta property="og:description" content="An analysis of annual Google searches from 2000 to 2012 using scatterplots and exponential models." />
+    <meta property="og:url" content="https://goktugsoyturk.dev/research/google-search-growth/" />
     <link rel="shortcut icon" type="image/png" href="/favicon.png" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -31,69 +35,78 @@
     </header>
 
     <main class="subpage">
-      <header class="subpage-head paper-head">
-        <p class="crumb"><a href="/">home</a> / <a href="/research/">research</a></p>
-        <p class="eyebrow">Mathematics Research</p>
-        <h1 class="subpage-title">Research Analyses of Google’s Exponential Growth</h1>
-        <p class="subpage-blurb">How did the number of annual Google searches grow between 2000 and 2012?</p>
-        <p class="paper-byline">Göktuğ Kaan Soytürk</p>
+      <header class="paper-open container">
+        <p class="crumb"><a href="/research/">Research</a></p>
+        <h1>From 14 billion searches to 1.2 trillion in 12 years.</h1>
+        <div class="paper-intro">
+          <p class="paper-dek">I took the yearly search counts from 2000 to 2012 and looked for the curve behind them. It is close to exponential, with a strong fit.</p>
+          <p class="paper-meta"><strong>Research Analyses of Google’s Exponential Growth</strong>Mathematics Research<br />Göktuğ Kaan Soytürk, 4 min read</p>
+        </div>
+        <div class="art paper-hero" role="img" aria-label="Google searches grew from 14 billion in 2000 to 1,216 billion in 2012"><svg viewBox="0 0 1200 480" preserveAspectRatio="none" aria-hidden="true"><rect x="5.0" y="475.6" width="82.3" height="4.4" fill="#c9a24a"/><rect x="97.3" y="474.3" width="82.3" height="5.7" fill="#c9a24a"/><rect x="189.6" y="467.1" width="82.3" height="12.9" fill="#c9a24a"/><rect x="281.9" y="460.7" width="82.3" height="19.3" fill="#c9a24a"/><rect x="374.2" y="452.8" width="82.3" height="27.2" fill="#c9a24a"/><rect x="466.5" y="435.5" width="82.3" height="44.5" fill="#c9a24a"/><rect x="558.8" y="407.1" width="82.3" height="72.9" fill="#c9a24a"/><rect x="651.2" y="362.5" width="82.3" height="117.5" fill="#c9a24a"/><rect x="743.5" y="295.5" width="82.3" height="184.5" fill="#c9a24a"/><rect x="835.8" y="229.9" width="82.3" height="250.1" fill="#c9a24a"/><rect x="928.1" y="164.2" width="82.3" height="315.8" fill="#c9a24a"/><rect x="1020.4" y="129.8" width="82.3" height="350.2" fill="#c9a24a"/><rect x="1112.7" y="96.0" width="82.3" height="384.0" fill="#f5c84b"/></svg><span class="art-label art-label--start"><b>14 billion to 1.2 trillion</b>searches per year, 2000 to 2012</span></div>
+        <ul class="findings" aria-label="Key findings">
+          <li><b>87 times</b>Searches in 2012 compared with 2000. That is growth of 8,586%.</li><li><b>128%</b>The biggest jump in one year, from 2001 to 2002.</li><li><b>R² = 0.973</b>How well a straight line fits the data after taking natural logarithms.</li>
+        </ul>
       </header>
 
-      <div class="subpage-body paper-layout">
-        <aside class="sidebar paper-sidebar">
-          <nav aria-label="On this page">
-            <h2>On this page</h2>
-            <ul>
-              <li><a href="#introduction">Introduction</a></li>
-              <li><a href="#data-and-graphs">Data and Graphs</a></li>
-              <li><a href="#analysis">Analysis</a></li>
-              <li><a href="#conclusion">Conclusion</a></li>
-            </ul>
-          </nav>
-        </aside>
+      <div class="container paper-layout">
+        <details class="paper-toc" open>
+          <summary>On this page</summary>
+          <nav aria-label="On this page"><ol>
+            <li><a href="#introduction">Introduction</a></li><li><a href="#data-and-graphs">Data and Graphs</a></li><li><a href="#analysis">Analysis</a></li><li><a href="#conclusion">Conclusion</a></li>
+          </ol></nav>
+        </details>
 
         <article class="paper-body" aria-label="Research Analyses of Google’s Exponential Growth">
-          <h2 id="introduction">Introduction</h2>
-          <p>My variables are Google searches and years. I’m using scatter plot and equation to analyze the graph better. I also use percentages to analyze the growth of the searches. I use a table to display my data so I can check faster and easier. With this data I aim to analyze how google searches increased every year. So we can see how the internet world has been growing since 2000.</p>
-          <p>So I made an analysis of Google searches per year. One of the reasons that I made this report is I’m really curious about how Google Searches increased because it’s getting more popular day by day and everyday a new internet user joins among us so I thought it would be interesting to investigate the data and make analysis of it. The second reason is I’m pretty interested in technology and one day I want to work in one of the big tech companies such as Google, Microsoft, Amazon etc. I took the data from trustable sources like WWW Foundation, Zeitgeist. Those sources are really trustable and accurate because WWW Foundation is directly the foundation of “World Wide Web” and Zeitgeist is a part of Google so I’m taking some part of my data directly from the Google company. Google is a big company growing day by day. They have thousands of employees around the world. Google started their big growth in 2000. So I analyzed the data which is between 2000-2012 years. There is one more reason which is related to zeitgeist and other sources. Zeitgeist stopped publishing the search datas publicly after 2012 so If I analyze the data after 2012 It’s not going to be accurate. So when google searches were just 14 billion in 2000 this number increased to 1.216 trillion in 2012. More than %8000 growth.</p>
-          <h2 id="data-and-graphs">Data and Graphs</h2>
-          <div class="paper-table">
-            <table>
-              <caption>Annual Google search counts and their natural logarithms</caption>
-              <thead><tr><th scope="col">Year</th><th scope="col">Searches (billions)</th><th scope="col">ln(billions)</th></tr></thead>
-              <tbody>
-            <tr><th scope="row">2000</th><td>14</td><td>2.63905733</td></tr>
-            <tr><th scope="row">2001</th><td>18</td><td>2.890371758</td></tr>
-            <tr><th scope="row">2002</th><td>41</td><td>3.713572067</td></tr>
-            <tr><th scope="row">2003</th><td>61</td><td>4.110873864</td></tr>
-            <tr><th scope="row">2004</th><td>86</td><td>4.454347296</td></tr>
-            <tr><th scope="row">2005</th><td>141</td><td>4.94875989</td></tr>
-            <tr><th scope="row">2006</th><td>231</td><td>5.442417711</td></tr>
-            <tr><th scope="row">2007</th><td>372</td><td>5.918893854</td></tr>
-            <tr><th scope="row">2008</th><td>584.4</td><td>6.37058568</td></tr>
-            <tr><th scope="row">2009</th><td>792</td><td>6.674561392</td></tr>
-            <tr><th scope="row">2010</th><td>1000</td><td>6.907755279</td></tr>
-            <tr><th scope="row">2011</th><td>1109</td><td>7.011213987</td></tr>
-            <tr><th scope="row">2012</th><td>1216</td><td>7.103322063</td></tr>
-              </tbody>
-            </table>
-          </div>
-          <figure><a href="/assets/img/research/google-search-growth/figure-2-1.webp" aria-label="Open full-size chart: Annual Google searches and the fitted exponential trend"><img src="/assets/img/research/google-search-growth/figure-2-1.webp" width="1123" height="494" alt="Annual Google searches and the fitted exponential trend" loading="lazy" /></a><figcaption>Annual Google searches and the fitted exponential trend</figcaption></figure>
-          <figure><a href="/assets/img/research/google-search-growth/figure-3-1.webp" aria-label="Open full-size chart: Natural logarithms of annual searches and the fitted linear trend"><img src="/assets/img/research/google-search-growth/figure-3-1.webp" width="1123" height="506" alt="Natural logarithms of annual searches and the fitted linear trend" loading="lazy" /></a><figcaption>Natural logarithms of annual searches and the fitted linear trend</figcaption></figure>
-          <p>Zeitgeist is a yearly meeting that google does and shares their datas, company information, process to a few people such as customers and C - Level executives. WWW stands for World Wide Web and it’a software service for the internet. SEO stands for Search Engine Optimization.</p>
-          <h2 id="analysis">Analysis</h2>
-          <p>First of all I placed the data on the scatter plot. After that I realized that my data is on exponential growth so I customized my scatter plot based on an exponential growth with this movement I targeted to find the correct correlation coefficient worth. Also the slope at the graph demonstrates the best line that could fit on my data points. While the R2 value at the first version of my scatter plot was 0.896, at the second version it turned out to be R2 = 0.919. This means R value is 0.958 since when the R gets closer to 1 it means correlation coefficient gets better. At the final we can see that there is a pretty good and strong correlation with R2 = 0.919 and 91.9% and as we know R = 1 means the perfect relation between variables.</p>
-          <p>I also used natural logarithm for my analyze to have a better analyze on exponential growth.</p>
-          <p>exp z = e^z is formula for exponential function then ln e^b = ln^b for natural logarithm and to find ln(b) value I used 0.399*x + -796 R^2 which gives us value of R^2 = 0.973 and R = 0.986, almost perfect.</p>
-          <p>So when we look at the table and the graph we can see that google searches increases every year. The biggest peak was between 2001 and 2002, which is %121 increase. In 2001 google searches were just 18 billion but in 2002 this number increased to 41 billion which led to the biggest peak in percentages. Then we can see that correlation is pretty strong which means there is a strong connection between the variables. Every year Google increased their searches by at least %30. Google increased their popularity and users day by day. There are 2 major reasons, the first one is marketing and the second one is the genius search engine optimizers and software developers working day and night to develop and make Google better. Google increased their searches from 14 billions per year to 1.216 trillion per year. Which is a %8471 increase from 2001 to</p>
-          <p>2012. It’s a great success for the company. When we look into correlation between years and searches we can see that there is a pretty strong correlation between variables. Because of the R value we found based on exponential growth graph and equations. That means there is a strong relationship and my prediction could be more precise.</p>
-          <h2 id="conclusion">Conclusion</h2>
-          <p>So at the conclusion of this analysis Google improved their searches year by year and accessed a great success in the technology world. They are the number one search engine nowadays. Also there is a really strong correlation between the variables. The biggest peak of the company was between 2001 and 2002 years after that they continued to improve. In 12 years they achieve to increase their searches by %8471. Google achieved these successes by their marketing strategies and talented software developers and Growth Specialists. Also we can see that there is a really strong correlation and exponential growth between the variables and data.</p>
-          <p>So at the end we can see that Google is a really big company and improving itself day by day. It’s still increasing Google searches and getting more and more popular. Google is gaining new users.</p>
-          <p>This analysis has a great impact on internet users to realize how Google is growing and where this is going at the end. Also I think that this analysis could be good for investors of Google because they can see and predict the company&#x27;s growth.</p>
-          <footer class="paper-end"><a href="/research/">← All research</a></footer>
+<h2 id="introduction">Introduction</h2>
+<p>My variables are Google searches and years. I use a scatter plot and an equation to analyze the data, and percentages to analyze the growth. I also use a table so the data is faster and easier to check. With this I want to see how Google searches increased every year, and how the internet world has been growing since 2000.</p>
+<p>I made this report for two reasons. First, I’m really curious about how Google searches increased. Google gets more popular day by day, and every day new internet users join us. Second, I’m interested in technology, and one day I want to work in one of the big tech companies such as Google, Microsoft, or Amazon.</p>
+<p>I took the data from sources I trust, the WWW Foundation and Zeitgeist. The WWW Foundation is the foundation of the World Wide Web. Zeitgeist is a part of Google, so some of my data comes directly from the company.</p>
+<p>Google is a big company with thousands of employees around the world. It started its big growth in 2000, so I analyzed the years from 2000 to 2012. I stop there because Zeitgeist stopped publishing the search data after 2012. An analysis of later years would not be accurate.</p>
+<blockquote class="pull">There were just 14 billion Google searches in 2000. By 2012 this number was 1.216 trillion.</blockquote>
+<p>That is more than 8,000% growth.</p>
+
+<h2 id="data-and-graphs">Data and Graphs</h2>
+<p>Switch the chart to the log scale to see why I used natural logarithms. Exponential growth looks like a straight line there.</p>
+<figure class="wide"><div class="chart-head"><p class="chart-title">Google searches per year, in billions</p><div class="switch" role="group" aria-label="Chart scale" data-scale-switch hidden><button type="button" data-scale="normal" aria-pressed="true">Normal scale</button><button type="button" data-scale="log" aria-pressed="false">Log scale</button></div></div><div class="chart" data-chart="google"><noscript>The chart needs JavaScript. All the numbers are in the table below.</noscript></div><figcaption>Figure 1. The dashed line is the trend fitted to the natural logarithms, ln(y) = 0.399x − 796, with R² = 0.973. On the normal scale it rises above the last points and leaves the chart.</figcaption></figure>
+<details class="fold"><summary>See the data table</summary><div class="paper-table"><table data-source><caption>Annual Google search counts and their natural logarithms</caption><thead><tr><th scope="col">Year</th><th scope="col">Searches (billions)</th><th scope="col">ln(billions)</th></tr></thead><tbody><tr><th scope="row">2000</th><td>14</td><td>2.639</td></tr><tr><th scope="row">2001</th><td>18</td><td>2.890</td></tr><tr><th scope="row">2002</th><td>41</td><td>3.714</td></tr><tr><th scope="row">2003</th><td>61</td><td>4.111</td></tr><tr><th scope="row">2004</th><td>86</td><td>4.454</td></tr><tr><th scope="row">2005</th><td>141</td><td>4.949</td></tr><tr><th scope="row">2006</th><td>231</td><td>5.442</td></tr><tr><th scope="row">2007</th><td>372</td><td>5.919</td></tr><tr><th scope="row">2008</th><td>584.4</td><td>6.371</td></tr><tr><th scope="row">2009</th><td>792</td><td>6.675</td></tr><tr><th scope="row">2010</th><td>1,000</td><td>6.908</td></tr><tr><th scope="row">2011</th><td>1,109</td><td>7.011</td></tr><tr><th scope="row">2012</th><td>1,216</td><td>7.103</td></tr></tbody></table></div></details>
+<p>Zeitgeist is a yearly meeting where Google shares its data, company information, and process with a few people, such as customers and C-level executives. WWW stands for World Wide Web, an information system on the internet. SEO stands for Search Engine Optimization.</p>
+
+<h2 id="analysis">Analysis</h2>
+<p>First, I placed the data on the scatter plot. Then I realized that my data shows exponential growth, so I changed the trend line from a straight line to an exponential one. I wanted a better correlation coefficient and the line that best fits my data points.</p>
+<p>With the first version of my scatter plot, <math><msup><mi>R</mi><mn>2</mn></msup></math> was 0.896. With the exponential version it was <span class="nb"><math><msup><mi>R</mi><mn>2</mn></msup><mo>=</mo><mn>0.919</mn></math>,</span> which gives <span class="nb"><math><mi>R</mi><mo>=</mo><mn>0.958</mn></math>.</span> The closer <math><mi>R</mi></math> gets to 1, the stronger the correlation, and <math><mi>R</mi><mo>=</mo><mn>1</mn></math> means a perfect relation between the variables. So this is a strong correlation.</p>
+<p>I also used the natural logarithm for a better analysis of exponential growth. The exponential function is <span class="nb"><math><msup><mi>e</mi><mi>z</mi></msup></math>,</span> and <span class="nb"><math><mi>ln</mi><mo stretchy="false">(</mo><msup><mi>e</mi><mi>b</mi></msup><mo stretchy="false">)</mo><mo>=</mo><mi>b</mi></math>.</span> For the logarithms of the search counts, I found this line:</p>
+<div class="equation"><math display="block"><mi>ln</mi><mo stretchy="false">(</mo><mi>y</mi><mo stretchy="false">)</mo><mo>=</mo><mn>0.399</mn><mi>x</mi><mo>−</mo><mn>796</mn></math></div>
+<p>It gives <math><msup><mi>R</mi><mn>2</mn></msup><mo>=</mo><mn>0.973</mn></math> and <span class="nb"><math><mi>R</mi><mo>=</mo><mn>0.986</mn></math>,</span> almost perfect.</p>
+<h3>The biggest jump</h3>
+<p>The table and the graph show that Google searches increased every year. The biggest jump in percentages was between 2001 and 2002, when searches went from 18 billion to 41 billion. That is an increase of 128%.</p>
+<figure><p class="chart-title">Growth compared with the year before</p><div style="height:14px"></div><ul class="rate-bars"><li>2001<span style="--v:28.6">29%</span></li><li>2002<span style="--v:127.8">128%</span></li><li>2003<span style="--v:48.8">49%</span></li><li>2004<span style="--v:41.0">41%</span></li><li>2005<span style="--v:64.0">64%</span></li><li>2006<span style="--v:63.8">64%</span></li><li>2007<span style="--v:61.0">61%</span></li><li>2008<span style="--v:57.1">57%</span></li><li>2009<span style="--v:35.5">36%</span></li><li>2010<span style="--v:26.3">26%</span></li><li>2011<span style="--v:10.9">11%</span></li><li>2012<span style="--v:9.6">10%</span></li></ul><figcaption>Figure 2. From 2002 to 2009 searches grew by more than 35% every year. By 2012 the growth was about 10%.</figcaption></figure>
+<p>Google increased its popularity and users day by day. I see two major reasons. The first one is marketing. The second one is the search engine optimizers and software developers who work day and night to make Google better.</p>
+<p>In total, Google went from 14 billion searches per year to 1.216 trillion. That is an 8,586% increase from 2000 to 2012, and a great success for the company. The <math><mi>R</mi></math> value also shows a strong relationship between years and searches, so a prediction from this model could be more precise.</p>
+
+<h2 id="conclusion">Conclusion</h2>
+<p>In conclusion, Google grew its searches year by year and had great success in the technology world. It is the number one search engine nowadays. The biggest jump was between 2001 and 2002, and the growth continued after that. In 12 years, searches increased by 8,586%.</p>
+<p>I think Google achieved this with its marketing strategies, talented software developers, and growth specialists. The data also shows exponential growth and a really strong correlation between the variables.</p>
+<p>Google is a really big company that improves day by day. It keeps getting more popular and gaining new users.</p>
+<p>This analysis can help internet users realize how Google is growing and where this is going. I also think it could be useful for Google’s investors, because they can see the company’s growth and try to predict it.</p>
+          <aside class="correction"><h2>Corrected after submission</h2><ul><li>Total growth from 2000 to 2012 is 8,586%, not 8,471%.</li><li>Growth from 2001 to 2002 is 128%, not 121%.</li><li>The paper said searches grew by at least 30% every year. This was not true for 2001, 2010, 2011, and 2012. The yearly rates are now shown.</li><li>The charts were redrawn from the table, and the language was edited for clarity.</li></ul></aside>
         </article>
       </div>
+
+      <section class="read-next" aria-label="Read next">
+        <div class="container">
+          <p>Read next</p>
+          <a class="story story--lead" href="/research/bmw-brand-identity/">
+            <div class="art art--ink "><img src="/assets/img/research/bmw-brand-identity/figure-7-2.webp" width="747" height="419" alt="Close view of a racing driver’s eyes inside a blue helmet" style="object-position:50% 45%;transform:scale(1.36)" /></div>
+            <div class="story-copy">
+              <h2>BMW turned a rival’s retirement into its own ad.</h2>
+              <p class="story-dek">How does BMW use transitions, color grading, music, and setting to reinforce its brand identity?</p>
+              <p class="story-title">How BMW Commercials Reinforce Brand Identity</p>
+              <p class="story-meta">IB English Higher Level Essay, 6 min read</p>
+            </div>
+          </a>
+          <a class="all" href="/research/">All research</a>
+        </div>
+      </section>
     </main>
 
     <footer class="site-footer">
@@ -106,5 +119,7 @@
 
     <script src="/assets/js/utils.js" defer></script>
     <script src="/assets/js/nav.js" defer></script>
+    <script src="/assets/js/research.js" defer></script>
+    <script src="/assets/js/research-charts.js" defer></script>
   </body>
 </html>

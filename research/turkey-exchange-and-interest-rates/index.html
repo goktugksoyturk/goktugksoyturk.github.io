@@ -5,6 +5,10 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Exchange Rates and Interest Rates in Turkey — Göktuğ Kaan Soytürk</title>
     <meta name="description" content="A statistical analysis of quarterly policy rates and USD/TRY exchange rates from 2014 to 2024." />
+    <meta property="og:type" content="article" />
+    <meta property="og:title" content="Turkey’s interest rate hit 50%. The lira kept falling." />
+    <meta property="og:description" content="A statistical analysis of quarterly policy rates and USD/TRY exchange rates from 2014 to 2024." />
+    <meta property="og:url" content="https://goktugsoyturk.dev/research/turkey-exchange-and-interest-rates/" />
     <link rel="shortcut icon" type="image/png" href="/favicon.png" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -31,126 +35,109 @@
     </header>
 
     <main class="subpage">
-      <header class="subpage-head paper-head">
-        <p class="crumb"><a href="/">home</a> / <a href="/research/">research</a></p>
-        <p class="eyebrow">IB Mathematics Internal Assessment</p>
-        <h1 class="subpage-title">Exchange Rates and Interest Rates in Turkey</h1>
-        <p class="subpage-blurb">How did Turkey’s policy rate and the USD/TRY exchange rate relate from 2014 to 2024?</p>
-        <p class="paper-byline">Göktuğ Kaan Soytürk</p>
+      <header class="paper-open container">
+        <p class="crumb"><a href="/research/">Research</a></p>
+        <h1>Turkey’s interest rate hit 50%. The lira kept falling.</h1>
+        <div class="paper-intro">
+          <p class="paper-dek">My family lives in Turkey, so this is not only a math question for me. I compared ten years of central bank rates with the price of one US dollar.</p>
+          <p class="paper-meta"><strong>Exchange Rates and Interest Rates in Turkey</strong>IB Mathematics Internal Assessment<br />Göktuğ Kaan Soytürk, 5 min read</p>
+        </div>
+        <div class="art art--gold paper-hero" role="img" aria-label="The dollar rose from 2.19 lira in 2014 to 35.14 lira at the end of 2024"><svg viewBox="0 0 1200 480" preserveAspectRatio="none" aria-hidden="true"><path d="M0.0,452.6L28.6,453.3L57.1,451.6L85.7,451.0L114.3,447.4L142.9,446.3L171.4,441.8L200.0,443.6L228.6,444.9L257.1,443.7L285.7,440.1L314.3,436.1L342.9,434.3L371.4,435.8L400.0,434.8L428.6,432.7L457.1,430.4L485.7,421.5L514.3,404.4L542.9,414.0L571.4,410.3L600.0,408.0L628.6,408.9L657.1,405.5L685.7,397.7L714.3,394.4L742.9,382.6L771.4,387.2L800.0,375.4L828.6,371.1L857.1,368.8L885.7,317.2L914.3,295.9L942.9,267.1L971.4,249.1L1000.0,245.9L1028.6,239.6L1057.1,154.4L1085.7,135.7L1114.3,75.6L1142.9,68.0L1171.4,53.0L1200.0,40.0L1200,480L0,480Z" fill="#22251e22"/><path d="M0.0,452.6L28.6,453.3L57.1,451.6L85.7,451.0L114.3,447.4L142.9,446.3L171.4,441.8L200.0,443.6L228.6,444.9L257.1,443.7L285.7,440.1L314.3,436.1L342.9,434.3L371.4,435.8L400.0,434.8L428.6,432.7L457.1,430.4L485.7,421.5L514.3,404.4L542.9,414.0L571.4,410.3L600.0,408.0L628.6,408.9L657.1,405.5L685.7,397.7L714.3,394.4L742.9,382.6L771.4,387.2L800.0,375.4L828.6,371.1L857.1,368.8L885.7,317.2L914.3,295.9L942.9,267.1L971.4,249.1L1000.0,245.9L1028.6,239.6L1057.1,154.4L1085.7,135.7L1114.3,75.6L1142.9,68.0L1171.4,53.0L1200.0,40.0" fill="none" stroke="#22251e" stroke-width="4" vector-effect="non-scaling-stroke" stroke-linejoin="round"/></svg><span class="art-label art-label--start"><b>2.19 lira</b>for 1 dollar, start of 2014</span><span class="art-label art-label--end" style="color:var(--cream);background:var(--ink);padding:8px 12px;border-radius:6px"><b>35.14 lira</b>end of 2024</span></div>
+        <ul class="findings" aria-label="Key findings">
+          <li><b>16 times</b>One dollar cost 2.19 lira in early 2014 and 35.14 lira at the end of 2024.</li><li><b>r = 0.785</b>A moderately strong positive correlation between the two rates.</li><li><b>Not proof</b>The model explains 61.6% of the variation. It does not show that one rate causes the other.</li>
+        </ul>
       </header>
 
-      <div class="subpage-body paper-layout">
-        <aside class="sidebar paper-sidebar">
-          <nav aria-label="On this page">
-            <h2>On this page</h2>
-            <ul>
-              <li><a href="#introduction">Introduction</a></li>
-              <li><a href="#mathematical-background">Mathematical Background</a></li>
-              <li><a href="#raw-data">Raw Data</a></li>
-              <li><a href="#scatterplot-and-regression">Scatterplot and Regression</a></li>
-              <li><a href="#conclusion">Conclusion</a></li>
-              <li><a href="#references">References</a></li>
-            </ul>
-          </nav>
-        </aside>
+      <div class="container paper-layout">
+        <details class="paper-toc" open>
+          <summary>On this page</summary>
+          <nav aria-label="On this page"><ol>
+            <li><a href="#introduction">Introduction</a></li><li><a href="#mathematical-background">Mathematical Background</a></li><li><a href="#raw-data">Raw Data</a></li><li><a href="#scatterplot-and-regression">Scatterplot and Regression</a></li><li><a href="#conclusion">Conclusion</a></li><li><a href="#references">References</a></li>
+          </ol></nav>
+        </details>
 
         <article class="paper-body" aria-label="Exchange Rates and Interest Rates in Turkey">
-          <h2 id="introduction">Introduction</h2>
-          <p>My Research question: What is the correlation between exchange rates and Interest rates in the Central Bank of Turkey?</p>
-          <p>In this exploration, I will be exploring the relationship between exchange rates and interest rates in Turkey. I will explore this topic using the data collected by the official website of the Central Bank of Turkey (CBTR) , 2014 to 2024 for all the quarters for each year. My objective in this essay is to answer my research question, to find if there is a relationship between interest rates and exchange rates. My expectation is to find that there is a long-term correlation between interest rates and exchange rates.</p>
-          <p>I choose this topic because as a Turkish IB Diploma student, this topic matters to me because at the end of the day it matters for all the Turkish Citizens. I like to read news about the economics of Turkey and to think about where Turkey will be economically in 5-10 years from now. I am studying abroad, my family is in Turkey and I am planning to go back to Turkey after I finish the diploma. So exploring this topic and answering my question will contribute to my financial information on my country’s situation.</p>
-          <p>I will create a table with three columns, date, interest rate and exchange rate. Interest rates are set by Central Bank’s of countries and basically show how expensive or cheap the money is in the whole economy. On the other hand, exchange rates basically show how much money you need to give to buy another currency. Then I will make a scatter graph. In x-axis the interest rate is independent because the central bank sets it and used to influence the economy and in y-axis the exchange rate is dependent because it responds to changes in interest rate. Each quarter for the last 10 years will be a data point (2014-2024). To measure the relationship I will use Least Square Regression (LSR).</p>
-          <h2 id="mathematical-background">Mathematical Background</h2>
-          <p>Least square regression will be used to find the correlation and relationship between my variables. The value of R, Pearson correlation coefficient, will be calculated to measure the strength and direction of the linear relationship between my variables. Least squares regression is a statistical method used to find the “best-fit” line. It works by making the total of the square of the errors as small as possible. Often it is represented as y = mx + b, where y is the dependent variable, x is the independent variable, m is the slope of the line, and b is the y-intercept.</p>
-          <p>Fisher’s formula will be used since it is needed to understand the interest rates. “The Fisher equation is a concept in economics that describes the relationship between nominal and real interest rates under the effect of inflation. The equation states that the nominal interest rate is equal to the sum of the real interest rate plus inflation.” (CFI Team, 2025). Equation of this formula is (1 + 𝑖) = (1 + 𝑟) (1 + π). Where i is the nominal interest rate r is the real interest rate and π as the inflation rate. We can rearrange the equation to find the real interest rate: 𝑟 = (1 + 𝑖) / (1 + π) − 1</p>
-          <p>For example;</p>
-          <p>𝑟 = (1 + 40%) / (1 + 30%) − 1 𝑟 = (1.40 / 1.30) − 1 𝑟 = 1.0769 − 1 𝑟 = 0.0769</p>
-          <p>So real interest that a person will earn is 7.69% in a case where nominal interest rate is 40% and inflation rate is 30</p>
-          <h2 id="raw-data">Raw Data</h2>
-          <div class="paper-table"><table><caption>Quarterly policy rates and USD/TRY exchange rates</caption>
-          <thead><tr><th scope="col">Date</th><th scope="col">Policy Rate (X, %)</th><th scope="col">USD/TRY</th></tr></thead>
-          <tbody>
-          <tr><th scope="row">2014 Q1</th><td>0,10</td><td>2,19</td></tr>
-          <tr><th scope="row">2014 Q2</th><td>0,08</td><td>2,13</td></tr>
-          <tr><th scope="row">2014 Q3</th><td>0,08</td><td>2,27</td></tr>
-          <tr><th scope="row">2014 Q4</th><td>0,08</td><td>2,32</td></tr>
-          <tr><th scope="row">2015 Q1</th><td>0,08</td><td>2,60</td></tr>
-          <tr><th scope="row">2015 Q2</th><td>0,08</td><td>2,69</td></tr>
-          <tr><th scope="row">2015 Q3</th><td>0,08</td><td>3,05</td></tr>
-          <tr><th scope="row">2015 Q4</th><td>0,08</td><td>2,91</td></tr>
-          <tr><th scope="row">2016 Q1</th><td>0,11</td><td>2,80</td></tr>
-          <tr><th scope="row">2016 Q2</th><td>0,09</td><td>2,90</td></tr>
-          <tr><th scope="row">2016 Q3</th><td>0,08</td><td>3,19</td></tr>
-          <tr><th scope="row">2016 Q4</th><td>0,08</td><td>3,51</td></tr>
-          <tr><th scope="row">2017 Q1</th><td>0,12</td><td>3,65</td></tr>
-          <tr><th scope="row">2017 Q2</th><td>0,12</td><td>3,53</td></tr>
-          <tr><th scope="row">2017 Q3</th><td>0,12</td><td>3,61</td></tr>
-          <tr><th scope="row">2017 Q4</th><td>0,13</td><td>3,78</td></tr>
-          <tr><th scope="row">2018 Q1</th><td>0,08</td><td>3,96</td></tr>
-          <tr><th scope="row">2018 Q2</th><td>0,18</td><td>4,67</td></tr>
-          <tr><th scope="row">2018 Q3</th><td>0,24</td><td>6,04</td></tr>
-          <tr><th scope="row">2018 Q4</th><td>0,24</td><td>5,27</td></tr>
-          <tr><th scope="row">2019 Q1</th><td>0,24</td><td>5,57</td></tr>
-          <tr><th scope="row">2019 Q2</th><td>0,24</td><td>5,75</td></tr>
-          <tr><th scope="row">2019 Q3</th><td>0,17</td><td>5,68</td></tr>
-          <tr><th scope="row">2019 Q4</th><td>0,11</td><td>5,95</td></tr>
-          <tr><th scope="row">2020 Q1</th><td>0,10</td><td>6,57</td></tr>
-          <tr><th scope="row">2020 Q2</th><td>0,08</td><td>6,84</td></tr>
-          <tr><th scope="row">2020 Q3</th><td>0,10</td><td>7,78</td></tr>
-          <tr><th scope="row">2020 Q4</th><td>0,17</td><td>7,41</td></tr>
-          <tr><th scope="row">2021 Q1</th><td>0,19</td><td>8,35</td></tr>
-          <tr><th scope="row">2021 Q2</th><td>0,19</td><td>8,70</td></tr>
-          <tr><th scope="row">2021 Q3</th><td>0,18</td><td>8,88</td></tr>
-          <tr><th scope="row">2021 Q4</th><td>0,14</td><td>13,00</td></tr>
-          <tr><th scope="row">2022 Q1</th><td>0,14</td><td>14,70</td></tr>
-          <tr><th scope="row">2022 Q2</th><td>0,14</td><td>17,00</td></tr>
-          <tr><th scope="row">2022 Q3</th><td>0,12</td><td>18,44</td></tr>
-          <tr><th scope="row">2022 Q4</th><td>0,09</td><td>18,70</td></tr>
-          <tr><th scope="row">2023 Q1</th><td>0,09</td><td>19,20</td></tr>
-          <tr><th scope="row">2023 Q2</th><td>0,15</td><td>26,00</td></tr>
-          <tr><th scope="row">2023 Q3</th><td>0,30</td><td>27,50</td></tr>
-          <tr><th scope="row">2024 Q1</th><td>0,50</td><td>32,30</td></tr>
-          <tr><th scope="row">2024 Q2</th><td>0,50</td><td>32,90</td></tr>
-          <tr><th scope="row">2024 Q3</th><td>0,50</td><td>34,10</td></tr>
-          <tr><th scope="row">2024 Q4</th><td>0,50</td><td>35,14</td></tr>
-          </tbody></table></div>
-          <h2 id="scatterplot-and-regression">Scatterplot and Regression</h2>
-          <figure><a href="/assets/img/research/turkey-exchange-and-interest-rates/figure-6-1.webp" aria-label="Open full-size image: Scatterplot of policy rates and USD/TRY exchange rates"><img src="/assets/img/research/turkey-exchange-and-interest-rates/figure-6-1.webp" width="806" height="498" alt="Scatterplot of policy rates and USD/TRY exchange rates" loading="lazy" /></a><figcaption>Figure 1. Raw data graph</figcaption></figure>
-          <p>So to calculate R we have to use the formula:</p>
-          <div class="paper-equation"><img src="/assets/img/research/turkey-exchange-and-interest-rates/equation-6-369.webp" width="224" height="59" alt="𝑛Σ𝑥𝑦−(Σ𝑥)(Σ𝑦) 𝑟 = [𝑛Σ𝑥 2 −(Σ𝑥) 2][𝑛Σ𝑦 2 −(Σ𝑦) 2]" loading="lazy" /></div>
-          <p>Formula: 𝑛: Number of data in total. Σ𝑥: Sum of all x data Σ𝑦: Sum of all y data Σ𝑥𝑦: The sum of all the products given by the multiplication of each x and y data pair.</p>
-          <p>Based on my raw data: 𝑛 = 44 Σ𝑦 = 473,07 Σ𝑥 = 7,49 Σ𝑥𝑦 = 122,0649</p>
-          <div class="paper-equation"><img src="/assets/img/research/turkey-exchange-and-interest-rates/equation-7-97.webp" width="84" height="42" alt="2 Σ𝑥 = 2" loading="lazy" /></div>
-          <div class="paper-equation"><img src="/assets/img/research/turkey-exchange-and-interest-rates/equation-7-129.webp" width="123" height="42" alt="2 Σ𝑦 = 9,809" loading="lazy" /></div>
-          <p>Let&#x27;s calculate mX the formula:</p>
-          <div class="paper-equation"><img src="/assets/img/research/turkey-exchange-and-interest-rates/equation-7-230.webp" width="167" height="51" alt="𝑛(Σ𝑥𝑦)−(Σ𝑥)(Σ𝑦) 𝑚 = 2 2 𝑛Σ(𝑥 )−Σ(𝑥)" loading="lazy" /></div>
-          <div class="paper-equation" tabindex="0" role="region" aria-label="Equation: 2 ((44 * 122,0649) − 7,49 * 473,07) / (44 * 2 − (7,49) ) = 65,4207"><img src="/assets/img/research/turkey-exchange-and-interest-rates/equation-7-285.webp" width="634" height="42" alt="2 ((44 * 122,0649) − 7,49 * 473,07) / (44 * 2 − (7,49) ) = 65,4207" loading="lazy" /></div>
-          <p>Let&#x27;s calculate b using the formula:</p>
-          <div class="paper-equation"><img src="/assets/img/research/turkey-exchange-and-interest-rates/equation-7-386.webp" width="121" height="46" alt="Σ𝑦−𝑚(Σ𝑥) 𝑏 = 𝑛" loading="lazy" /></div>
-          <p>(474,07 − (65,42 * 7,49))/44 = − 0,3848</p>
-          <p>Now we can finally calculate the r:</p>
-          <div class="paper-equation"><img src="/assets/img/research/turkey-exchange-and-interest-rates/equation-7-517.webp" width="224" height="59" alt="𝑛Σ𝑥𝑦−(Σ𝑥)(Σ𝑦) 𝑟 = [𝑛Σ𝑥 2 −(Σ𝑥) 2][𝑛Σ𝑦 2 −(Σ𝑦) 2]" loading="lazy" /></div>
-          <div class="paper-equation" tabindex="0" role="region" aria-label="Equation: 2 2 (44 * 122,0649 − 7,49 * 473,07) /√ ((44 * 2 − (7,49) ) * (44 * 9,809 − (473,07) )) = 0,758"><img src="/assets/img/research/turkey-exchange-and-interest-rates/equation-7-567.webp" width="852" height="42" alt="2 2 (44 * 122,0649 − 7,49 * 473,07) /√ ((44 * 2 − (7,49) ) * (44 * 9,809 − (473,07) )) = 0,758" loading="lazy" /></div>
-          <figure><a href="/assets/img/research/turkey-exchange-and-interest-rates/figure-8-1.webp" aria-label="Open full-size image: Scatterplot of USD/TRY exchange rates with the fitted regression line"><img src="/assets/img/research/turkey-exchange-and-interest-rates/figure-8-1.webp" width="1080" height="667" alt="Scatterplot of USD/TRY exchange rates with the fitted regression line" loading="lazy" /></a><figcaption>Figure 2. Graph with line deployed</figcaption></figure>
-          <p>The Pearson correlation coefficient is 𝑟 = 0.78, which indicates a moderately strong relationship, meaning that as Turkey’s interest rate increases, the USD/TRY exchange rate also tends to increase.</p>
-          <p>We can see that graph shows a positive linear correlation between interest rate and USD/TRY exchange rate, represented by the regression line which is𝑦 = 65,4 * 𝑋 +− 0,385 and 𝑅² = 0.575 based on the 𝑟; this indicates that 57.5% of the variation in exchange rates can be explained by interest rate. The positive slope (65.42) indicates that as the interest rate increases, the exchange rate also increases on average. Since the interest rate is measured in decimal form, a 0.01 increase corresponds to an average increase of approximately 0.654 units in the USD/TRY exchange rate.</p>
-          <p>Another issue is that the tendency to borrow and lend in an environment of low interest rates causes the amount of local currency in the market to increase. This emerges as another factor creating inflation risk.</p>
-          <p>Therefore, in generally accepted economic theory, there is a view that keeping interest rates low will create inflation and that interest rates should be raised to curb price increases during a period of rising inflation. (Hangikredi, 2024) Turkey’s politics about the interest rates are different from this though. As we can see in the data even though exchange rates started rising critically in 2019 Q2 from 5,75 with 0,24 interest rate and responsibles didn’t increase the interest rate instead he dropped the interest rate to 0,09 by 2023 and in 4 years the exchange rate increased +%300 from 5,75 to 26.</p>
-          <h2 id="conclusion">Conclusion</h2>
-          <p>In conclusion, my investigation shows that there is a moderately strong positive linear correlation between the interest rate and the USD/TRY exchange rate during the period 2014–2024. Since the correlation coefficient is 𝑟 = 0.758 This indicates a positive relationship between the two variables. The regression line 𝑦 = 65,4 * 𝑋 +− 0,385 shows that as the interest rate increases, the exchange rate also increases on average.</p>
-          <p>This means that in the data I analyzed, higher interest rates are associated with a higher USD/TRY exchange rate, which represents a depreciation of the Turkish lira. However, since 𝑅² = 0.575 57.5% of the variation in the exchange rate is explained by changes in the interest rate. This suggests that other factors such as inflation, global economic conditions, political uncertainty, or external shocks like Covid-19 may also have influenced the exchange rate during this period.</p>
-          <p>Therefore, although there is a clear statistical relationship in the data, this model does not prove that changes in interest rates directly cause changes in the exchange rate. Further analysis including additional variables would be needed to make stronger conclusions.</p>
-          <h2 id="references">References</h2>
+<h2 id="introduction">Introduction</h2>
+<p>My research question is: What is the correlation between exchange rates and the interest rates of the Central Bank of Turkey?</p>
+<p>I will explore this using data from the official website of the Central Bank of Turkey (CBRT), for the quarters from 2014 to 2024. My objective is to find if there is a relationship between interest rates and exchange rates. I expect to find a long-term correlation between them.</p>
+<p>I chose this topic because it matters to me as a Turkish IB Diploma student, and it matters to all Turkish citizens. I like to read news about the economy of Turkey and to think about where it will be in 5 to 10 years from now.</p>
+<p>I am studying abroad, my family is in Turkey, and I am planning to go back after I finish the diploma. So answering this question will help me understand my country’s financial situation.</p>
+<p>Interest rates are set by the central bank of a country. They show how expensive or cheap money is in the whole economy. Exchange rates show how much money you need to buy another currency.</p>
+<p>I will make a scatter graph with the two. The interest rate goes on the x-axis. It is independent, because the central bank sets it and uses it to influence the economy. The exchange rate goes on the y-axis. It is dependent, because it responds to changes in the interest rate. Each quarter is one data point. To measure the relationship I will use Least Squares Regression (LSR).</p>
+
+<h2 id="mathematical-background">Mathematical Background</h2>
+<p>Least squares regression is a statistical method used to find the “best-fit” line. It works by making the total of the squared errors as small as possible. It is often written as <span class="nb"><math><mi>y</mi><mo>=</mo><mi>m</mi><mi>x</mi><mo>+</mo><mi>b</mi></math>,</span> where <math><mi>y</mi></math> is the dependent variable, <math><mi>x</mi></math> is the independent variable, <math><mi>m</mi></math> is the slope of the line, and <math><mi>b</mi></math> is the y-intercept.</p>
+<p>I will also calculate <span class="nb"><math><mi>r</mi></math>,</span> the Pearson correlation coefficient. It measures the strength and direction of the linear relationship between my variables.</p>
+<p>Fisher’s formula helps us understand interest rates. “The Fisher equation is a concept in economics that describes the relationship between nominal and real interest rates under the effect of inflation. The equation states that the nominal interest rate is equal to the sum of the real interest rate plus inflation.” (CFI Team, 2025)</p>
+<div class="equation"><math display="block"><mo stretchy="false">(</mo><mn>1</mn><mo>+</mo><mi>i</mi><mo stretchy="false">)</mo><mo>=</mo><mo stretchy="false">(</mo><mn>1</mn><mo>+</mo><mi>r</mi><mo stretchy="false">)</mo><mo stretchy="false">(</mo><mn>1</mn><mo>+</mo><mi>π</mi><mo stretchy="false">)</mo></math></div>
+<p>Here <math><mi>i</mi></math> is the nominal interest rate, <math><mi>r</mi></math> is the real interest rate, and <math><mi>π</mi></math> is the inflation rate. We can rearrange the equation to find the real interest rate:</p>
+<div class="equation"><math display="block"><mi>r</mi><mo>=</mo><mfrac><mrow><mn>1</mn><mo>+</mo><mi>i</mi></mrow><mrow><mn>1</mn><mo>+</mo><mi>π</mi></mrow></mfrac><mo>−</mo><mn>1</mn></math></div>
+<div class="example">
+<p class="example-title">Example: 40% interest with 30% inflation</p>
+<div class="equation"><math display="block"><mi>r</mi><mo>=</mo><mfrac><mrow><mn>1.40</mn></mrow><mrow><mn>1.30</mn></mrow></mfrac><mo>−</mo><mn>1</mn><mo>=</mo><mn>0.0769</mn></math></div>
+<p>So the real interest that a person earns is 7.69% when the nominal interest rate is 40% and the inflation rate is 30%.</p>
+</div>
+
+<h2 id="raw-data">Raw Data</h2>
+<p>The two panels below show the same quarters. The top one is the policy rate. The bottom one is the price of one US dollar in Turkish lira.</p>
+<figure class="wide"><p class="chart-title">Policy rate and exchange rate, 2014 to 2024</p><div class="chart" data-chart="turkey-time"><noscript>The chart needs JavaScript. All the numbers are in the table below.</noscript></div><figcaption>Figure 1. Raw data by quarter. The gap is 2023 Q4, which is missing.</figcaption></figure>
+<details class="fold wide"><summary>See all 43 quarters</summary><div class="paper-table"><table data-source><caption>Quarterly policy rates and USD/TRY exchange rates. 2023 Q4 is missing.</caption><thead><tr><th scope="col">Quarter</th><th scope="col">Policy rate (X)</th><th scope="col">USD/TRY (Y)</th></tr></thead><tbody><tr><th scope="row">2014 Q1</th><td>10%</td><td>2.19</td></tr><tr><th scope="row">2014 Q2</th><td>8%</td><td>2.13</td></tr><tr><th scope="row">2014 Q3</th><td>8%</td><td>2.27</td></tr><tr><th scope="row">2014 Q4</th><td>8%</td><td>2.32</td></tr><tr><th scope="row">2015 Q1</th><td>8%</td><td>2.60</td></tr><tr><th scope="row">2015 Q2</th><td>8%</td><td>2.69</td></tr><tr><th scope="row">2015 Q3</th><td>8%</td><td>3.05</td></tr><tr><th scope="row">2015 Q4</th><td>8%</td><td>2.91</td></tr><tr><th scope="row">2016 Q1</th><td>11%</td><td>2.80</td></tr><tr><th scope="row">2016 Q2</th><td>9%</td><td>2.90</td></tr><tr><th scope="row">2016 Q3</th><td>8%</td><td>3.19</td></tr><tr><th scope="row">2016 Q4</th><td>8%</td><td>3.51</td></tr><tr><th scope="row">2017 Q1</th><td>12%</td><td>3.65</td></tr><tr><th scope="row">2017 Q2</th><td>12%</td><td>3.53</td></tr><tr><th scope="row">2017 Q3</th><td>12%</td><td>3.61</td></tr><tr><th scope="row">2017 Q4</th><td>13%</td><td>3.78</td></tr><tr><th scope="row">2018 Q1</th><td>8%</td><td>3.96</td></tr><tr><th scope="row">2018 Q2</th><td>18%</td><td>4.67</td></tr><tr><th scope="row">2018 Q3</th><td>24%</td><td>6.04</td></tr><tr><th scope="row">2018 Q4</th><td>24%</td><td>5.27</td></tr><tr><th scope="row">2019 Q1</th><td>24%</td><td>5.57</td></tr><tr><th scope="row">2019 Q2</th><td>24%</td><td>5.75</td></tr><tr><th scope="row">2019 Q3</th><td>17%</td><td>5.68</td></tr><tr><th scope="row">2019 Q4</th><td>11%</td><td>5.95</td></tr><tr><th scope="row">2020 Q1</th><td>10%</td><td>6.57</td></tr><tr><th scope="row">2020 Q2</th><td>8%</td><td>6.84</td></tr><tr><th scope="row">2020 Q3</th><td>10%</td><td>7.78</td></tr><tr><th scope="row">2020 Q4</th><td>17%</td><td>7.41</td></tr><tr><th scope="row">2021 Q1</th><td>19%</td><td>8.35</td></tr><tr><th scope="row">2021 Q2</th><td>19%</td><td>8.70</td></tr><tr><th scope="row">2021 Q3</th><td>18%</td><td>8.88</td></tr><tr><th scope="row">2021 Q4</th><td>14%</td><td>13.00</td></tr><tr><th scope="row">2022 Q1</th><td>14%</td><td>14.70</td></tr><tr><th scope="row">2022 Q2</th><td>14%</td><td>17.00</td></tr><tr><th scope="row">2022 Q3</th><td>12%</td><td>18.44</td></tr><tr><th scope="row">2022 Q4</th><td>9%</td><td>18.70</td></tr><tr><th scope="row">2023 Q1</th><td>9%</td><td>19.20</td></tr><tr><th scope="row">2023 Q2</th><td>15%</td><td>26.00</td></tr><tr><th scope="row">2023 Q3</th><td>30%</td><td>27.50</td></tr><tr><th scope="row">2024 Q1</th><td>50%</td><td>32.30</td></tr><tr><th scope="row">2024 Q2</th><td>50%</td><td>32.90</td></tr><tr><th scope="row">2024 Q3</th><td>50%</td><td>34.10</td></tr><tr><th scope="row">2024 Q4</th><td>50%</td><td>35.14</td></tr></tbody></table></div></details>
+
+<h2 id="scatterplot-and-regression">Scatterplot and Regression</h2>
+<figure class="wide"><p class="chart-title">Higher rates go together with a weaker lira</p><div class="chart" data-chart="turkey-scatter"><noscript>The chart needs JavaScript. All the numbers are in the table above.</noscript></div><figcaption>Figure 2. Each dot is one quarter. The dashed line is the regression line, y = 64.11x − 0.638, with x as a decimal.</figcaption></figure>
+<p>To calculate the line and <span class="nb"><math><mi>r</mi></math>,</span> we need these sums. Here <math><mi>n</mi></math> is the number of data points, and the interest rate <math><mi>x</mi></math> is in decimal form, so 50% is 0.50.</p>
+<div class="example">
+<p class="example-title">Sums from the raw data</p>
+<ul><li><math><mi>n</mi><mo>=</mo><mn>43</mn></math></li><li><span class="nb"><math><mo lspace="0.1em" rspace="0" movablelimits="false" largeop="false">Σ</mo><mi>x</mi><mo>=</mo><mn>7.19</mn></math>,</span> the sum of all x data</li><li><span class="nb"><math><mo lspace="0.1em" rspace="0" movablelimits="false" largeop="false">Σ</mo><mi>y</mi><mo>=</mo><mn>433.53</mn></math>,</span> the sum of all y data</li><li><span class="nb"><math><mo lspace="0.1em" rspace="0" movablelimits="false" largeop="false">Σ</mo><mi>x</mi><mi>y</mi><mo>=</mo><mn>112.0881</mn></math>,</span> the sum of the products of each x and y pair</li><li><math><mo lspace="0.1em" rspace="0" movablelimits="false" largeop="false">Σ</mo><msup><mi>x</mi><mn>2</mn></msup><mo>=</mo><mn>1.8199</mn></math></li><li><math><mo lspace="0.1em" rspace="0" movablelimits="false" largeop="false">Σ</mo><msup><mi>y</mi><mn>2</mn></msup><mo>=</mo><mn>8494.6695</mn></math></li></ul>
+</div>
+<p>Let’s calculate the slope <math><mi>m</mi></math> using the formula:</p>
+<div class="equation"><math display="block"><mi>m</mi><mo>=</mo><mfrac><mrow><mi>n</mi><mo lspace="0.1em" rspace="0" movablelimits="false" largeop="false">Σ</mo><mi>x</mi><mi>y</mi><mo>−</mo><mo stretchy="false">(</mo><mo lspace="0.1em" rspace="0" movablelimits="false" largeop="false">Σ</mo><mi>x</mi><mo stretchy="false">)</mo><mo stretchy="false">(</mo><mo lspace="0.1em" rspace="0" movablelimits="false" largeop="false">Σ</mo><mi>y</mi><mo stretchy="false">)</mo></mrow><mrow><mi>n</mi><mo lspace="0.1em" rspace="0" movablelimits="false" largeop="false">Σ</mo><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mo stretchy="false">(</mo><mo lspace="0.1em" rspace="0" movablelimits="false" largeop="false">Σ</mo><mi>x</mi><msup><mo stretchy="false">)</mo><mn>2</mn></msup></mrow></mfrac></math></div>
+<div class="equation"><math display="block"><mi>m</mi><mo>=</mo><mfrac><mrow><mn>43</mn><mo>·</mo><mn>112.0881</mn><mo>−</mo><mn>7.19</mn><mo>·</mo><mn>433.53</mn></mrow><mrow><mn>43</mn><mo>·</mo><mn>1.8199</mn><mo>−</mo><msup><mn>7.19</mn><mn>2</mn></msup></mrow></mfrac><mo>=</mo><mn>64.11</mn></math></div>
+<p>Let’s calculate <math><mi>b</mi></math> using the formula:</p>
+<div class="equation"><math display="block"><mi>b</mi><mo>=</mo><mfrac><mrow><mo lspace="0.1em" rspace="0" movablelimits="false" largeop="false">Σ</mo><mi>y</mi><mo>−</mo><mi>m</mi><mo stretchy="false">(</mo><mo lspace="0.1em" rspace="0" movablelimits="false" largeop="false">Σ</mo><mi>x</mi><mo stretchy="false">)</mo></mrow><mrow><mi>n</mi></mrow></mfrac></math></div>
+<div class="equation"><math display="block"><mi>b</mi><mo>=</mo><mfrac><mrow><mn>433.53</mn><mo>−</mo><mn>64.109</mn><mo>·</mo><mn>7.19</mn></mrow><mrow><mn>43</mn></mrow></mfrac><mo>=</mo><mo form="prefix" lspace="0" rspace="0">−</mo><mn>0.638</mn></math></div>
+<p>Now we can finally calculate <span class="nb"><math><mi>r</mi></math>:</span></p>
+<div class="equation"><math display="block"><mi>r</mi><mo>=</mo><mfrac><mrow><mi>n</mi><mo lspace="0.1em" rspace="0" movablelimits="false" largeop="false">Σ</mo><mi>x</mi><mi>y</mi><mo>−</mo><mo stretchy="false">(</mo><mo lspace="0.1em" rspace="0" movablelimits="false" largeop="false">Σ</mo><mi>x</mi><mo stretchy="false">)</mo><mo stretchy="false">(</mo><mo lspace="0.1em" rspace="0" movablelimits="false" largeop="false">Σ</mo><mi>y</mi><mo stretchy="false">)</mo></mrow><mrow><msqrt><mrow><mo stretchy="false">[</mo><mi>n</mi><mo lspace="0.1em" rspace="0" movablelimits="false" largeop="false">Σ</mo><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mo stretchy="false">(</mo><mo lspace="0.1em" rspace="0" movablelimits="false" largeop="false">Σ</mo><mi>x</mi><msup><mo stretchy="false">)</mo><mn>2</mn></msup><mo stretchy="false">]</mo><mo stretchy="false">[</mo><mi>n</mi><mo lspace="0.1em" rspace="0" movablelimits="false" largeop="false">Σ</mo><msup><mi>y</mi><mn>2</mn></msup><mo>−</mo><mo stretchy="false">(</mo><mo lspace="0.1em" rspace="0" movablelimits="false" largeop="false">Σ</mo><mi>y</mi><msup><mo stretchy="false">)</mo><mn>2</mn></msup><mo stretchy="false">]</mo></mrow></msqrt></mrow></mfrac></math></div>
+<div class="equation"><math display="block"><mi>r</mi><mo>=</mo><mfrac><mrow><mn>43</mn><mo>·</mo><mn>112.0881</mn><mo>−</mo><mn>7.19</mn><mo>·</mo><mn>433.53</mn></mrow><mrow><msqrt><mrow><mo stretchy="false">(</mo><mn>43</mn><mo>·</mo><mn>1.8199</mn><mo>−</mo><msup><mn>7.19</mn><mn>2</mn></msup><mo stretchy="false">)</mo><mo stretchy="false">(</mo><mn>43</mn><mo>·</mo><mn>8494.6695</mn><mo>−</mo><msup><mn>433.53</mn><mn>2</mn></msup><mo stretchy="false">)</mo></mrow></msqrt></mrow></mfrac><mo>=</mo><mn>0.785</mn></math></div>
+<p>The Pearson correlation coefficient is <span class="nb"><math><mi>r</mi><mo>=</mo><mn>0.785</mn></math>.</span> This is a moderately strong relationship. As Turkey’s interest rate increases, the USD/TRY exchange rate also tends to increase.</p>
+<p>The regression line is <math><mi>y</mi><mo>=</mo><mn>64.11</mn><mi>x</mi><mo>−</mo><mn>0.638</mn></math>, with <span class="nb"><math><msup><mi>R</mi><mn>2</mn></msup><mo>=</mo><mn>0.616</mn></math>.</span> This means that 61.6% of the variation in exchange rates can be explained by the interest rate in this model. The slope is positive, so the exchange rate increases on average as the interest rate increases. An increase of one percentage point in the interest rate goes with an average increase of about 0.641 lira per dollar.</p>
+<p>Low interest rates also make people borrow and lend more, which increases the amount of local currency in the market. This is another factor that creates inflation risk.</p>
+<p>So in generally accepted economic theory, low interest rates create inflation, and rates should be raised to slow price increases when inflation is rising (Hangikredi, 2024). Turkey’s policy on interest rates was different.</p>
+<blockquote class="pull">The exchange rate was already rising, but the interest rate went down.</blockquote>
+<p>In 2019 Q2 one dollar cost 5.75 lira and the interest rate was 24%. The rate was not increased. It was dropped to 9% by the start of 2023. In those 4 years the exchange rate increased by more than 300%, from 5.75 to 26.</p>
+
+<h2 id="conclusion">Conclusion</h2>
+<p>In conclusion, my investigation shows a moderately strong positive linear correlation between the interest rate and the USD/TRY exchange rate from 2014 to 2024. The correlation coefficient is <span class="nb"><math><mi>r</mi><mo>=</mo><mn>0.785</mn></math>.</span> The regression line <math><mi>y</mi><mo>=</mo><mn>64.11</mn><mi>x</mi><mo>−</mo><mn>0.638</mn></math> shows that as the interest rate increases, the exchange rate also increases on average.</p>
+<p>In the data I analyzed, higher interest rates are associated with a higher USD/TRY exchange rate, which means a weaker Turkish lira. Since <span class="nb"><math><msup><mi>R</mi><mn>2</mn></msup><mo>=</mo><mn>0.616</mn></math>,</span> the model explains 61.6% of the variation in the exchange rate. Other factors such as inflation, global economic conditions, political uncertainty, or external shocks like Covid-19 may also have influenced it.</p>
+<p>Although there is a clear statistical relationship in the data, this model does not prove that changes in interest rates directly cause changes in the exchange rate. Further analysis with more variables would be needed to make stronger conclusions.</p>
+          <aside class="correction"><h2>Corrected after submission</h2><ul><li>The paper said there were 44 data points, but its table has 43. The value for 2023 Q4 is missing. All results are now calculated from the 43 quarters shown.</li><li>The slope changed from 65.42 to 64.11, r from 0.758 to 0.785, and R² from 0.575 to 0.616. The paper also gave r as 0.78 in one place. The conclusion is the same.</li><li>Policy rates are now shown as percentages, the charts were redrawn from the table, and the language was edited for clarity.</li></ul></aside>
+          <details class="fold" id="references"><summary>References (5)</summary>
           <ul class="paper-references">
           <li>GeeksforGeeks. (2025, December 26). Least square method. GeeksforGeeks. <a href="https://www.geeksforgeeks.org/maths/least-square-method/">https://www.geeksforgeeks.org/maths/least-square-method/</a></li>
           <li>Yazarları, H. U., &amp; Yazarları, H. U. (2024, July 16). Merkez Bankası faiz artırınca ne olur? Hangikredi.com. <a href="https://www.hangikredi.com/bilgi-merkezi/merkez-bankasi-faiz-artirinca-ne-olur/">https://www.hangikredi.com/bilgi-merkezi/merkez-bankasi-faiz-artirinca-ne-olur/</a></li>
-          <li>BBC News Türkçe. (2021, December 20). Dolar: Faiz-enflasyon-kur arasında nasıl bir ilişki var?<a href="https://www.bbc.com/turkce/haberler-turkiye-56743887">https://www.bbc.com/turkce/haberler-turkiye-56743887</a></li>
+          <li>BBC News Türkçe. (2021, December 20). Dolar: Faiz-enflasyon-kur arasında nasıl bir ilişki var? <a href="https://www.bbc.com/turkce/haberler-turkiye-56743887">https://www.bbc.com/turkce/haberler-turkiye-56743887</a></li>
           <li>Yatırım, G. (2023, October 11). Merkez Bankası faiz artırırsa ne olur? GCM Yatırım. <a href="https://www.gcmyatirim.com.tr/egitim/temel-analiz/faiz-oranlari">https://www.gcmyatirim.com.tr/egitim/temel-analiz/faiz-oranlari</a></li>
           <li>Images: <a href="https://tradingeconomics.com/turkey/currency">https://tradingeconomics.com/turkey/currency</a></li>
           </ul>
-          <footer class="paper-end"><a href="/research/">← All research</a></footer>
+          </details>
         </article>
       </div>
+
+      <section class="read-next" aria-label="Read next">
+        <div class="container">
+          <p>Read next</p>
+          <a class="story story--lead" href="/research/google-search-growth/">
+            <div class="art " role="img" aria-label="Google searches grew from 14 billion in 2000 to 1,216 billion in 2012"><svg viewBox="0 0 1200 480" preserveAspectRatio="none" aria-hidden="true"><rect x="5.0" y="475.6" width="82.3" height="4.4" fill="#c9a24a"/><rect x="97.3" y="474.3" width="82.3" height="5.7" fill="#c9a24a"/><rect x="189.6" y="467.1" width="82.3" height="12.9" fill="#c9a24a"/><rect x="281.9" y="460.7" width="82.3" height="19.3" fill="#c9a24a"/><rect x="374.2" y="452.8" width="82.3" height="27.2" fill="#c9a24a"/><rect x="466.5" y="435.5" width="82.3" height="44.5" fill="#c9a24a"/><rect x="558.8" y="407.1" width="82.3" height="72.9" fill="#c9a24a"/><rect x="651.2" y="362.5" width="82.3" height="117.5" fill="#c9a24a"/><rect x="743.5" y="295.5" width="82.3" height="184.5" fill="#c9a24a"/><rect x="835.8" y="229.9" width="82.3" height="250.1" fill="#c9a24a"/><rect x="928.1" y="164.2" width="82.3" height="315.8" fill="#c9a24a"/><rect x="1020.4" y="129.8" width="82.3" height="350.2" fill="#c9a24a"/><rect x="1112.7" y="96.0" width="82.3" height="384.0" fill="#f5c84b"/></svg><span class="art-label art-label--start"><b>14 billion to 1.2 trillion</b>searches per year, 2000 to 2012</span></div>
+            <div class="story-copy">
+              <h2>From 14 billion searches to 1.2 trillion in 12 years.</h2>
+              <p class="story-dek">How did the number of annual Google searches grow between 2000 and 2012?</p>
+              <p class="story-title">Research Analyses of Google’s Exponential Growth</p>
+              <p class="story-meta">Mathematics Research, 4 min read</p>
+            </div>
+          </a>
+          <a class="all" href="/research/">All research</a>
+        </div>
+      </section>
     </main>
 
     <footer class="site-footer">
@@ -163,5 +150,7 @@
 
     <script src="/assets/js/utils.js" defer></script>
     <script src="/assets/js/nav.js" defer></script>
+    <script src="/assets/js/research.js" defer></script>
+    <script src="/assets/js/research-charts.js" defer></script>
   </body>
 </html>
